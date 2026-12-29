@@ -1,0 +1,236 @@
+[
+ {
+  "_id": "ashan-tab-1",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "To Begin",
+   "titleEs": "Para comenzar"
+  }
+ },
+ {
+  "_id": "ashan-tab-2",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Salads",
+   "titleEs": "Ensaladas"
+  }
+ },
+ {
+  "_id": "ashan-tab-3",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "From the Sea",
+   "titleEs": "Del mar"
+  }
+ },
+ {
+  "_id": "ashan-tab-4",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "From the Grill",
+   "titleEs": "De la parrilla"
+  }
+ },
+ {
+  "_id": "ashan-tab-5",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Vegetables",
+   "titleEs": "Vegetales"
+  }
+ },
+ {
+  "_id": "ashan-tab-6",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Signature Dishes",
+   "titleEs": "Especialidades"
+  }
+ },
+ {
+  "_id": "ashan-tab-7",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Desserts",
+   "titleEs": "Postres"
+  }
+ },
+ {
+  "_id": "ashan-tab-8",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Coffee & Espresso",
+   "titleEs": "Café y espresso"
+  }
+ },
+ {
+  "_id": "zait-tab-1",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Mezze",
+   "titleEs": "Mezze"
+  }
+ },
+ {
+  "_id": "zait-tab-2",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Starters",
+   "titleEs": "Entradas"
+  }
+ },
+ {
+  "_id": "zait-tab-3",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Salads",
+   "titleEs": "Ensaladas"
+  }
+ },
+ {
+  "_id": "zait-tab-4",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Main Courses",
+   "titleEs": "Platos fuertes"
+  }
+ },
+ {
+  "_id": "zait-tab-5",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Pasta",
+   "titleEs": "Pastas"
+  }
+ },
+ {
+  "_id": "zait-tab-6",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Desserts",
+   "titleEs": "Postres"
+  }
+ },
+ {
+  "_id": "noam-tab-1",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Hot Coffees",
+   "titleEs": "Cafés calientes"
+  }
+ },
+ {
+  "_id": "noam-tab-2",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Coffee Mixology",
+   "titleEs": "Mixología con café"
+  }
+ },
+ {
+  "_id": "noam-tab-3",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Cold Drinks",
+   "titleEs": "Bebidas frías"
+  }
+ },
+ {
+  "_id": "noam-tab-4",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Fine Pastries",
+   "titleEs": "Pastelería fina"
+  }
+ },
+ {
+  "_id": "noam-tab-5",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Cookies",
+   "titleEs": "Galletas"
+  }
+ },
+ {
+  "_id": "noam-tab-6",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go Dairy",
+   "titleEs": "Para llevar · Lácteos"
+  }
+ },
+ {
+  "_id": "noam-tab-7",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go Meat",
+   "titleEs": "Para llevar · Carne"
+  }
+ },
+ {
+  "_id": "noam-tab-8",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go Fruit",
+   "titleEs": "Para llevar · Fruta"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Friday Night Dinner",
+   "titleEs": "Cena de Shabat"
+  }
+ },
+ {
+  "_id": "shabbat-tab-2",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Breakfast",
+   "titleEs": "Desayuno de Shabat"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Lunch",
+   "titleEs": "Almuerzo de Shabat"
+  }
+ },
+ {
+  "_id": "shabbat-tab-4",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Seudah Shlishit",
+   "titleEs": "Seudá Shlishit"
+  }
+ }
+]

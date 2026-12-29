@@ -1,0 +1,360 @@
+[
+ {
+  "_id": "home",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Luxury Kosher Hospitality Worldwide",
+   "path": "/",
+   "seoTitle": "Diamond Club Vacations | Luxury Kosher Hospitality Worldwide",
+   "seoDescription": "Luxury kosher hospitality built around exceptional destinations: the Passover Collection 2027, year-round Casa Nizuc, destination weddings and private events.",
+   "indexed": "yes",
+   "titleIn": "Website Pages, Home"
+  }
+ },
+ {
+  "_id": "about",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Diamond Club Vacations",
+   "path": "/about",
+   "seoTitle": "About Diamond Club Vacations",
+   "seoDescription": "Now in our 14th year, Diamond Club Vacations creates world-class kosher travel experiences at the finest resorts. Luxury, without compromise.",
+   "indexed": "yes",
+   "titleIn": "Website Pages, About"
+  }
+ },
+ {
+  "_id": "contact",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Contact Us",
+   "path": "/contact",
+   "seoTitle": "Contact Us",
+   "seoDescription": "Contact Diamond Club Vacations for luxury kosher hospitality, Passover programs, weddings, and private destination events.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/inquiry-source-01.webp"
+   ]
+  }
+ },
+ {
+  "_id": "inquire",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Inquire",
+   "path": "/inquire",
+   "seoTitle": "Inquire",
+   "seoDescription": "Tell us about your trip and your group: Passover 2027, Casa Nizuc, weddings and private events with Diamond Club Vacations.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/inquiry-source-01.webp"
+   ]
+  }
+ },
+ {
+  "_id": "login",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Login",
+   "path": "/login",
+   "seoTitle": "Login",
+   "seoDescription": "Log in to Diamond Club Vacations.",
+   "indexed": "no",
+   "photos": [
+    "/images/site/photos/inquiry-source-01.webp"
+   ]
+  }
+ },
+ {
+  "_id": "weddings-events",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Weddings & Destination Events",
+   "path": "/weddings-events",
+   "seoTitle": "Weddings & Destination Events | Casa Nizuc",
+   "seoDescription": "Extraordinary kosher celebrations designed and produced by our expert team. Certified Glatt Kosher (Beit Yosef) & Chalav Yisroel destination weddings, venues, and luxury suites at Casa Nizuc, Cancún.",
+   "indexed": "yes",
+   "titleIn": "Weddings & Events, Page texts"
+  }
+ },
+ {
+  "_id": "experiences",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Experiences",
+   "path": "/experiences",
+   "seoTitle": "Experiences - Coming Soon",
+   "seoDescription": "Curated hospitality, resort experiences and destination moments.",
+   "indexed": "no",
+   "photos": [
+    "/images/site/photos/home-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "offerings-passover-collection-2027",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Passover Collection 2027",
+   "path": "/offerings/passover-collection-2027",
+   "seoTitle": "Passover Collection 2027",
+   "seoDescription": "World-Class Hospitality, Exceptional Moments",
+   "indexed": "yes",
+   "titleIn": "Website Pages, Passover Collection"
+  }
+ },
+ {
+  "_id": "offerings-private-events",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Private Events",
+   "path": "/offerings/private-events",
+   "seoTitle": "Private Events - Coming Soon",
+   "seoDescription": "Let us create your dream destination event.",
+   "indexed": "no",
+   "photos": [
+    "/images/site/photos/home-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "offerings-passover-collection-2027-programs-diamon",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "DIAMOND CLUB RESERVE",
+   "path": "/offerings/passover-collection-2027/programs/diamond-club-reserve",
+   "seoTitle": "DIAMOND CLUB RESERVE | Passover 2027",
+   "seoDescription": "This Passover, Diamond Club Vacations invites you to experience something truly extraordinary at two of the Riviera Maya’s most spectacular beachfront resorts: The St. Regis and The Riviera Maya EDITION at Kanai.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/reserve-intro-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "offerings-passover-collection-2027-programs-guttaw",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "GUETTAWAY A Diamond Club Production",
+   "path": "/offerings/passover-collection-2027/programs/guttaway",
+   "seoTitle": "Guettaway a Diamond Club production | Passover 2027",
+   "seoDescription": "For nearly a decade, the Bordeaux Group has been setting a distinctive standard for Pesach hospitality. As the group behind more than 20 kosher restaurants throughout the New York tri-state area and the creators of Pesach with Bordeaux and Guettaway, they bring a rich culinary legacy and a passion for unforgettable experiences.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/guettaway-main-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "terms-diamond-club-reserve",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Terms and Conditions",
+   "path": "/terms/diamond-club-reserve",
+   "seoTitle": "Terms and Conditions | DIAMOND CLUB RESERVE",
+   "seoDescription": "Terms and conditions for DIAMOND CLUB RESERVE (St. Regis & Edition Kanai), Passover 2027, by Diamond Club Vacations.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/reserve-intro-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "terms-guttaway",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Terms and Conditions",
+   "path": "/terms/guttaway",
+   "seoTitle": "Terms and Conditions | Guettaway a Diamond Club production",
+   "seoDescription": "Terms and conditions for Guettaway a Diamond Club production (Waldorf Astoria & Park Hyatt Riviera Maya), Passover 2027, by Diamond Club Vacations.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/guettaway-main-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "terms-blue",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Terms and Conditions",
+   "path": "/terms/blue",
+   "seoTitle": "Terms and Conditions | Casa Nizuc by DCV",
+   "seoDescription": "Terms and conditions for Casa Nizuc by DCV (Casa Nizuc), Passover 2027, by Diamond Club Vacations.",
+   "indexed": "yes",
+   "photos": [
+    "/images/site/photos/casa-2.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "A NEW STANDARD IN KOSHER HOSPITALITY",
+   "path": "/casa-nizuc",
+   "seoTitle": "Casa Nizuc | The Kosher Resort That Has It All",
+   "seoDescription": "Casa Nizuc, Cancún: the kosher resort that has it all. Five kosher dining destinations, an on-site synagogue, Shabbat elevators, a full Shabbat service, GKDE, holiday programs and kosher weddings and celebrations.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-about",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "About Casa Nizuc",
+   "path": "/casa-nizuc/about",
+   "seoTitle": "About | Casa Nizuc",
+   "seoDescription": "Casa Nizuc brings together the comfort of an upscale Marriott resort and the warmth of authentic kosher hospitality in the heart of the Mexican Caribbean.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-resort",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "The Resort",
+   "path": "/casa-nizuc/resort",
+   "seoTitle": "The Resort | Casa Nizuc",
+   "seoDescription": "Something for every generation. From tranquil rooftop escapes to family adventures, sports and recreation, discover a resort designed around the way you love to vacation.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-rooms",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Rooms & Suites",
+   "path": "/casa-nizuc/rooms",
+   "seoTitle": "Rooms & Suites | Casa Nizuc",
+   "seoDescription": "After a day in paradise, enjoy a deep and soothing night sleep. Private terraces for unforgettable sunsets and soothing ocean breezes. Daydreaming views: unforgettable sunrises and sunsets from your suite in the top floors.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dining",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Dining at Casa Nizuc",
+   "path": "/casa-nizuc/dining",
+   "seoTitle": "Dining | Casa Nizuc",
+   "seoDescription": "From sophisticated restaurants and breathtaking rooftop settings to relaxed cafés and casual poolside favorites, every venue has its own character, atmosphere and flavors.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-shabbat",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "The Shabbat Experience",
+   "path": "/casa-nizuc/shabbat",
+   "seoTitle": "Shabbat | Casa Nizuc",
+   "seoDescription": "A real Shabbat by the Caribbean. Services, meals, kiddush and rest – all arranged, all on site, every week.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-gkde",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Gourmet Kosher Dining Experience",
+   "path": "/casa-nizuc/gkde",
+   "seoTitle": "GKDE | Casa Nizuc",
+   "seoDescription": "All-inclusive, reimagined for the kosher traveler. Five chef-driven kosher restaurants, every meal and every soft drink, for your entire stay.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-experiences",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Experiences & Packages",
+   "path": "/casa-nizuc/experiences",
+   "seoTitle": "Experiences & Packages | Casa Nizuc",
+   "seoDescription": "Discover unforgettable moments in the Mexican Caribbean.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-calendar",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Calendar of Events",
+   "path": "/casa-nizuc/calendar",
+   "seoTitle": "Calendar of Events | Casa Nizuc",
+   "seoDescription": "Four times a year, Casa Nizuc becomes a complete kosher holiday program. All-inclusive extended packages are available to pre-book now.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-book",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Booking Platform",
+   "path": "/casa-nizuc/book",
+   "seoTitle": "Booking Platform | Casa Nizuc",
+   "seoDescription": "Luxury kosher hospitality built around exceptional destinations: the Passover Collection 2027, year-round Casa Nizuc, destination weddings and private events.",
+   "indexed": "no",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-contact",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Contact Us",
+   "path": "/casa-nizuc/contact",
+   "seoTitle": "Contact Us | Casa Nizuc",
+   "seoDescription": "Contact the Casa Nizuc team by email or on Instagram.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ },
+ {
+  "_id": "casa-nizuc-news",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "News Feed",
+   "path": "/casa-nizuc/news",
+   "seoTitle": "News Feed | Casa Nizuc",
+   "seoDescription": "News and press releases from Casa Nizuc, A Tribute Portfolio Resort in Cancún.",
+   "indexed": "yes",
+   "titleIn": "Casa Nizuc Pages"
+  }
+ }
+]

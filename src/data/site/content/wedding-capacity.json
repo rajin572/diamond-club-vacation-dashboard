@@ -1,0 +1,242 @@
+[
+ {
+  "_id": "1",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "4951",
+   "theater": "450",
+   "school": "230",
+   "uform": "100",
+   "cocktail": "450",
+   "banquet": "300"
+  }
+ },
+ {
+  "_id": "2",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Cuco Ballroom",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "2476",
+   "theater": "225",
+   "school": "115",
+   "uform": "50",
+   "cocktail": "225",
+   "banquet": "150"
+  }
+ },
+ {
+  "_id": "3",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Paloma Ballroom",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "2476",
+   "theater": "225",
+   "school": "115",
+   "uform": "50",
+   "cocktail": "225",
+   "banquet": "150"
+  }
+ },
+ {
+  "_id": "4",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Foyer",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "2153",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "180",
+   "banquet": "—"
+  }
+ },
+ {
+  "_id": "5",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Yuya Synagogue",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "312",
+   "theater": "25",
+   "school": "15",
+   "uform": "12",
+   "cocktail": "25",
+   "banquet": "—"
+  }
+ },
+ {
+  "_id": "6",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Canario Suite",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "624",
+   "theater": "50",
+   "school": "25",
+   "uform": "15",
+   "cocktail": "55",
+   "banquet": "30"
+  }
+ },
+ {
+  "_id": "7",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Gaviota Suite",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "614",
+   "theater": "50",
+   "school": "25",
+   "uform": "15",
+   "cocktail": "55",
+   "banquet": "30"
+  }
+ },
+ {
+  "_id": "8",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Toh Boardroom",
+   "section": "3rd-Level Meeting & Celebration Spaces",
+   "level": "3rd Level",
+   "sqft": "312",
+   "theater": "—",
+   "school": "10",
+   "uform": "—",
+   "cocktail": "—",
+   "banquet": "—"
+  }
+ },
+ {
+  "_id": "9",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "El Edén Terrace",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "Ground Floor",
+   "sqft": "3660",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "300",
+   "banquet": "200"
+  }
+ },
+ {
+  "_id": "10",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Rooftop Ceremony Sanctuary",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "24th Level",
+   "sqft": "3767",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "200",
+   "banquet": "150"
+  }
+ },
+ {
+  "_id": "11",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Sky Court",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "5th Level",
+   "sqft": "6189",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "450",
+   "banquet": "350"
+  }
+ },
+ {
+  "_id": "12",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Motor Lobby",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "2nd Level",
+   "sqft": "4682",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "350",
+   "banquet": "250"
+  }
+ },
+ {
+  "_id": "13",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Mayim Dining Room",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "4th Level",
+   "sqft": "3444",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "—",
+   "banquet": "200"
+  }
+ },
+ {
+  "_id": "14",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Zait (+ Wine Cellar)",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "23rd Level",
+   "sqft": "2207 + 290",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "—",
+   "banquet": "90"
+  }
+ },
+ {
+  "_id": "15",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Âshân Steakhouse",
+   "section": "Specialty Event Venues & Terraces",
+   "level": "Ground Floor",
+   "sqft": "1830",
+   "theater": "—",
+   "school": "—",
+   "uform": "—",
+   "cocktail": "—",
+   "banquet": "80"
+  }
+ }
+]

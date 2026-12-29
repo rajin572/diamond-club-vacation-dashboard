@@ -1,0 +1,210 @@
+[
+ {
+  "_id": "holiday-passover",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Passover",
+   "date": "April 2027",
+   "link": "/offerings/passover-collection-2027",
+   "photos": [
+    "/images/site/photos/casa-nizuc-holiday-passover.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-sukkot",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Sukkot",
+   "date": "October 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/sukkot.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-winter-break",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Winter Break",
+   "date": "Winter 2026–27",
+   "link": "",
+   "photos": [
+    "/images/site/photos/winter-break.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-summer-vacation",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Summer Vacation",
+   "date": "Summer 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/summer-vacation.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-shavuot",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Shavuot",
+   "date": "June 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/shavuot.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-thanksgiving",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Thanksgiving",
+   "date": "Nov 25, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/thanksgiving.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-rosh-hashanah",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Rosh Hashanah",
+   "date": "October 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/rosh-hashanah.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-labor-day",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Labor Day",
+   "date": "Sep 6, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/labor-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-chanukah",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Chanukah",
+   "date": "December 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/chanukah.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-presidents-day",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Presidents' Day",
+   "date": "Feb 15, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/presidents-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-spring-break",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Spring Break",
+   "date": "Spring 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/spring-break.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-memorial-day",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Memorial Day",
+   "date": "May 31, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/memorial-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-purim",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Purim",
+   "date": "March 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/purim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-independence-day",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Independence Day",
+   "date": "July 4, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/independence-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-midwinter-break",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Midwinter Break",
+   "date": "February 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/midwinter-break.webp"
+   ]
+  }
+ },
+ {
+  "_id": "holiday-new-years",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "New Year's",
+   "date": "Jan 1, 2027",
+   "link": "",
+   "photos": [
+    "/images/site/photos/new-years.webp"
+   ]
+  }
+ }
+]

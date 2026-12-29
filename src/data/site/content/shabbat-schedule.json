@@ -1,0 +1,62 @@
+[
+ {
+  "_id": "1",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Physical Room Keys",
+   "when": "Friday · From 2:00 PM",
+   "text": "Available at the front desk. $200 deposit required."
+  }
+ },
+ {
+  "_id": "2",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Candle Lighting & Davening",
+   "when": "Before Shabbat",
+   "text": "Candle lighting in the lobby, Mincha and Maariv."
+  }
+ },
+ {
+  "_id": "3",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Friday Night Dinner",
+   "when": "Friday evening",
+   "text": "Enjoy a beautifully served traditional Shabbat dinner."
+  }
+ },
+ {
+  "_id": "4",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Morning",
+   "when": "Shabbat morning",
+   "text": "Light breakfast and morning Davening."
+  }
+ },
+ {
+  "_id": "5",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Lunch",
+   "when": "Shabbat afternoon",
+   "text": "A festive Shabbat lunch served in our designated restaurant."
+  }
+ },
+ {
+  "_id": "6",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Seudah Shlishit",
+   "when": "As Shabbat draws to a close",
+   "text": "Grab & Go boxes available at Noam Coffee Shop. Mincha, Maariv and Havdalah."
+  }
+ }
+]

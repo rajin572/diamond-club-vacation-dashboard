@@ -1,0 +1,140 @@
+[
+ {
+  "_id": "pools-1",
+  "scope": "resort-pools",
+  "isVisible": true,
+  "values": {
+   "title": "Rooftop Pool",
+   "tag": "Adults only",
+   "text": "Take a dip above the resort or settle into a shaded lounger with panoramic views of the lagoon and the Caribbean Sea.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-28.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "pools-2",
+  "scope": "resort-pools",
+  "isVisible": true,
+  "values": {
+   "title": "Main Family Pool",
+   "tag": "",
+   "text": "Spend the afternoon swimming with the kids or relaxing on a lounger by our spacious, palm-lined pool.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-30.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "pools-3",
+  "scope": "resort-pools",
+  "isVisible": true,
+  "values": {
+   "title": "Kids’ Pool",
+   "tag": "",
+   "text": "Little ones have a pool of their own, with a waterslide and room to splash and play.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-water-slide-pool.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "pools-4",
+  "scope": "resort-pools",
+  "isVisible": true,
+  "values": {
+   "title": "Casa Nizuc Beach Club",
+   "tag": "Coming March 2027",
+   "text": "Just across the street from the resort, our private beach club gives Casa Nizuc guests a place to unwind by the Caribbean Sea.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-beach-club-map.webp"
+   ],
+   "button": "Discover the Beach Club"
+  }
+ },
+ {
+  "_id": "sports-1",
+  "scope": "resort-sports",
+  "isVisible": true,
+  "values": {
+   "title": "Fitness Center",
+   "tag": "",
+   "text": "Keep up with your workout routine with cardio and strength-training equipment.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-fitness-center.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "sports-2",
+  "scope": "resort-sports",
+  "isVisible": true,
+  "values": {
+   "title": "Sky Court",
+   "tag": "",
+   "text": "Play a match on the tennis court, pick up a game of pickleball, or shoot hoops on the basketball court.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-sky-court.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "family-1",
+  "scope": "resort-family",
+  "isVisible": true,
+  "values": {
+   "title": "Dribblers Kids’ Club",
+   "tag": "",
+   "text": "A bright, playful space for toddlers to explore, play pretend, and get creative. Activities are offered daily, and babysitting is available.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-33.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "family-2",
+  "scope": "resort-family",
+  "isVisible": true,
+  "values": {
+   "title": "Game Room",
+   "tag": "",
+   "text": "A game lounge for older kids and teens to play video games, challenge friends, or kick back in a beanbag and hang out.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-32.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "soon-1",
+  "scope": "resort-soon",
+  "isVisible": true,
+  "values": {
+   "title": "Full-Service Spa",
+   "tag": "",
+   "text": "A dedicated sanctuary for relaxation and personal wellness.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-spa.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "soon-2",
+  "scope": "resort-soon",
+  "isVisible": true,
+  "values": {
+   "title": "Mikvah",
+   "tag": "",
+   "text": "A thoughtfully designed dedicated Mikvah facility.",
+   "photos": [],
+   "button": ""
+  }
+ }
+]

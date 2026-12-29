@@ -1,0 +1,650 @@
+[
+ {
+  "_id": "ashan-tab-1-heading-1",
+  "scope": "ashan-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "To Begin",
+   "titleEs": "Para comenzar",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-2-heading-1",
+  "scope": "ashan-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Salads",
+   "titleEs": "Ensaladas",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-3-heading-1",
+  "scope": "ashan-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "From the Sea",
+   "titleEs": "Del mar",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-4-heading-1",
+  "scope": "ashan-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "From the Grill",
+   "titleEs": "De la parrilla",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-5-heading-1",
+  "scope": "ashan-tab-5",
+  "isVisible": true,
+  "values": {
+   "title": "Vegetables Transformed by Fire",
+   "titleEs": "Vegetales transformados por el fuego",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-6-heading-1",
+  "scope": "ashan-tab-6",
+  "isVisible": true,
+  "values": {
+   "title": "Ashan Signature Dishes",
+   "titleEs": "Especialidades Ashan",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-7-heading-1",
+  "scope": "ashan-tab-7",
+  "isVisible": true,
+  "values": {
+   "title": "Ashan Desserts",
+   "titleEs": "Postres Ashan",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "ashan-tab-8-heading-1",
+  "scope": "ashan-tab-8",
+  "isVisible": true,
+  "values": {
+   "title": "Specialty Coffee & Espresso",
+   "titleEs": "Café de especialidad y espresso",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-1-heading-1",
+  "scope": "zait-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Mezze",
+   "titleEs": "",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-2-heading-1",
+  "scope": "zait-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Starters / Soups",
+   "titleEs": "Entradas / Sopas",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-3-heading-1",
+  "scope": "zait-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Salads",
+   "titleEs": "Ensaladas",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-4-heading-1",
+  "scope": "zait-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "Main Courses",
+   "titleEs": "Platos Fuertes",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-5-heading-1",
+  "scope": "zait-tab-5",
+  "isVisible": true,
+  "values": {
+   "title": "Pasta & Specialties",
+   "titleEs": "Pastas y Especialidades",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-6-heading-1",
+  "scope": "zait-tab-6",
+  "isVisible": true,
+  "values": {
+   "title": "Desserts",
+   "titleEs": "Postres",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "zait-tab-6-heading-2",
+  "scope": "zait-tab-6",
+  "isVisible": true,
+  "values": {
+   "title": "Ice Cream",
+   "titleEs": "Helados",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "noam-tab-1-heading-1",
+  "scope": "noam-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Hot Coffees",
+   "titleEs": "Cafés Calientes",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-1-heading-2",
+  "scope": "noam-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Artisanal Syrups",
+   "titleEs": "Jarabes Artesanales",
+   "text": "Add a splash of flavor · $30",
+   "textEs": "Agrega un toque de sabor · $30",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "noam-tab-2-heading-1",
+  "scope": "noam-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Coffee Mixology",
+   "titleEs": "Mixología con Café",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-3-heading-1",
+  "scope": "noam-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Soft Drinks & Juices",
+   "titleEs": "Refrescos y Jugos",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-3-heading-2",
+  "scope": "noam-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Sparkling Waters",
+   "titleEs": "Aguas Minerales",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-3-heading-3",
+  "scope": "noam-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Energy Drinks",
+   "titleEs": "Bebidas Energéticas",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-3-heading-4",
+  "scope": "noam-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "NOAM Experience",
+   "titleEs": "Experiencia NOAM",
+   "text": "Crafted with selected beans & dedicated barista service in a serene atmosphere.",
+   "textEs": "Cafés elaborados con granos seleccionados y servicio de barista en un ambiente sereno.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-4-heading-1",
+  "scope": "noam-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "Morning Selection",
+   "titleEs": "Por la mañana",
+   "text": "A refined selection of artisanal pastries, fresh fruits and light morning fare to begin the day.",
+   "textEs": "Una selección de panadería artesanal, frutas frescas y preparaciones ligeras para comenzar el día.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-4-heading-2",
+  "scope": "noam-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "Fine Pastries",
+   "titleEs": "Panadería Fina",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-5-heading-1",
+  "scope": "noam-tab-5",
+  "isVisible": true,
+  "values": {
+   "title": "Soft-Baked Cookies",
+   "titleEs": "Soft Cookies",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-6-heading-1",
+  "scope": "noam-tab-6",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go",
+   "titleEs": "Selección para llevar",
+   "text": "Double-sealed sandwiches • Refrigerated display",
+   "textEs": "Sándwiches con doble sellado • Exhibidor refrigerado",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-6-heading-2",
+  "scope": "noam-tab-6",
+  "isVisible": true,
+  "values": {
+   "title": "Vegetarian, Dairy & Fish",
+   "titleEs": "Vegetariano, lácteos y pescado",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-7-heading-1",
+  "scope": "noam-tab-7",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go",
+   "titleEs": "Selección para llevar",
+   "text": "Double-sealed sandwiches • Refrigerated display",
+   "textEs": "Sándwiches con doble sellado • Exhibidor refrigerado",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-7-heading-2",
+  "scope": "noam-tab-7",
+  "isVisible": true,
+  "values": {
+   "title": "Meat Selection",
+   "titleEs": "Selección de carnes",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-8-heading-1",
+  "scope": "noam-tab-8",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go",
+   "titleEs": "Selección para llevar",
+   "text": "Fresh fruit, chilled parfaits & sweet treats",
+   "textEs": "Frutas frescas, parfaits refrigerados y postres",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "noam-tab-8-heading-2",
+  "scope": "noam-tab-8",
+  "isVisible": true,
+  "values": {
+   "title": "Fresh Fruit & Parfaits",
+   "titleEs": "Frutas & Parfaits",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-1",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Table",
+   "titleEs": "Mesa de Shabat",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-2",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Dips & Mediterranean Mezze",
+   "titleEs": "Dips y Mezze Mediterráneo",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-3",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Fresh Garden Salad",
+   "titleEs": "Ensalada Fresca del Huerto",
+   "text": "Mixed leafy greens, radishes, tomatoes, cucumber, red onion and citrus dressing.",
+   "textEs": "Mezcla de hojas verdes, rábanos, tomates, pepino, cebolla morada y aderezo cítrico.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-4",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Rotating Salad Selection",
+   "titleEs": "Selección Rotativa de Ensaladas",
+   "text": "Chef’s Selection of Two Salads",
+   "textEs": "Selección del chef de dos ensaladas",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-5",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "First Course | Fish",
+   "titleEs": "Primer Tiempo | Pescado",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-6",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Second Course | Soup",
+   "titleEs": "Segundo Tiempo | Sopa",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-7",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Main Course",
+   "titleEs": "Plato Fuerte",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-8",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Accompaniments",
+   "titleEs": "Guarniciones",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-9",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Children’s Menu",
+   "titleEs": "Menú Infantil",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-1-heading-10",
+  "scope": "shabbat-tab-1",
+  "isVisible": true,
+  "values": {
+   "title": "Dessert",
+   "titleEs": "Postres",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-2-heading-1",
+  "scope": "shabbat-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Beverages",
+   "titleEs": "Bebidas",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-2-heading-2",
+  "scope": "shabbat-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Breakfast Selection",
+   "titleEs": "Selección de Desayuno",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-2-heading-3",
+  "scope": "shabbat-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Salads & Savory Selections",
+   "titleEs": "Ensaladas y Selección Salada",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-2-heading-4",
+  "scope": "shabbat-tab-2",
+  "isVisible": true,
+  "values": {
+   "title": "Fruit, Cakes & Pastries",
+   "titleEs": "Fruta, Pasteles y Repostería",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-1",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Table",
+   "titleEs": "Mesa de Shabat",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-2",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Dips & Mediterranean Mezze",
+   "titleEs": "Dips y Mezze Mediterráneo",
+   "text": "",
+   "textEs": "",
+   "layout": "Names only"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-3",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Fresh Garden Salad",
+   "titleEs": "Ensalada Fresca del Huerto",
+   "text": "Mixed leafy greens, radishes, tomatoes, cucumber, red onion and citrus dressing.",
+   "textEs": "Mezcla de hojas verdes, rábanos, tomates, pepino, cebolla morada y aderezo cítrico.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-4",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Rotating Salad Selection",
+   "titleEs": "Selección Rotativa de Ensaladas",
+   "text": "Chef’s Selection of Two Salads (distinct from Friday night)",
+   "textEs": "Selección del chef de dos ensaladas (distintas a las del viernes por la noche)",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-5",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "First Course | Fish",
+   "titleEs": "Primer Tiempo | Pescado",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-6",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Main Course",
+   "titleEs": "Plato Fuerte",
+   "text": "All main course components served together on one individual plate.",
+   "textEs": "Todos los componentes del plato fuerte se sirven juntos en un solo plato individual.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-3-heading-7",
+  "scope": "shabbat-tab-3",
+  "isVisible": true,
+  "values": {
+   "title": "Dessert",
+   "titleEs": "Postre",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-4-heading-1",
+  "scope": "shabbat-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "Grab & Go Pickup",
+   "titleEs": "Para Llevar",
+   "text": "Available at Café NOAM · 3:00 – 5:00 PM. Each sandwich is served on a challah roll and includes a fresh fruit, a snack, and a soft drink.",
+   "textEs": "Disponible para recoger en Café NOAM · 3:00 – 5:00 PM. Cada sándwich se sirve en pan jalá e incluye una fruta fresca, un snack y un refresco.",
+   "layout": "With description"
+  }
+ },
+ {
+  "_id": "shabbat-tab-4-heading-2",
+  "scope": "shabbat-tab-4",
+  "isVisible": true,
+  "values": {
+   "title": "Sandwich Selection",
+   "titleEs": "Selección de Sándwiches",
+   "text": "",
+   "textEs": "",
+   "layout": "With description"
+  }
+ }
+]

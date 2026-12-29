@@ -1,0 +1,390 @@
+[
+ {
+  "_id": "st-regis-cabanas",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Cabanas",
+   "subtitle": "Cabanas · Beach",
+   "description": "Ocean view cabana with private swim-out pool, enhanced amenities, exclusive F&B selection and personalized service.",
+   "details": [
+    "Type: Beach cabanas",
+    "Hours: All day",
+    "Location: Beach"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Ocean view; Private swim-out pool; Enhanced amenities; Exclusive F&B selection; Personalized service"
+   ],
+   "photos": [
+    "/images/site/photos/stregis-marriott-pool-cabanas.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-family-pool",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Family Pool",
+   "subtitle": "Outdoor, on property",
+   "description": "Included with your stay. Outdoor pool on the property, with a lifeguard on duty and towels provided.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Hours: All day",
+    "Location: Outdoor. On Property"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Lifeguard on Duty; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/stregis-marriott-pool-family-pool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-serenity-pool",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Serenity Pool",
+   "subtitle": "Adults only, on property",
+   "description": "Included with your stay. Adults-only, outdoor spa and wellness pool on the property, with a lifeguard on duty and towels provided.",
+   "details": [
+    "Type: Adults only, on property",
+    "Hours: All day",
+    "Location: Outdoor. On Property"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Adults only; Lifeguard on Duty; Towels provided; Spa/Wellness Pool"
+   ],
+   "photos": [
+    "/images/site/photos/stregis-marriott-pool-serenity-pool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-main-pool",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Main Pool",
+   "subtitle": "Outdoor, on property",
+   "description": "Included with your stay. Outdoor pool on the property, with a lifeguard on duty and towels provided.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Hours: All day",
+    "Location: Outdoor. On Property"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Lifeguard on Duty; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/stregis-marriott-pool-main-pool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-whirlpool",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Whirlpool",
+   "subtitle": "At the Family Pool area",
+   "description": "Included with your stay. Located at the Family Pool area.",
+   "details": [
+    "Location: At the Family Pool Area"
+   ],
+   "amenities": [],
+   "photos": [
+    "/images/site/photos/stregis-marriott-pool-whirlpool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-main-pool",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Main Pool",
+   "subtitle": "Outdoor, on property · Infinity pool",
+   "description": "Included with your stay. Heated infinity pool on the property, with a lifeguard on duty and towels provided.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Hours: All day",
+    "Location: Outdoor. On Property"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Lifeguard on Duty; Pool Heated; Infinity Pool; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/edition-marriott-pool-main-pool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-sool-beach-club-pool",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "SO'OL Restaurant & Beach Club",
+   "subtitle": "Outdoor, on property · Infinity pool",
+   "description": "Accessible by a picturesque palm tree-lined sand boardwalk from the Lagoon to the ocean, the SO’OL Beach Club embraces the Tulum aesthetic and features an infinity pool, dining and lounge areas along the beach, and a central outdoor grill, allowing guests to witness the chef's culinary artistry.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Hours: All day",
+    "Location: Outdoor. On Property"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Lifeguard on Duty; Pool Heated; Infinity Pool; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/edition-marriott-pool-sool-beach-club.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-pier",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "The Pier",
+   "subtitle": "Beach · Over the Caribbean",
+   "description": "Lounge beds and shaded cabanas on a wooden pier stretching out over the turquoise Caribbean.",
+   "details": [
+    "Type: Beach",
+    "Location: The pier, on property"
+   ],
+   "amenities": [
+    "Features: Cabanas; Lounge beds; Ocean views"
+   ],
+   "photos": [
+    "/images/site/photos/edition-pier-cabanas-1.webp",
+    "/images/site/photos/edition-pier-cabanas-2.webp",
+    "/images/site/photos/edition-pool-beach-aerial.webp",
+    "/images/site/photos/edition-pier-cabanas-3.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-ocean-front-infinity-pool",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Ocean Front Infinity Pool",
+   "subtitle": "Beach · Oceanfront terrace",
+   "description": "The centerpiece infinity pool visually blending into the Caribbean Sea, lined with submerged sun loungers, luxury daybeds, and attentive towel service.",
+   "details": [
+    "Type: Beach",
+    "Hours: All day",
+    "Location: Oceanfront terrace"
+   ],
+   "amenities": [
+    "Schedule: All day"
+   ],
+   "photos": [
+    "/images/site/photos/waldorf-pools-1.webp",
+    "/images/site/photos/waldorf-5.webp",
+    "/images/site/photos/waldorf-pools-3.webp",
+    "/images/site/photos/guettaway-main-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-diamond-exclusive-beaches",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Diamond Exclusive Beaches",
+   "subtitle": "Beach · Riviera Maya Coastline",
+   "description": "Pristine private white sand beaches exclusively reserved for Diamond Club guests, with dedicated loungers and personalized service.",
+   "details": [
+    "Type: Beach",
+    "Hours: All day",
+    "Location: Riviera Maya Coastline"
+   ],
+   "amenities": [
+    "Schedule: All day"
+   ],
+   "photos": [
+    "/images/site/photos/waldorf-5.webp",
+    "/images/site/photos/waldorf-pools-3.webp",
+    "/images/site/photos/guettaway-main-1.webp",
+    "/images/site/photos/waldorf-pools-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-pool-bar",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Pool Bar",
+   "subtitle": "Pool · Poolside Deck",
+   "description": "Shaded poolside bar serving handcrafted mocktails, fresh coconut water, tropical fruit smoothies, and light refreshments.",
+   "details": [
+    "Type: Pool",
+    "Hours: All day",
+    "Location: Poolside Deck"
+   ],
+   "amenities": [
+    "Schedule: All day"
+   ],
+   "photos": [
+    "/images/site/photos/waldorf-pools-3.webp",
+    "/images/site/photos/guettaway-main-1.webp",
+    "/images/site/photos/waldorf-pools-1.webp",
+    "/images/site/photos/waldorf-5.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-private-cabanas",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Private Cabanas",
+   "subtitle": "Beach · Beach & Poolfront",
+   "description": "Exclusive shaded cabanas featuring plush daybeds, chilled towels, refreshing fruit platters, and dedicated attendant service.",
+   "details": [
+    "Type: Beach",
+    "Hours: All day",
+    "Location: Beach & Poolfront"
+   ],
+   "amenities": [
+    "Schedule: All day"
+   ],
+   "photos": [
+    "/images/site/photos/guettaway-main-1.webp",
+    "/images/site/photos/waldorf-pools-1.webp",
+    "/images/site/photos/waldorf-5.webp",
+    "/images/site/photos/waldorf-pools-3.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-pools-and-cabanas",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Pools & Cabanas",
+   "subtitle": "300-meter private beach · Four pools",
+   "description": "Across a 300-meter private beach and four pools, including a serene adults-only retreat, days slow to a beautifully unhurried cadence.",
+   "details": [
+    "Type: Pools, beach and cabanas",
+    "Hours: All day",
+    "Location: 300-meter private beach"
+   ],
+   "amenities": [
+    "Schedule: All day",
+    "Features: Four pools; Serene adults-only retreat; Shaded cabanas; Poolside chaises; 300-meter private beach"
+   ],
+   "photos": [
+    "/images/site/photos/park-hyatt-pool-pools-and-cabanas.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-el-eden",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "El Eden",
+   "subtitle": "Outdoor, on property · Children's pool",
+   "description": "Outdoor pool on the property, with a children's pool, a swim-up bar and a lifeguard on duty. The pool is heated and towels are provided.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Location: Outdoor. On property"
+   ],
+   "amenities": [
+    "Features: Children's pool; Lifeguard on duty; Pool heated; Swim-up bar; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-31.webp",
+    "/images/site/photos/casa-nizuc-pool.webp",
+    "/images/site/photos/casa-nizuc-gallery-30.webp",
+    "/images/site/photos/casa-nizuc-gallery-19.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-ofek-pool",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Ofek Pool",
+   "subtitle": "Outdoor, on property · Adult-only infinity pool",
+   "description": "Adult-only infinity pool on the property, heated, with a lifeguard on duty and towels provided.",
+   "details": [
+    "Type: Outdoor, on property",
+    "Location: Outdoor. On property"
+   ],
+   "amenities": [
+    "Features: Adult-only pool; Infinity pool; Pool heated; Lifeguard on duty; Towels provided"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-28.webp",
+    "/images/site/photos/casa-nizuc-gallery-29.webp",
+    "/images/site/photos/casa-nizuc-dining-ofek.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-cabanas",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Cabanas",
+   "subtitle": "Cabanas & Palapas · Pool",
+   "description": "Rediscover peace in our cozy Cabanas & Palapas, designed for ultimate relaxation. Whether it’s a weekend getaway or a quiet retreat, paradise is now within reach.",
+   "details": [
+    "Type: Cabanas & Palapas",
+    "Location: Pool"
+   ],
+   "amenities": [],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-30.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-whirlpool",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Whirlpool",
+   "subtitle": "Eden Pool",
+   "description": "A whirlpool at the Eden pool, included with your stay.",
+   "details": [
+    "Type: Whirlpool",
+    "Location: Eden Pool"
+   ],
+   "amenities": [],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-31.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-water-slide",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Water Slide",
+   "subtitle": "Pool",
+   "description": "A water slide, included with your stay.",
+   "details": [
+    "Type: Water slide"
+   ],
+   "amenities": [],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-31.webp"
+   ]
+  }
+ }
+]

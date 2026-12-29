@@ -1,0 +1,58 @@
+[
+ {
+  "_id": "gkde",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Gourmet Kosher Dining Experience",
+   "label": "Dining package",
+   "text": "One package. Exceptional cuisine. A complete kosher dining experience throughout your stay, from $200 per adult, per day.",
+   "button": "Explore the GKDE package",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gkde-dining.webp"
+   ]
+  }
+ },
+ {
+  "_id": "beach-club",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Casa Nizuc Beach Club",
+   "label": "Coming March 2027",
+   "text": "Your private Caribbean escape. An exclusive beachside destination for Casa Nizuc guests, conveniently located across the street from the resort.",
+   "button": "Discover the Beach Club",
+   "photos": [
+    "/images/site/photos/casa-nizuc-beach-club-map.webp"
+   ]
+  }
+ },
+ {
+  "_id": "ofek",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Ofek Rooftop",
+   "label": "Above it all",
+   "text": "Signature rooftop experiences, sushi, tapas and spectacular panoramic views of the Caribbean and lagoon.",
+   "button": "Book an Experience",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ofek-rooftop.webp"
+   ]
+  }
+ },
+ {
+  "_id": "calendar",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Calendar of Events",
+   "label": "Throughout the year",
+   "text": "Discover upcoming holiday programs, seasonal celebrations, entertainment and special events at Casa Nizuc.",
+   "button": "View Calendar of Events",
+   "photos": [
+    "/images/site/photos/casa-nizuc-calendar-ballroom.webp"
+   ]
+  }
+ }
+]

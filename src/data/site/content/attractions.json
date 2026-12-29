@@ -1,0 +1,716 @@
+[
+ {
+  "_id": "st-regis-cancun-underwater-museum",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Cancun Underwater Museum",
+   "description": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "details": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "mapUrl": "https://maps.google.com/?q=Cancun+Underwater+Museum+of+Art",
+   "photos": [
+    "/images/site/photos/reserve-attraction-underwater-museum.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-chichen-itza",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Chichen Itza",
+   "description": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "details": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "mapUrl": "https://maps.google.com/?q=Chichen+Itza",
+   "photos": [
+    "/images/site/photos/reserve-attraction-chichen-itza.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-xplor-park",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Xplor Park",
+   "description": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "details": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "mapUrl": "https://maps.google.com/?q=Xplor+Park+Playa+del+Carmen",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xplor.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-xcaret-park",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Xcaret Park",
+   "description": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "details": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "mapUrl": "https://maps.google.com/?q=Xcaret+Park+Mexico",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-coba-ruins",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Coba Ruins",
+   "description": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "details": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "mapUrl": "https://maps.google.com/?q=Coba+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-coba-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-ek-balam",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Ek Balam",
+   "description": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "details": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "mapUrl": "https://maps.google.com/?q=Ek+Balam+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-ek-balam.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-valladolid",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Valladolid",
+   "description": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "details": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "mapUrl": "https://maps.google.com/?q=Valladolid+Yucatan+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-valladolid.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-san-miguelito-ruins",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "San Miguelito Ruins",
+   "description": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "details": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "mapUrl": "https://maps.google.com/?q=San+Miguelito+Archaeological+Site+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-san-miguelito-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-playa-delfines",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Playa Delfines",
+   "description": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "details": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "mapUrl": "https://maps.google.com/?q=Playa+Delfines+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-playa-delfines.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-la-isla-shopping-village",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "La Isla Shopping Village",
+   "description": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "details": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "mapUrl": "https://maps.google.com/?q=La+Isla+Shopping+Village+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-la-isla-shopping-village.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-mayan-museum-of-cancun",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Mayan Museum of Cancun",
+   "description": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "details": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "mapUrl": "https://maps.google.com/?q=Museo+Maya+de+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-mayan-museum-cancun.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-cancun-underwater-museum",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Cancun Underwater Museum",
+   "description": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "details": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "mapUrl": "https://maps.google.com/?q=Cancun+Underwater+Museum+of+Art",
+   "photos": [
+    "/images/site/photos/reserve-attraction-underwater-museum.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-chichen-itza",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Chichen Itza",
+   "description": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "details": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "mapUrl": "https://maps.google.com/?q=Chichen+Itza",
+   "photos": [
+    "/images/site/photos/reserve-attraction-chichen-itza.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-xplor-park",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Xplor Park",
+   "description": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "details": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "mapUrl": "https://maps.google.com/?q=Xplor+Park+Playa+del+Carmen",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xplor.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-xcaret-park",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Xcaret Park",
+   "description": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "details": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "mapUrl": "https://maps.google.com/?q=Xcaret+Park+Mexico",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-coba-ruins",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Coba Ruins",
+   "description": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "details": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "mapUrl": "https://maps.google.com/?q=Coba+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-coba-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-ek-balam",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Ek Balam",
+   "description": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "details": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "mapUrl": "https://maps.google.com/?q=Ek+Balam+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-ek-balam.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-valladolid",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Valladolid",
+   "description": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "details": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "mapUrl": "https://maps.google.com/?q=Valladolid+Yucatan+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-valladolid.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-san-miguelito-ruins",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "San Miguelito Ruins",
+   "description": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "details": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "mapUrl": "https://maps.google.com/?q=San+Miguelito+Archaeological+Site+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-san-miguelito-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-playa-delfines",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Playa Delfines",
+   "description": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "details": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "mapUrl": "https://maps.google.com/?q=Playa+Delfines+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-playa-delfines.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-la-isla-shopping-village",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "La Isla Shopping Village",
+   "description": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "details": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "mapUrl": "https://maps.google.com/?q=La+Isla+Shopping+Village+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-la-isla-shopping-village.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-mayan-museum-of-cancun",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Mayan Museum of Cancun",
+   "description": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "details": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "mapUrl": "https://maps.google.com/?q=Museo+Maya+de+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-mayan-museum-cancun.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-xel-ha-park",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Xel-Ha Park",
+   "description": "Snorkel, float down the river and meet colorful parrots at this natural aquarium park on the Riviera Maya coast, by Xcaret.",
+   "details": "Snorkel, float down the river and meet colorful parrots at this natural aquarium park on the Riviera Maya coast, by Xcaret.",
+   "mapUrl": "https://maps.google.com/?q=Xel-Ha+Park+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-xel-ha-park.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-rio-secreto",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Rio Secreto",
+   "description": "Walk and swim through a spectacular underground river cave of stalactites and crystal-clear water near Playa del Carmen.",
+   "details": "Walk and swim through a spectacular underground river cave of stalactites and crystal-clear water near Playa del Carmen.",
+   "mapUrl": "https://maps.google.com/?q=Rio+Secreto+Playa+del+Carmen",
+   "photos": [
+    "/images/site/photos/attraction-rio-secreto.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-tulum-ruins",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Tulum Ruins",
+   "description": "Walk through an ancient Mayan walled city set on the cliffs above the Caribbean Sea.",
+   "details": "Walk through an ancient Mayan walled city set on the cliffs above the Caribbean Sea.",
+   "mapUrl": "https://maps.google.com/?q=Tulum+Archaeological+Zone",
+   "photos": [
+    "/images/site/photos/attraction-tulum-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-gran-cenote",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Gran Cenote",
+   "description": "Swim in the crystal-clear freshwater of one of Tulum's most beautiful cenotes, a natural pool framed by rock and jungle.",
+   "details": "Swim in the crystal-clear freshwater of one of Tulum's most beautiful cenotes, a natural pool framed by rock and jungle.",
+   "mapUrl": "https://maps.google.com/?q=Gran+Cenote+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-gran-cenote.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-cenote-dos-ojos",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Cenote Dos Ojos",
+   "description": "Explore the two connected cenotes of Dos Ojos, famous for turquoise water, cave formations and easy snorkeling.",
+   "details": "Explore the two connected cenotes of Dos Ojos, famous for turquoise water, cave formations and easy snorkeling.",
+   "mapUrl": "https://maps.google.com/?q=Cenotes+Dos+Ojos+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-cenote-dos-ojos.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-playa-paraiso",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Playa Paraiso",
+   "description": "Relax on the white sand and gentle turquoise waves of Playa Paraiso, one of the most beautiful beaches near Tulum.",
+   "details": "Relax on the white sand and gentle turquoise waves of Playa Paraiso, one of the most beautiful beaches near Tulum.",
+   "mapUrl": "https://maps.google.com/?q=Playa+Paraiso+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-playa-paraiso.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-coba-ruins",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Coba Ruins",
+   "description": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "details": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "mapUrl": "https://maps.google.com/?q=Coba+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-coba-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-ek-balam",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Ek Balam",
+   "description": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "details": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "mapUrl": "https://maps.google.com/?q=Ek+Balam+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-ek-balam.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-valladolid",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Valladolid",
+   "description": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "details": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "mapUrl": "https://maps.google.com/?q=Valladolid+Yucatan+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-valladolid.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-yal-ku-lagoon",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Yal-Ku Lagoon",
+   "description": "Snorkel among colorful fish in the calm, turquoise waters of this natural lagoon near Akumal, ringed by mangroves.",
+   "details": "Snorkel among colorful fish in the calm, turquoise waters of this natural lagoon near Akumal, ringed by mangroves.",
+   "mapUrl": "https://maps.google.com/?q=Yal-Ku+Lagoon+Akumal",
+   "photos": [
+    "/images/site/photos/attraction-yal-ku-lagoon.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-xel-ha-park",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Xel-Ha Park",
+   "description": "Snorkel, float down the river and meet colorful parrots at this natural aquarium park on the Riviera Maya coast, by Xcaret.",
+   "details": "Snorkel, float down the river and meet colorful parrots at this natural aquarium park on the Riviera Maya coast, by Xcaret.",
+   "mapUrl": "https://maps.google.com/?q=Xel-Ha+Park+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-xel-ha-park.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-rio-secreto",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Rio Secreto",
+   "description": "Walk and swim through a spectacular underground river cave of stalactites and crystal-clear water near Playa del Carmen.",
+   "details": "Walk and swim through a spectacular underground river cave of stalactites and crystal-clear water near Playa del Carmen.",
+   "mapUrl": "https://maps.google.com/?q=Rio+Secreto+Playa+del+Carmen",
+   "photos": [
+    "/images/site/photos/attraction-rio-secreto.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-tulum-ruins",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Tulum Ruins",
+   "description": "Walk through an ancient Mayan walled city set on the cliffs above the Caribbean Sea.",
+   "details": "Walk through an ancient Mayan walled city set on the cliffs above the Caribbean Sea.",
+   "mapUrl": "https://maps.google.com/?q=Tulum+Archaeological+Zone",
+   "photos": [
+    "/images/site/photos/attraction-tulum-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-gran-cenote",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Gran Cenote",
+   "description": "Swim in the crystal-clear freshwater of one of Tulum's most beautiful cenotes, a natural pool framed by rock and jungle.",
+   "details": "Swim in the crystal-clear freshwater of one of Tulum's most beautiful cenotes, a natural pool framed by rock and jungle.",
+   "mapUrl": "https://maps.google.com/?q=Gran+Cenote+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-gran-cenote.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-cenote-dos-ojos",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Cenote Dos Ojos",
+   "description": "Explore the two connected cenotes of Dos Ojos, famous for turquoise water, cave formations and easy snorkeling.",
+   "details": "Explore the two connected cenotes of Dos Ojos, famous for turquoise water, cave formations and easy snorkeling.",
+   "mapUrl": "https://maps.google.com/?q=Cenotes+Dos+Ojos+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-cenote-dos-ojos.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-playa-paraiso",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Playa Paraiso",
+   "description": "Relax on the white sand and gentle turquoise waves of Playa Paraiso, one of the most beautiful beaches near Tulum.",
+   "details": "Relax on the white sand and gentle turquoise waves of Playa Paraiso, one of the most beautiful beaches near Tulum.",
+   "mapUrl": "https://maps.google.com/?q=Playa+Paraiso+Tulum",
+   "photos": [
+    "/images/site/photos/attraction-playa-paraiso.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-coba-ruins",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Coba Ruins",
+   "description": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "details": "Explore the jungle-covered Mayan city of Coba and climb Nohoch Mul, one of the tallest pyramids on the Yucatan Peninsula.",
+   "mapUrl": "https://maps.google.com/?q=Coba+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-coba-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-ek-balam",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Ek Balam",
+   "description": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "details": "Visit the ancient Mayan city of Ek Balam, where you can climb the great Acropolis for views over the surrounding jungle.",
+   "mapUrl": "https://maps.google.com/?q=Ek+Balam+Archaeological+Zone+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-ek-balam.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-valladolid",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Valladolid",
+   "description": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "details": "Stroll the colorful colonial streets of Valladolid, a charming Yucatan town with a historic convent and local markets.",
+   "mapUrl": "https://maps.google.com/?q=Valladolid+Yucatan+Mexico",
+   "photos": [
+    "/images/site/photos/attraction-valladolid.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-yal-ku-lagoon",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Yal-Ku Lagoon",
+   "description": "Snorkel among colorful fish in the calm, turquoise waters of this natural lagoon near Akumal, ringed by mangroves.",
+   "details": "Snorkel among colorful fish in the calm, turquoise waters of this natural lagoon near Akumal, ringed by mangroves.",
+   "mapUrl": "https://maps.google.com/?q=Yal-Ku+Lagoon+Akumal",
+   "photos": [
+    "/images/site/photos/attraction-yal-ku-lagoon.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-cancun-underwater-museum",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Cancun Underwater Museum",
+   "description": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "details": "Dive into an underwater art gallery with over 500 sculptures, promoting coral reef conservation.",
+   "mapUrl": "https://maps.google.com/?q=Cancun+Underwater+Museum+of+Art",
+   "photos": [
+    "/images/site/photos/reserve-attraction-underwater-museum.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-chichen-itza",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Chichen Itza",
+   "description": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "details": "Step back in time at this iconic Mayan archaeological site, home to the legendary El Castillo pyramid.",
+   "mapUrl": "https://maps.google.com/?q=Chichen+Itza",
+   "photos": [
+    "/images/site/photos/reserve-attraction-chichen-itza.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-xplor-park",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Xplor Park",
+   "description": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "details": "An exhilarating adventure park with zip-lines, underground rivers, and amphibious vehicles for thrill-seekers.",
+   "mapUrl": "https://maps.google.com/?q=Xplor+Park+Playa+del+Carmen",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xplor.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-xcaret-park",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Xcaret Park",
+   "description": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "details": "A spectacular eco-archaeological park that celebrates the culture and nature of Mexico.",
+   "mapUrl": "https://maps.google.com/?q=Xcaret+Park+Mexico",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-san-miguelito-ruins",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "San Miguelito Ruins",
+   "description": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "details": "Discover a small Mayan site in the Cancun Hotel Zone, set between the lagoon and the sea, next to the Mayan Museum.",
+   "mapUrl": "https://maps.google.com/?q=San+Miguelito+Archaeological+Site+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-san-miguelito-ruins.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-playa-delfines",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Playa Delfines",
+   "description": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "details": "Relax on one of Cancun's most beautiful public beaches: wide white sand, turquoise water and sweeping views of the Caribbean.",
+   "mapUrl": "https://maps.google.com/?q=Playa+Delfines+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-playa-delfines.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-la-isla-shopping-village",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "La Isla Shopping Village",
+   "description": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "details": "Stroll this open-air lagoonside shopping village in the Hotel Zone, with boutiques, restaurants and a panoramic ferris wheel.",
+   "mapUrl": "https://maps.google.com/?q=La+Isla+Shopping+Village+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-la-isla-shopping-village.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-mayan-museum-of-cancun",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Mayan Museum of Cancun",
+   "description": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "details": "See ancient Mayan artifacts and sculpture at the Mayan Museum, then walk through the archaeological site next door.",
+   "mapUrl": "https://maps.google.com/?q=Museo+Maya+de+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-mayan-museum-cancun.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-torre-escenica",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Torre Escenica",
+   "description": "Ride the rotating observation tower for panoramic views of the Nichupte lagoon, the Hotel Zone and the Caribbean Sea.",
+   "details": "Ride the rotating observation tower for panoramic views of the Nichupte lagoon, the Hotel Zone and the Caribbean Sea.",
+   "mapUrl": "https://maps.google.com/?q=Torre+Escenica+Cancun",
+   "photos": [
+    "/images/site/photos/attraction-torre-escenica.webp"
+   ]
+  }
+ }
+]

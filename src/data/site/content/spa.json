@@ -1,0 +1,87 @@
+[
+ {
+  "_id": "st-regis-spa",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "The Spa",
+   "subtitle": "An afternoon that undoes the year",
+   "description": "A sanctuary of calm with hydrotherapy pools, hammam and steam rooms, massages, facials and a full salon. Treatments can be booked through your concierge before or during your stay.",
+   "details": [
+    "Location: Lower level, main building",
+    "Hours: 8:00 AM – 11:00 PM"
+   ],
+   "amenities": [
+    "Treatments & Facilities: Massages; Steam room; Facials; Hydrotherapy pools; Hammam; Salon"
+   ],
+   "photos": [
+    "/images/site/photos/stregis-5.webp",
+    "/images/site/photos/stregis-4.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-spa",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "The Spa",
+   "subtitle": "An afternoon that undoes the year",
+   "description": "The spa offers hydrotherapy pools, a Turkish hammam and steam rooms, alongside a beauty salon and body treatments rooted in time-honoured techniques.",
+   "details": [
+    "Location: Lower level, main building",
+    "Hours: 8:00 AM – 11:00 PM"
+   ],
+   "amenities": [
+    "Treatments & Facilities: Hydrotherapy pools; Beauty salon; Turkish hammam; Body treatments; Steam rooms; Spa rituals"
+   ],
+   "photos": [
+    "/images/site/photos/edition-wellness-1.webp",
+    "/images/site/photos/edition-wellness-3.webp",
+    "/images/site/photos/edition-wellness-4.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-spa",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Waldorf Astoria Spa",
+   "subtitle": "Where innovation meets Mayan tradition",
+   "description": "Discover a sanctuary of transformation where innovation meets Mayan tradition. Our spa experience blends locally sourced oils, fresh garden herbs, and healing crystals with advanced techniques to create a journey of renewal. Inspired by the Mayan Tree of Life, every treatment is designed to restore balance and elevate your sense of well-being.",
+   "details": [
+    "Spa Hours: 9:00 AM – 7:00 PM, daily",
+    "Beauty Salon: 10:00 AM – 6:00 PM, daily"
+   ],
+   "amenities": [
+    "Treatments inspired by the gods: Blending modern innovation with the timeless traditions of Mayan culture, each treatment is thoughtfully crafted to guide you on a rejuvenating journey of relaxation.; Rituals: Drawn from ancient traditions, our spa rituals are designed to restore emotional balance, release energetic blockages, and reconnect with your inner essence.; Massages: Deeply relaxing from head to toe, our range of massages are inspired by local traditions.; Body treatments: Our body rituals offer a journey of renewal through time-honored ingredients such as Melipona honey, Copal resin, and Hikuri cactus. Each 100-minute treatment blends exfoliation, wraps, and expert massage.; Facials: Using carefully curated, prestige skincare and technology, our expert esthetician customizes each service to your individual needs and desired outcomes.",
+    "Hydrotherapy journey: Immerse yourself in a serene 60-minute hydrotherapy circuit, moving from the soothing warmth of the sauna and steam room to an outdoor pool with therapeutic water jets. A refreshing touch of cold therapy awakens the senses, perfectly preparing you for a deeply relaxing massage or body treatment.",
+    "The Yaxché Journey (signature treatment): This unique ritual is an inner journey to awaken and release our deepest emotions, a journey of personal discovery and healing, working on a spiritual, emotional, and physical plane to balance body, mind, and spirit.",
+    "Spa facilities: Beauty salon: Choose from our curated selection of salon treatments designed to leave you looking and feeling your best throughout your stay.; Steam room: Detoxify, relax, and rejuvenate as the soothing steam restores your body and mind.; Sauna: The tranquil embrace of therapeutic heat allows your body to detox, unwind, and restore."
+   ],
+   "photos": [
+    "/images/site/photos/waldorf-spa-hydrotherapy-pool.webp",
+    "/images/site/photos/waldorf-spa-copal-offerings.webp",
+    "/images/site/photos/waldorf-spa-beauty-salon.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-spa",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Velara Spa",
+   "subtitle": "A sanctuary of deep restoration",
+   "description": "Transition from the energy of the Riviera Maya into a sanctuary of deep restoration. Velara Spa is designed as a signature wellness destination, offering private treatment rooms, thermal experiences, and hydrotherapy. Personalized treatments, couples’ journeys, and restorative moments make wellness an integral part of every stay.",
+   "details": [],
+   "amenities": [
+    "Treatments & Facilities: Private treatment rooms; Thermal experiences; Hydrotherapy; Personalized treatments; Couples’ journeys"
+   ],
+   "photos": [
+    "/images/site/photos/park-hyatt-spa-velara-spa.webp"
+   ]
+  }
+ }
+]

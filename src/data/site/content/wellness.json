@@ -1,0 +1,194 @@
+[
+ {
+  "_id": "st-regis-yoga",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Salt & Soul Yoga"
+  }
+ },
+ {
+  "_id": "st-regis-soak",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Soak Rituals"
+  }
+ },
+ {
+  "_id": "st-regis-meditation",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Meditation"
+  }
+ },
+ {
+  "_id": "st-regis-rola-spin",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Rola Spin Classes"
+  }
+ },
+ {
+  "_id": "st-regis-hiit-pilates",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "HIIT · Pilates · Zumba"
+  }
+ },
+ {
+  "_id": "st-regis-latin-dance",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Latin Dance Classes"
+  }
+ },
+ {
+  "_id": "st-regis-aqua-zumba",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Aqua Zumba"
+  }
+ },
+ {
+  "_id": "st-regis-athletic-club",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Athletic Club"
+  }
+ },
+ {
+  "_id": "edition-salt-soul-yoga",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Salt & Soul Yoga"
+  }
+ },
+ {
+  "_id": "edition-rola-spin-classes",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Rola Spin Classes"
+  }
+ },
+ {
+  "_id": "edition-hiit-pilates-zumba",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "HIIT · Pilates · Zumba"
+  }
+ },
+ {
+  "_id": "edition-latin-dance-classes",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Latin Dance Classes"
+  }
+ },
+ {
+  "_id": "edition-aqua-zumba",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Aqua Zumba"
+  }
+ },
+ {
+  "_id": "edition-meditation",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Meditation"
+  }
+ },
+ {
+  "_id": "edition-technogym-cardio",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "TechnoGym & Peloton Cardio"
+  }
+ },
+ {
+  "_id": "edition-functional-training",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Strength & Functional Training"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-kayaking-paddle-boarding",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Kayaking & Paddle Boarding"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-golf-and-tennis",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "World-Class Golf and Tennis"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-yoga",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Yoga"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-fitness-center",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Fitness Center"
+  }
+ },
+ {
+  "_id": "park-hyatt-fitness-center",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Fitness Center"
+  }
+ },
+ {
+  "_id": "casa-nizuc-wellness-center",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Wellness Center"
+  }
+ },
+ {
+  "_id": "casa-nizuc-fitness-studio",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Fitness Studio"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dribblers",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Dribblers"
+  }
+ }
+]

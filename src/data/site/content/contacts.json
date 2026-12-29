@@ -1,0 +1,58 @@
+[
+ {
+  "_id": "main",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Diamond Club Vacations",
+   "email": "info@dcvacations.com",
+   "phone": "212-927-4000",
+   "whatsapp": "888-613-4470",
+   "instagram": "diamondclubpassover",
+   "website": "www.dcvacations.com",
+   "address": "5120 13th Avenue\nBrooklyn, NY 11219"
+  }
+ },
+ {
+  "_id": "passover",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Passover programs",
+   "email": "info@dcpassovervacations.com",
+   "phone": "212-927-4000",
+   "whatsapp": "888-613-4470",
+   "instagram": "diamondclubpassover",
+   "website": "www.dcpassovervacations.com",
+   "address": "5120 13th Avenue\nBrooklyn, NY 11219"
+  }
+ },
+ {
+  "_id": "guettaway",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Guettaway",
+   "email": "info@guettaways.com",
+   "phone": "",
+   "whatsapp": "347-699-6120",
+   "instagram": "guettaway_pesach",
+   "website": "www.guettaways.com",
+   "address": ""
+  }
+ },
+ {
+  "_id": "casa-nizuc",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Casa Nizuc, year-round",
+   "email": "Casanizuc@dcvacations.com",
+   "phone": "",
+   "whatsapp": "",
+   "instagram": "casanizuckosher",
+   "website": "",
+   "address": ""
+  }
+ }
+]

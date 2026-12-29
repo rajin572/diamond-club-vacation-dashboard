@@ -1,0 +1,210 @@
+[
+ {
+  "_id": "experience-1",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Diamond Club Reserve at Kanai"
+  }
+ },
+ {
+  "_id": "experience-2",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Guettaway a Diamond Club production"
+  }
+ },
+ {
+  "_id": "experience-3",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Casa Nizuc by DCV"
+  }
+ },
+ {
+  "_id": "experience-4",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Casa Nizuc (Year Round)"
+  }
+ },
+ {
+  "_id": "experience-5",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Wedding / Destination Event"
+  }
+ },
+ {
+  "_id": "experience-6",
+  "scope": "experience",
+  "isVisible": true,
+  "values": {
+   "title": "Private Event"
+  }
+ },
+ {
+  "_id": "referral-1",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Google Search"
+  }
+ },
+ {
+  "_id": "referral-2",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Instagram"
+  }
+ },
+ {
+  "_id": "referral-3",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Facebook"
+  }
+ },
+ {
+  "_id": "referral-4",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Passover Listings"
+  }
+ },
+ {
+  "_id": "referral-5",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Totally Jewish Travel"
+  }
+ },
+ {
+  "_id": "referral-6",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Email Blast"
+  }
+ },
+ {
+  "_id": "referral-7",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Newspaper"
+  }
+ },
+ {
+  "_id": "referral-8",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Returning Customer"
+  }
+ },
+ {
+  "_id": "referral-9",
+  "scope": "referral",
+  "isVisible": true,
+  "values": {
+   "title": "Other"
+  }
+ },
+ {
+  "_id": "community-1",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Sephardi"
+  }
+ },
+ {
+  "_id": "community-2",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Ashkenazi"
+  }
+ },
+ {
+  "_id": "community-3",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Chabad"
+  }
+ },
+ {
+  "_id": "community-4",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Modern Orthodox"
+  }
+ },
+ {
+  "_id": "community-5",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Yeshivish"
+  }
+ },
+ {
+  "_id": "community-6",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Chassidish"
+  }
+ },
+ {
+  "_id": "community-7",
+  "scope": "community",
+  "isVisible": true,
+  "values": {
+   "title": "Other"
+  }
+ },
+ {
+  "_id": "event-1",
+  "scope": "event",
+  "isVisible": true,
+  "values": {
+   "title": "Wedding"
+  }
+ },
+ {
+  "_id": "event-2",
+  "scope": "event",
+  "isVisible": true,
+  "values": {
+   "title": "Bar / Bat Mitzvah"
+  }
+ },
+ {
+  "_id": "event-3",
+  "scope": "event",
+  "isVisible": true,
+  "values": {
+   "title": "Private Celebration"
+  }
+ },
+ {
+  "_id": "event-4",
+  "scope": "event",
+  "isVisible": true,
+  "values": {
+   "title": "Corporate / Group Event"
+  }
+ }
+]

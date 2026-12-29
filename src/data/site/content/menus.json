@@ -1,0 +1,2762 @@
+[
+ {
+  "_id": "ashan-1",
+  "scope": "ashan-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Bread with Dips",
+   "titleEs": "Pan con dips",
+   "price": "MX$ 120.00",
+   "supplement": "",
+   "text": "Cauliflower dip, chimichurri and Casa Nizuc chiles. Vegan.",
+   "textEs": "Dip de coliflor, chimichurri y chiles Casa Nizuc. Vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-2",
+  "scope": "ashan-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Bluefin Tuna",
+   "titleEs": "Atún aleta azul",
+   "price": "MX$ 690.00",
+   "supplement": "MX$280",
+   "text": "Fresh bluefin tuna, puffed rice and crispy fried seaweed, balancing freshness with delicate marine aromas. Contains soy.",
+   "textEs": "Atún fresco aleta azul, arroz inflado y algas fritas; un juego de frescura y aromas marinos. Contiene soya.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-3",
+  "scope": "ashan-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Beef Carpaccio",
+   "titleEs": "Carpaccio de res",
+   "price": "MX$ 580.00",
+   "supplement": "MX$180",
+   "text": "Thinly sliced beef with olive oil, capers and garlic confit. Gluten free.",
+   "textEs": "Láminas finas de res con aceite de oliva, alcaparras y ajo confitado. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-4",
+  "scope": "ashan-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Crispy Rice",
+   "titleEs": "Arroz crujiente",
+   "price": "MX$ 490.00",
+   "supplement": "",
+   "text": "Golden crispy rice, avocado and braised short rib, with pickled red onion and toasted sesame seeds.",
+   "textEs": "Arroz dorado y crujiente, aguacate y short rib braseado, con cebolla morada y ajonjolí tostado.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-5",
+  "scope": "ashan-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Smoked Brisket Tacos",
+   "titleEs": "Tacos de brisket ahumado",
+   "price": "MX$ 580.00",
+   "supplement": "MX$180",
+   "text": "Slow-smoked beef brisket served with avocado cream and fresh cilantro.",
+   "textEs": "Brisket de res ahumado lentamente, acompañado de crema de aguacate y cilantro fresco.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-6",
+  "scope": "ashan-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Ashan Salad",
+   "titleEs": "Ensalada Ashan",
+   "price": "MX$ 410.00",
+   "supplement": "",
+   "text": "Fresh, crisp lettuce, house-made Caesar dressing and croutons with garlic confit. Vegan; gluten free.",
+   "textEs": "Lechugas frescas y crujientes, aderezo César de la casa y crutones con ajo confitado. Vegano; sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-7",
+  "scope": "ashan-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Heirloom Tomato Salad",
+   "titleEs": "Ensalada de betabel y tomates heirloom",
+   "price": "MX$ 410.00",
+   "supplement": "",
+   "text": "Heirloom tomatoes with fresh herbs, extra-virgin olive oil, vinegar and vegan feta. Gluten free; vegan.",
+   "textEs": "Tomates heirloom, hierbas frescas, aceite de oliva extra virgen, vinagre y feta vegano. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-8",
+  "scope": "ashan-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Leek & Potato Velouté",
+   "titleEs": "Crema de poro y papa",
+   "price": "MX$ 310.00",
+   "supplement": "",
+   "text": "Leek and potato velouté simmered in vegetable broth, with extra-virgin olive oil and fresh chives. Gluten free; vegan.",
+   "textEs": "Crema de poro y papa cocinada en fondo de vegetales, con aceite de oliva extra virgen y cebollín fresco. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-9",
+  "scope": "ashan-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Fire-Grilled Zarandeado Fish",
+   "titleEs": "Pescado zarandeado",
+   "price": "MX$ 1,290.00",
+   "supplement": "",
+   "text": "Fresh fish marinated with spices and citrus, grilled over glowing embers until delicately charred and smoky outside while remaining succulent within. Gluten free.",
+   "textEs": "Pescado fresco marinado con especias y cítricos, terminado sobre la brasa hasta lograr una piel delicadamente ahumada y una carne jugosa. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-10",
+  "scope": "ashan-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Ember-Grilled Hamachi",
+   "titleEs": "Hamachi a la brasa",
+   "price": "MX$ 980.00",
+   "supplement": "",
+   "text": "Fresh hamachi grilled over embers and served with olive oil, lemon and aromatic herbs. Gluten free.",
+   "textEs": "Hamachi fresco cocinado sobre brasas, acompañado de aceite de oliva, limón y hierbas aromáticas. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-11",
+  "scope": "ashan-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Rib Eye",
+   "titleEs": "",
+   "price": "MX$ 1,350.00",
+   "supplement": "",
+   "text": "A flavorful beef cut grilled over embers, with a satisfying texture. Gluten free.",
+   "textEs": "Corte de res asado a la brasa, de textura firme y sabor profundo. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-12",
+  "scope": "ashan-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Teres Major/Petit Filet",
+   "titleEs": "",
+   "price": "MX$ 990.00",
+   "supplement": "",
+   "text": "Tender beef cut, cooked to your preferred doneness. Gluten free.",
+   "textEs": "Corte tierno de res, cocinado al punto deseado. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-13",
+  "scope": "ashan-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Lamb Chops",
+   "titleEs": "Chuletas de cordero",
+   "price": "MX$ 1,900.00",
+   "supplement": "MX$650",
+   "text": "Lamb chops seared over glowing embers. Gluten free.",
+   "textEs": "Chuletas de cordero selladas a la brasa. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-14",
+  "scope": "ashan-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Cowboy",
+   "titleEs": "",
+   "price": "MX$ 1,650.00",
+   "supplement": "MX$350",
+   "text": "Premium bone-in ribeye cut grilled over glowing embers. Gluten free.",
+   "textEs": "Corte premium de res asado a las brasas. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-15",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "French Fries",
+   "titleEs": "Papas fritas",
+   "price": "MX$ 240.00",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-16",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Ember-Grilled Asparagus",
+   "titleEs": "Espárragos a la brasa",
+   "price": "MX$ 240.00",
+   "supplement": "",
+   "text": "Fresh asparagus finished over the embers, with an extra-virgin olive oil emulsion and crisp garlic chips. Gluten free; vegan.",
+   "textEs": "Espárragos frescos terminados sobre la brasa, con emulsión de aceite de oliva extra virgen y chips de ajo. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-17",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Smoked Green Beans",
+   "titleEs": "Ejotes ahumados",
+   "price": "MX$ 220.00",
+   "supplement": "",
+   "text": "Lightly smoked, fire-grilled green beans with black garlic and hazelnut mousse. Gluten free; vegan.",
+   "textEs": "Terminados sobre el fuego y ligeramente ahumados, acompañados de ajo negro y una delicada mousse de avellana. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-18",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Truffle-Scented Mashed Potatoes",
+   "titleEs": "Puré de papa con aroma de trufa",
+   "price": "MX$ 240.00",
+   "supplement": "",
+   "text": "Creamy mashed potatoes delicately infused with truffle. Gluten free; vegan.",
+   "textEs": "Puré de papa cremoso, delicadamente perfumado con trufa. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-19",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Glazed Carrots",
+   "titleEs": "Zanahorias glaseadas",
+   "price": "MX$ 220.00",
+   "supplement": "",
+   "text": "Slow-roasted carrots finished with a balsamic glaze and aromatic pixtle. Gluten free; vegan.",
+   "textEs": "Zanahorias asadas lentamente, terminadas con glaseado de vinagre balsámico y un toque aromático de pixtle. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-20",
+  "scope": "ashan-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Confit Artichoke Hearts",
+   "titleEs": "Corazones de alcachofa confitados",
+   "price": "MX$ 240.00",
+   "supplement": "",
+   "text": "Tender artichoke hearts slowly confited in coconut oil and infused with lemongrass. Gluten free; vegan.",
+   "textEs": "Tiernos corazones de alcachofa confitados lentamente en aceite de coco y aromatizados con zacate limón. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-21",
+  "scope": "ashan-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Chicken Thighs with Aromatic Rice",
+   "titleEs": "Muslos de pollo con arroz aromático",
+   "price": "MX$ 650.00",
+   "supplement": "",
+   "text": "Marinated, slow-cooked chicken thighs served with aromatic rice and fresh herbs. Gluten free.",
+   "textEs": "Muslos de pollo marinados y cocinados lentamente, acompañados de arroz aromático y hierbas frescas. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-22",
+  "scope": "ashan-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Chef’s Burger",
+   "titleEs": "Hamburguesa del chef",
+   "price": "MX$ 580.00",
+   "supplement": "",
+   "text": "Juicy beef topped with onion jam, beef bacon and truffle honey, served with potatoes.",
+   "textEs": "Jugosa carne de res, mermelada de cebolla, tocino de res y miel de trufa, servida con papas.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-23",
+  "scope": "ashan-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Beef Marrow Bones with Rib Eye Cubes",
+   "titleEs": "Tuétanos de res con cubitos de Rib Eye",
+   "price": "MX$ 740.00",
+   "supplement": "",
+   "text": "Marrow bones roasted in a charcoal oven, served with house-made tortillas and Mexican-style refried beans. Gluten free.",
+   "textEs": "Tuétanos horneados en horno de brasa, servidos con tortillas hechas en casa y frijoles refritos al estilo mexicano. Sin gluten.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-24",
+  "scope": "ashan-tab-7-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Cocoa Fondant",
+   "titleEs": "Fondant de cacao",
+   "price": "MX$ 360.00",
+   "supplement": "",
+   "text": "Warm chocolate cake with a molten center, cocoa crumble and vanilla ice cream. Gluten free; vegan.",
+   "textEs": "Bizcocho de chocolate caliente con centro líquido, crumble de cacao y helado de vainilla. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-25",
+  "scope": "ashan-tab-7-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Amarena Velvet",
+   "titleEs": "",
+   "price": "MX$ 360.00",
+   "supplement": "",
+   "text": "A creamy espresso dessert with Amarena cherries and marinated blueberries. Gluten free; vegan.",
+   "textEs": "Textura cremosa de café espresso, cerezas Amarena y arándanos marinados. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-26",
+  "scope": "ashan-tab-7-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Crème Brûlée",
+   "titleEs": "Crème brûlée",
+   "price": "MX$ 360.00",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-27",
+  "scope": "ashan-tab-7-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Apple and Walnut Crumble with Vanilla Ice Cream",
+   "titleEs": "Crumble de manzana y nuez con helado de vainilla",
+   "price": "MX$ 360.00",
+   "supplement": "",
+   "text": "Vegan; contains nuts.",
+   "textEs": "Vegano; contiene nueces.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-28",
+  "scope": "ashan-tab-7-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Assorted Ice Creams",
+   "titleEs": "Helados variados",
+   "price": "MX$ 290.00",
+   "supplement": "",
+   "text": "Dulce de leche, cookies & cream or cotton candy. Gluten free; vegan.",
+   "textEs": "Dulce de leche, galletas con crema o algodón de azúcar. Sin gluten; vegano.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-29",
+  "scope": "ashan-tab-8-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Americano Zaj",
+   "titleEs": "",
+   "price": "MX$ 390.00",
+   "supplement": "",
+   "text": "A fragrant hot Americano infused with kosher elderflower syrup and star anise.",
+   "textEs": "Aromático espresso americano caliente, infusionado con jarabe de flor de saúco kosher y anís estrella.",
+   "tag": "Hot · Kosher Pareve",
+   "tagEs": "Caliente · Kosher Parve"
+  }
+ },
+ {
+  "_id": "ashan-30",
+  "scope": "ashan-tab-8-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Tonic Kfar",
+   "titleEs": "",
+   "price": "MX$ 390.00",
+   "supplement": "",
+   "text": "Bright tonic water and grapefruit juice paired with a short espresso.",
+   "textEs": "Refrescante agua tónica y jugo de toronja, acompañados de un espresso corto.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "ashan-31",
+  "scope": "ashan-tab-8-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Affogato Eilat",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Pareve mango ice cream finished with a double espresso and fresh mint.",
+   "textEs": "Helado de mango parve terminado con doble espresso y menta fresca.",
+   "tag": "Iced · Kosher Pareve",
+   "tagEs": "Frío · Kosher Parve"
+  }
+ },
+ {
+  "_id": "ashan-32",
+  "scope": "ashan-tab-8-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Tonic Hermon",
+   "titleEs": "",
+   "price": "MX$ 390.00",
+   "supplement": "",
+   "text": "Tonic water and coconut water with a few drops of kosher vanilla syrup and a shot of espresso, served cold.",
+   "textEs": "Agua tónica y agua de coco con unas gotas de jarabe de vainilla kosher y un espresso, servido frío.",
+   "tag": "Iced · Kosher Pareve",
+   "tagEs": "Frío · Kosher Parve"
+  }
+ },
+ {
+  "_id": "ashan-33",
+  "scope": "ashan-tab-8-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Americano Jerico",
+   "titleEs": "",
+   "price": "MX$ 390.00",
+   "supplement": "",
+   "text": "A warming hot Americano with dehydrated guava and a cinnamon stick.",
+   "textEs": "Reconfortante espresso americano caliente con guayaba deshidratada y canela en rama.",
+   "tag": "Hot · Kosher Pareve",
+   "tagEs": "Caliente · Kosher Parve"
+  }
+ },
+ {
+  "_id": "zait-1",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Beet Salad",
+   "titleEs": "Ensalada de betabel rostizado",
+   "price": "",
+   "supplement": "",
+   "text": "Roasted beets, plant-based feta, pistachios, pomegranate vinaigrette, and fresh mint.",
+   "textEs": "Betabel rostizado, queso feta vegetal, pistache, vinagreta de granada y menta fresca.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-2",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Charred Eggplant",
+   "titleEs": "Berenjena Tatemada",
+   "price": "",
+   "supplement": "",
+   "text": "Charred eggplant, tahini, pomegranate, and extra-virgin olive oil.",
+   "textEs": "Berenjena tatemada, tahini, granada y aceite de oliva extra virgen.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-3",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Traditional Tabbouleh",
+   "titleEs": "Tabulé Tradicional",
+   "price": "",
+   "supplement": "",
+   "text": "Bulgur wheat, parsley, fresh mint, heirloom tomatoes, and lemon.",
+   "textEs": "Trigo bulgur, perejil, menta fresca, tomate heirloom y limón.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-4",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Plant-Based Labneh",
+   "titleEs": "Labneh Vegetal",
+   "price": "",
+   "supplement": "",
+   "text": "Creamy plant-based yogurt, za'atar, extra-virgin olive oil, and Kalamata olives.",
+   "textEs": "Yogur vegetal de textura cremosa, za'atar, aceite de oliva extra virgen y aceitunas Kalamata.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-5",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Artisanal Falafel",
+   "titleEs": "Falafel Artesanal",
+   "price": "",
+   "supplement": "",
+   "text": "Chickpea fritters with cilantro and Middle Eastern spices.",
+   "textEs": "Croquetas de garbanzo con cilantro y especias de Medio Oriente.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-6",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Greek Salad",
+   "titleEs": "Ensalada Griega",
+   "price": "",
+   "supplement": "",
+   "text": "Cucumber, heirloom tomatoes, red onion, Kalamata olives, and plant-based feta.",
+   "textEs": "Pepino, tomate heirloom, cebolla morada, aceitunas Kalamata y queso feta vegetal.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-7",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Smoked Baba Ganoush",
+   "titleEs": "Baba Ganoush Ahumado",
+   "price": "",
+   "supplement": "",
+   "text": "Smoked eggplant, lemon, and extra-virgin olive oil.",
+   "textEs": "Berenjena ahumada, limón y aceite de oliva extra virgen.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-8",
+  "scope": "zait-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Tomato Confit",
+   "titleEs": "Confitura de Tomate",
+   "price": "",
+   "supplement": "",
+   "text": "Slow-confit tomatoes, black olives, fresh thyme, and artisanal bread.",
+   "textEs": "Tomates confitados, aceitunas negras, tomillo fresco y pan artesanal.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-9",
+  "scope": "zait-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Tomato Soup",
+   "titleEs": "Sopa de tomate rostizado",
+   "price": "",
+   "supplement": "",
+   "text": "Fresh basil, pistachio, and caramelized shallot emulsion.",
+   "textEs": "Albahaca fresca, pistache y emulsión de echalote caramelizado.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-10",
+  "scope": "zait-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Lamb Kebab",
+   "titleEs": "Kebab de Cordero",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled lamb kebabs with herbs, Mediterranean spices and tahini sauce.",
+   "textEs": "Brochetas de cordero a la parrilla con hierbas, especias mediterráneas y salsa tahini.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-11",
+  "scope": "zait-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Phyllo Cigars with White Fish",
+   "titleEs": "Cigarrillos de Pasta Filo con Pescado",
+   "price": "",
+   "supplement": "",
+   "text": "Crispy phyllo rolls filled with white fish, herbs, and spices.",
+   "textEs": "Rollitos crujientes de pasta filo rellenos de pescado blanco con hierbas y especias.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-12",
+  "scope": "zait-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Beef Kebab",
+   "titleEs": "Kebab de Res",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled beef kebabs with aromatic spices and mint and green mango chimichurri.",
+   "textEs": "Brochetas de res a la parrilla con especias aromáticas y chimichurri de menta y mango verde.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-13",
+  "scope": "zait-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Heirloom Tomato Salad",
+   "titleEs": "Ensalada de tomate heirloom",
+   "price": "",
+   "supplement": "",
+   "text": "Heirloom tomatoes, endives, red onion, baby greens, roasted beets and red wine vinaigrette.",
+   "textEs": "Tomates heirloom, endivias, cebolla morada, hojas tiernas, betabel rostizado y vinagreta de vino tinto.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-14",
+  "scope": "zait-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Baby Spinach Salad",
+   "titleEs": "Ensalada de espinaca baby",
+   "price": "",
+   "supplement": "",
+   "text": "Dehydrated pear, candied walnuts, Kalamata olives, and honey-Dijon vinaigrette.",
+   "textEs": "Pera deshidratada, nueces caramelizadas, aceitunas Kalamata y vinagreta de miel y Dijon.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-15",
+  "scope": "zait-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Catch of the Day",
+   "titleEs": "Pesca del Día",
+   "price": "",
+   "supplement": "",
+   "text": "Daily fresh catch, grilled or wood-fired, served with Mediterranean vegetables and preserved lemon sauce.",
+   "textEs": "Selección fresca del día, preparada a la parrilla o al fuego de leña, acompañada de vegetales mediterráneos y salsa de limón en conserva.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-16",
+  "scope": "zait-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Braised Short Rib",
+   "titleEs": "Short rib braseado",
+   "price": "",
+   "supplement": "",
+   "text": "Slow-braised for 18 hours, served with Yukon Gold potato purée and kosher red wine reduction.",
+   "textEs": "Cocinado lentamente durante 18 horas, con puré de papa Yukon Gold y reducción de vino tinto kosher.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-17",
+  "scope": "zait-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Atlantic Salmon",
+   "titleEs": "Salmón del Atlántico",
+   "price": "",
+   "supplement": "",
+   "text": "Za'atar crust, roasted cauliflower purée, and plant-based lemon beurre blanc.",
+   "textEs": "Costra de za'atar, puré de coliflor rostizada y beurre blanc vegetal al limón.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-18",
+  "scope": "zait-tab-4-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Oven-Roasted Free-Range Chicken",
+   "titleEs": "Pollo de Libre Pastoreo al Horno",
+   "price": "",
+   "supplement": "",
+   "text": "Marinated chicken with lemon, garlic, oregano and za’atar, with baby potatoes and seasonal vegetables.",
+   "textEs": "Pollo marinado con limón, ajo, orégano y za’atar, con papas cambray y vegetales de temporada.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-19",
+  "scope": "zait-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Osso Buco Ravioli",
+   "titleEs": "Ravioles de Ossobuco",
+   "price": "",
+   "supplement": "",
+   "text": "Fresh pasta filled with slow-cooked osso buco, served with a rich meat reduction and fresh mint oil.",
+   "textEs": "Pasta fresca rellena de ossobuco cocinado lentamente, acompañada de una intensa reducción de carne y aceite de menta fresca.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-20",
+  "scope": "zait-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Grilled Vegetable Lasagna",
+   "titleEs": "Lasaña de Vegetales a la Parrilla",
+   "price": "",
+   "supplement": "",
+   "text": "Fresh pasta layered with carefully grilled seasonal vegetables, finished with a delicate traditional aioli infused with truffle.",
+   "textEs": "Láminas de pasta fresca intercaladas con vegetales de temporada cuidadosamente asados a la parrilla, terminadas con un delicado alioli tradicional perfumado con trufa.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-21",
+  "scope": "zait-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Truffle Gnocchi",
+   "titleEs": "Gnocchi con Trufa",
+   "price": "",
+   "supplement": "",
+   "text": "Delicate potato gnocchi enveloped in a creamy sauce and perfumed with the distinctive aroma of truffle.",
+   "textEs": "Gnocchi de papa de textura delicada, bañados en una salsa cremosa y perfumados con el intenso aroma de la trufa.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-22",
+  "scope": "zait-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Pavlova",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Crisp meringue, white chocolate Magnum, cocoa nibs, a selection of berries, and passion fruit crémeux.",
+   "textEs": "Merengue crujiente, magnum de chocolate blanco, nibs de cacao, selección de frutos rojos y cremoso de maracuyá.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-23",
+  "scope": "zait-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Chocolate Cake",
+   "titleEs": "Pastel de Chocolate",
+   "price": "",
+   "supplement": "",
+   "text": "Intense chocolate cake with a crisp chocolate crust and moist center, served with whipped cream and vanilla ice cream.",
+   "textEs": "Chocolate intenso, corteza crujiente de chocolate y centro húmedo, acompañado de crema batida y helado de vainilla.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-24",
+  "scope": "zait-tab-6-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Baklava Crust",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Baklava, hazelnut, walnut, rose essence, berries, and caramel ice cream.",
+   "textEs": "Baklava, avellana, nuez, aroma de rosas, frutos rojos y helado de caramelo.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-25",
+  "scope": "zait-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Chocolate",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-26",
+  "scope": "zait-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Vanilla",
+   "titleEs": "Vainilla",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-27",
+  "scope": "zait-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Caramel",
+   "titleEs": "Caramelo",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "zait-28",
+  "scope": "zait-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Lemon",
+   "titleEs": "Limón",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-1",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Single Espresso",
+   "titleEs": "Espresso Sencillo",
+   "price": "$70",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-2",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Double Espresso",
+   "titleEs": "Espresso Doble",
+   "price": "$85",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-3",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Lungo Espresso",
+   "titleEs": "Lungo",
+   "price": "$95",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-4",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Americano Coffee",
+   "titleEs": "Espresso Americano",
+   "price": "$105",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-5",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Caffè Latte",
+   "titleEs": "Latte",
+   "price": "$130",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-6",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Cappuccino",
+   "titleEs": "Capuchino",
+   "price": "$130",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-7",
+  "scope": "noam-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Caffè Mocha",
+   "titleEs": "Mocachino",
+   "price": "$145",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-8",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Vanilla",
+   "titleEs": "Vainilla",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-9",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Cinnamon",
+   "titleEs": "Canela",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-10",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Hazelnut",
+   "titleEs": "Avellana",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-11",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Almond",
+   "titleEs": "Almendra",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-12",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Irish Cream",
+   "titleEs": "Crema Irlandesa",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-13",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Dark Chocolate",
+   "titleEs": "Chocolate Oscuro",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-14",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Elderflower",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-15",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Chai Tea",
+   "titleEs": "Té Chai",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-16",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Raspberry",
+   "titleEs": "Frambuesa",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-17",
+  "scope": "noam-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Lychee",
+   "titleEs": "Lichi",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-18",
+  "scope": "noam-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Nahi",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "Orange juice, sparkling water & espresso",
+   "textEs": "Jugo de naranja, agua mineral y espresso",
+   "tag": "Citrus Espresso Tonic",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-19",
+  "scope": "noam-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Tamar",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "Raspberry syrup, tonic water & espresso",
+   "textEs": "Jarabe de frambuesa, agua tónica y espresso",
+   "tag": "Raspberry Espresso Tonic",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-20",
+  "scope": "noam-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Chai Style",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "Chai tea syrup, ginger syrup & milk",
+   "textEs": "Jarabe de té chai, jarabe de jengibre y leche",
+   "tag": "Spiced Chai Latte",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-21",
+  "scope": "noam-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Simja",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "Elderflower syrup, tonic water & espresso",
+   "textEs": "Jarabe de elderflower, agua tónica y espresso",
+   "tag": "Floral Espresso Tonic",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-22",
+  "scope": "noam-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Shira",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "Fresh mint, lime juice, simple syrup & espresso",
+   "textEs": "Menta fresca, jugo de limón, jarabe natural y espresso",
+   "tag": "Mint Citrus Espresso",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-23",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Pepsi",
+   "titleEs": "",
+   "price": "$85",
+   "supplement": "",
+   "text": "355 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-24",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Pepsi Black",
+   "titleEs": "",
+   "price": "$65",
+   "supplement": "",
+   "text": "237 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-25",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Squirt Grapefruit",
+   "titleEs": "Squirt",
+   "price": "$65",
+   "supplement": "",
+   "text": "237 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-26",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Squirt Light",
+   "titleEs": "",
+   "price": "$65",
+   "supplement": "",
+   "text": "237 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-27",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Apple Soda",
+   "titleEs": "Manzanita",
+   "price": "$65",
+   "supplement": "",
+   "text": "237 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-28",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "7 Up Lemon-Lime",
+   "titleEs": "7 Up",
+   "price": "$65",
+   "supplement": "",
+   "text": "237 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-29",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Schweppes Tonic Water",
+   "titleEs": "Agua Quina Schweppes",
+   "price": "$85",
+   "supplement": "",
+   "text": "296 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-30",
+  "scope": "noam-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Jumex Orange Juice",
+   "titleEs": "Jugo Jumex Naranja",
+   "price": "$55",
+   "supplement": "",
+   "text": "335 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-31",
+  "scope": "noam-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Sparkling Water",
+   "titleEs": "Agua Mineral",
+   "price": "$65",
+   "supplement": "",
+   "text": "300 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-32",
+  "scope": "noam-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Topo Chico",
+   "titleEs": "Topo Chico Mineral",
+   "price": "$90",
+   "supplement": "",
+   "text": "600 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-33",
+  "scope": "noam-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Perrier Can",
+   "titleEs": "Perrier Lata",
+   "price": "$120",
+   "supplement": "",
+   "text": "330 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-34",
+  "scope": "noam-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "S.Pellegrino",
+   "titleEs": "",
+   "price": "$170",
+   "supplement": "",
+   "text": "750 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-35",
+  "scope": "noam-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Perrier Bottle",
+   "titleEs": "Perrier",
+   "price": "$180",
+   "supplement": "",
+   "text": "750 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-36",
+  "scope": "noam-tab-3-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Red Bull",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "250 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-37",
+  "scope": "noam-tab-3-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Red Bull Sugar Free",
+   "titleEs": "",
+   "price": "$150",
+   "supplement": "",
+   "text": "250 ml",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-38",
+  "scope": "noam-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Butter Croissant",
+   "titleEs": "Croissant de Mantequilla",
+   "price": "",
+   "supplement": "",
+   "text": "Classic butter croissant, delicately laminated and freshly baked.",
+   "textEs": "Hojaldre artesanal, delicadamente laminado y horneado al momento.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-39",
+  "scope": "noam-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Pain au Chocolat",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "French-style laminated pastry filled with rich chocolate.",
+   "textEs": "Hojaldre francés con corazón de chocolate.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-40",
+  "scope": "noam-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Croissant Roll",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Artisanal laminated pastry, crisp on the outside and delicately tender within.",
+   "textEs": "Hojaldre artesanal, crujiente por fuera y delicadamente suave al centro.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-41",
+  "scope": "noam-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Pistachio Croissant",
+   "titleEs": "Croissant de Pistache",
+   "price": "",
+   "supplement": "",
+   "text": "French-style croissant filled with silky pistachio cream.",
+   "textEs": "Hojaldre francés relleno de fina crema de pistache.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-42",
+  "scope": "noam-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Nutella",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Soft-baked cookie with a luscious chocolate-hazelnut center.",
+   "textEs": "Galleta suave con centro cremoso de chocolate y avellana.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-43",
+  "scope": "noam-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Chocolate & Marshmallow",
+   "titleEs": "Chocolate & Malvavisco",
+   "price": "",
+   "supplement": "",
+   "text": "Chocolate cookie with a delicate marshmallow center and rich cocoa notes.",
+   "textEs": "Galleta suave con centro cremoso de chocolate y avellana.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-44",
+  "scope": "noam-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Pistachio",
+   "titleEs": "Pistache",
+   "price": "",
+   "supplement": "",
+   "text": "Soft pistachio cookie with a delicately crisp finish.",
+   "textEs": "Galleta suave de pistache con textura delicadamente crujiente.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-45",
+  "scope": "noam-tab-5-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Matcha",
+   "titleEs": "",
+   "price": "",
+   "supplement": "",
+   "text": "Soft Japanese matcha cookie with delicate green tea aromas.",
+   "textEs": "Galleta de té verde japonés, suave y aromática.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-46",
+  "scope": "noam-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Grilled Vegetable Ciabatta",
+   "titleEs": "Chapata de Vegetales al Grill",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled seasonal vegetables, chipotle hummus and fresh spinach.",
+   "textEs": "Vegetales a la parrilla, hummus de chipotle y espinaca fresca.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-47",
+  "scope": "noam-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Smoked Salmon Bagel",
+   "titleEs": "Bagel de Salmón Ahumado",
+   "price": "",
+   "supplement": "",
+   "text": "Smoked salmon, hard-boiled egg, capers and cream cheese.",
+   "textEs": "Salmón ahumado, huevo cocido, alcaparras y queso crema.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-48",
+  "scope": "noam-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Mozzarella & Tomato Baguette",
+   "titleEs": "Baguette de Mozzarella & Tomate",
+   "price": "",
+   "supplement": "",
+   "text": "Fresh mozzarella, ripe tomatoes, arugula and basil dressing.",
+   "textEs": "Mozzarella fresca, tomates maduros, arúgula y aderezo de albahaca.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-49",
+  "scope": "noam-tab-6-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Falafel Pita Roll",
+   "titleEs": "Pita Roll de Falafel",
+   "price": "",
+   "supplement": "",
+   "text": "Artisanal falafel, hummus, pickles and yogurt.",
+   "textEs": "Falafel artesanal, hummus, pepinillos y yogur.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-50",
+  "scope": "noam-tab-7-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Chicken & Pesto Focaccia",
+   "titleEs": "Focaccia de Pollo & Pesto",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled chicken, pareve basil pesto and heirloom tomatoes on artisanal focaccia.",
+   "textEs": "Pollo a la parrilla, pesto de albahaca parve y tomates heirloom en focaccia artesanal.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-51",
+  "scope": "noam-tab-7-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Grilled Beef Pita Roll",
+   "titleEs": "Pita Roll de Res a la Parrilla",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled beef, pareve tzatziki, fresh cucumber and red onion.",
+   "textEs": "Res a la parrilla, tzatziki parve, pepino fresco y cebolla morada.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-52",
+  "scope": "noam-tab-7-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Grilled Chicken Pita Roll",
+   "titleEs": "Pita Roll de Pollo a la Parrilla",
+   "price": "",
+   "supplement": "",
+   "text": "Grilled chicken, pareve jocoque, crisp lettuce and tomato.",
+   "textEs": "Pollo a la parrilla, jocoque parve, lechuga fresca y tomate.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-53",
+  "scope": "noam-tab-8-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Seasonal Hand-Held Fruit",
+   "titleEs": "Fruta de Mano de Temporada",
+   "price": "",
+   "supplement": "",
+   "text": "Seasonal selection of fresh hand-held fruits.",
+   "textEs": "Selección de frutas frescas de temporada.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-54",
+  "scope": "noam-tab-8-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Tropical Fruit Cup",
+   "titleEs": "Vaso de Frutas Tropicales",
+   "price": "",
+   "supplement": "",
+   "text": "Freshly cut selection of tropical fruits.",
+   "textEs": "Selección de frutas tropicales frescas, cortadas al momento.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-55",
+  "scope": "noam-tab-8-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Tropical Fruit Parfait",
+   "titleEs": "Parfait de Frutas Tropicales",
+   "price": "",
+   "supplement": "",
+   "text": "Creamy yogurt layered with tropical fruits and toasted hazelnuts.",
+   "textEs": "Yogur cremoso, frutas tropicales y avellanas tostadas.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-56",
+  "scope": "noam-tab-8-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Forest Berry Parfait",
+   "titleEs": "Parfait de Frutos del Bosque",
+   "price": "",
+   "supplement": "",
+   "text": "Creamy yogurt layered with forest berries and toasted almonds.",
+   "textEs": "Yogur cremoso, frutos del bosque y almendras tostadas.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "noam-57",
+  "scope": "noam-tab-8-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Strawberries & Vanilla Cream",
+   "titleEs": "Fresas & Crema de Vainilla",
+   "price": "",
+   "supplement": "",
+   "text": "Fresh strawberries, vanilla cream and delicate tapioca pearls.",
+   "textEs": "Fresas frescas, crema de vainilla y delicada tapioca.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-1",
+  "scope": "shabbat-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Grape Juice",
+   "titleEs": "Jugo de uva",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-2",
+  "scope": "shabbat-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Individual Crown Challah",
+   "titleEs": "Jalá individual en corona",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-3",
+  "scope": "shabbat-tab-1-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Salt",
+   "titleEs": "Sal",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-4",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Hummus with olive oil, za’atar and whole chickpeas",
+   "titleEs": "Hummus con aceite de oliva, za’atar y garbanzos enteros",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-5",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Moroccan Matbucha",
+   "titleEs": "Matbucha marroquí",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-6",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Baba Ganoush",
+   "titleEs": "Baba ganoush",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-7",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Charred Eggplant Carpaccio with Tehina",
+   "titleEs": "Carpaccio de berenjena tatemada con tahina",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-8",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Charred Hot Peppers & Green Picante Schug",
+   "titleEs": "Chiles tatemados y schug verde picante",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-9",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Traditional Gefilte Fish with Red Horseradish",
+   "titleEs": "Gefilte fish tradicional con rábano picante rojo",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-10",
+  "scope": "shabbat-tab-1-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Pickles & Olives",
+   "titleEs": "Pepinillos y aceitunas",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-11",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Beetroot Salad",
+   "titleEs": "Ensalada de Betabel Rostizado",
+   "price": "",
+   "supplement": "",
+   "text": "Orange segments, pistachios, pomegranate, fresh mint and citrus vinaigrette.",
+   "textEs": "Gajos de naranja, pistaches, granada, menta fresca y vinagreta cítrica.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-12",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Heirloom Tomato Salad",
+   "titleEs": "Ensalada de Tomates Heirloom",
+   "price": "",
+   "supplement": "",
+   "text": "Pickled shallots, basil, za’atar, aged balsamic and extra virgin olive oil.",
+   "textEs": "Chalotes encurtidos, albahaca, za’atar, balsámico añejado y aceite de oliva extra virgen.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-13",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Cauliflower",
+   "titleEs": "Coliflor Rostizada",
+   "price": "",
+   "supplement": "",
+   "text": "Green tahini, toasted almonds, pickled red onion and preserved lemon.",
+   "textEs": "Tahina verde, almendras tostadas, cebolla morada encurtida y limón en conserva.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-14",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Crunchy Cabbage Salad",
+   "titleEs": "Ensalada Crujiente de Col",
+   "price": "",
+   "supplement": "",
+   "text": "Red and white cabbage, fresh herbs, toasted pistachios and citrus-sesame vinaigrette.",
+   "textEs": "Col morada y blanca, hierbas frescas, pistaches tostados y vinagreta cítrica de ajonjolí.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-15",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Broccoli Salad",
+   "titleEs": "Ensalada de Brócoli",
+   "price": "",
+   "supplement": "",
+   "text": "Dried cranberries, red onion, toasted sunflower seeds and honey-Dijon vinaigrette.",
+   "textEs": "Arándanos deshidratados, cebolla morada, semillas de girasol tostadas y vinagreta de miel y Dijon.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-16",
+  "scope": "shabbat-tab-1-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "French Carrot Salad",
+   "titleEs": "Ensalada Francesa de Zanahoria",
+   "price": "",
+   "supplement": "",
+   "text": "Finely julienned carrots, black raisins, fresh parsley and orange-lemon vinaigrette.",
+   "textEs": "Zanahoria en juliana fina, pasas negras, perejil fresco y vinagreta de naranja y limón.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-17",
+  "scope": "shabbat-tab-1-heading-5",
+  "isVisible": true,
+  "values": {
+   "title": "Moroccan-Style Salmon",
+   "titleEs": "Salmón al Estilo Marroquí",
+   "price": "",
+   "supplement": "",
+   "text": "Braised in a fragrant sauce of tomatoes, peppers, garlic and Moroccan spices.",
+   "textEs": "Estofado en una aromática salsa de tomates, pimientos, ajo y especias marroquíes.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-18",
+  "scope": "shabbat-tab-1-heading-6",
+  "isVisible": true,
+  "values": {
+   "title": "Traditional Chicken Soup with Matzah Balls",
+   "titleEs": "Sopa Tradicional de Pollo con Bolitas de Matzá",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-19",
+  "scope": "shabbat-tab-1-heading-7",
+  "isVisible": true,
+  "values": {
+   "title": "Slow-Braised Boneless Beef Short Rib",
+   "titleEs": "Costilla Corta de Res sin Hueso Braseada a Fuego Lento",
+   "price": "",
+   "supplement": "",
+   "text": "Classic Bordelaise sauce.",
+   "textEs": "Salsa bordelesa clásica.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-20",
+  "scope": "shabbat-tab-1-heading-7",
+  "isVisible": true,
+  "values": {
+   "title": "Chicken Thighs with Spinach & Exotic Mushrooms",
+   "titleEs": "Muslos de Pollo con Espinaca y Hongos Exóticos",
+   "price": "",
+   "supplement": "",
+   "text": "Boneless chicken thighs filled with baby spinach and exotic mushrooms, finished with a black pepper and red wine jus.",
+   "textEs": "Muslos de pollo deshuesados rellenos de espinaca baby y hongos exóticos, terminados con jus de pimienta negra y vino tinto.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-21",
+  "scope": "shabbat-tab-1-heading-8",
+  "isVisible": true,
+  "values": {
+   "title": "Silky Potato Purée",
+   "titleEs": "Puré sedoso de papa",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-22",
+  "scope": "shabbat-tab-1-heading-8",
+  "isVisible": true,
+  "values": {
+   "title": "Fire-Charred Root Vegetables",
+   "titleEs": "Vegetales de raíz tatemados al fuego",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-23",
+  "scope": "shabbat-tab-1-heading-9",
+  "isVisible": true,
+  "values": {
+   "title": "Golden Crispy Chicken Schnitzel",
+   "titleEs": "Schnitzel crujiente y dorado de pollo",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-24",
+  "scope": "shabbat-tab-1-heading-9",
+  "isVisible": true,
+  "values": {
+   "title": "Mashed Potatoes",
+   "titleEs": "Puré de papa",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-25",
+  "scope": "shabbat-tab-1-heading-10",
+  "isVisible": true,
+  "values": {
+   "title": "Apple Crumble",
+   "titleEs": "Crumble de Manzana",
+   "price": "",
+   "supplement": "",
+   "text": "Cinnamon-spiced apples with a golden crumble, served with parve vanilla gelato.",
+   "textEs": "Manzanas especiadas con canela y crumble dorado, servido con gelato parve de vainilla.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-26",
+  "scope": "shabbat-tab-1-heading-10",
+  "isVisible": true,
+  "values": {
+   "title": "Seasonal Fresh Fruit",
+   "titleEs": "Fruta Fresca de Temporada",
+   "price": "",
+   "supplement": "",
+   "text": "A selection of beautifully presented seasonal fruits.",
+   "textEs": "Selección de frutas de temporada delicadamente presentadas.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-27",
+  "scope": "shabbat-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Coffee & Tea",
+   "titleEs": "Café y té",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-28",
+  "scope": "shabbat-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Orange Juice or Green Juice",
+   "titleEs": "Jugo de naranja o jugo verde",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-29",
+  "scope": "shabbat-tab-2-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Grape Juice Available",
+   "titleEs": "Jugo de uva disponible",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-30",
+  "scope": "shabbat-tab-2-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Cereal & Milk",
+   "titleEs": "Cereal y leche",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-31",
+  "scope": "shabbat-tab-2-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Yogurts",
+   "titleEs": "Yogures",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-32",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Crudité Platter & Dips",
+   "titleEs": "Tabla de crudités y dips",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-33",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Israeli Salad",
+   "titleEs": "Ensalada israelí",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-34",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Egg Salad",
+   "titleEs": "Ensalada de huevo",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-35",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Hard-Boiled Eggs",
+   "titleEs": "Huevos duros",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-36",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Two Additional Salads – Chef’s Choice",
+   "titleEs": "Dos ensaladas adicionales a elección del chef",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-37",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Olives",
+   "titleEs": "Aceitunas",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-38",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Nuts",
+   "titleEs": "Frutos secos",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-39",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Sliced Cheese",
+   "titleEs": "Queso rebanado",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-40",
+  "scope": "shabbat-tab-2-heading-3",
+  "isVisible": true,
+  "values": {
+   "title": "Mini Challah Rolls",
+   "titleEs": "Mini bollos de jalá",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-41",
+  "scope": "shabbat-tab-2-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Assorted Fruit Platter",
+   "titleEs": "Tabla de frutas de temporada",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-42",
+  "scope": "shabbat-tab-2-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Assorted Cake & Pastry Platter",
+   "titleEs": "Tabla surtida de pasteles y repostería",
+   "price": "",
+   "supplement": "",
+   "text": "Chocolate Kokosh Cake & Cheesecake · Chocolate & Cinnamon Rugelach",
+   "textEs": "Pastel kokosh de chocolate y cheesecake · Rugelach de chocolate y canela",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-43",
+  "scope": "shabbat-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Grape Juice",
+   "titleEs": "Jugo de uva",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-44",
+  "scope": "shabbat-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Challah",
+   "titleEs": "Jalá",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-45",
+  "scope": "shabbat-tab-3-heading-1",
+  "isVisible": true,
+  "values": {
+   "title": "Salt",
+   "titleEs": "Sal",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-46",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Hummus with tehina, olive oil, za’atar and whole chickpeas",
+   "titleEs": "Hummus con tahina, aceite de oliva, za’atar y garbanzos enteros",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-47",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Moroccan Matbucha",
+   "titleEs": "Matbucha marroquí",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-48",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Baba Ganoush",
+   "titleEs": "Baba ganoush",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-49",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Charred Hot Peppers & Green Picante Schug",
+   "titleEs": "Chiles tatemados y schug verde picante",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-50",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Traditional Gefilte Fish with Red Horseradish",
+   "titleEs": "Gefilte fish tradicional con rábano picante rojo",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-51",
+  "scope": "shabbat-tab-3-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Pickles & Olives",
+   "titleEs": "Pepinillos y aceitunas",
+   "price": "",
+   "supplement": "",
+   "text": "",
+   "textEs": "",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-52",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Beetroot Salad",
+   "titleEs": "Ensalada de Betabel Rostizado",
+   "price": "",
+   "supplement": "",
+   "text": "Orange segments, pistachios, pomegranate, fresh mint and citrus vinaigrette.",
+   "textEs": "Gajos de naranja, pistaches, granada, menta fresca y vinagreta cítrica.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-53",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Heirloom Tomato Salad",
+   "titleEs": "Ensalada de Tomates Heirloom",
+   "price": "",
+   "supplement": "",
+   "text": "Pickled shallots, basil, za’atar, aged balsamic and extra virgin olive oil.",
+   "textEs": "Chalotes encurtidos, albahaca, za’atar, balsámico añejado y aceite de oliva extra virgen.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-54",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Roasted Cauliflower",
+   "titleEs": "Coliflor Rostizada",
+   "price": "",
+   "supplement": "",
+   "text": "Green tahini, toasted almonds, pickled red onion and preserved lemon.",
+   "textEs": "Tahina verde, almendras tostadas, cebolla morada encurtida y limón en conserva.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-55",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Crunchy Cabbage Salad",
+   "titleEs": "Ensalada Crujiente de Col",
+   "price": "",
+   "supplement": "",
+   "text": "Red and white cabbage, fresh herbs, toasted pistachios and citrus-sesame vinaigrette.",
+   "textEs": "Col morada y blanca, hierbas frescas, pistaches tostados y vinagreta cítrica de ajonjolí.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-56",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "Broccoli Salad",
+   "titleEs": "Ensalada de Brócoli",
+   "price": "",
+   "supplement": "",
+   "text": "Dried cranberries, red onion, toasted sunflower seeds and honey-Dijon vinaigrette.",
+   "textEs": "Arándanos deshidratados, cebolla morada, semillas de girasol tostadas y vinagreta de miel y Dijon.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-57",
+  "scope": "shabbat-tab-3-heading-4",
+  "isVisible": true,
+  "values": {
+   "title": "French Carrot Salad",
+   "titleEs": "Ensalada Francesa de Zanahoria",
+   "price": "",
+   "supplement": "",
+   "text": "Finely julienned carrots, black raisins, fresh parsley and orange-lemon vinaigrette.",
+   "textEs": "Zanahoria en juliana fina, pasas negras, perejil fresco y vinagreta de naranja y limón.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-58",
+  "scope": "shabbat-tab-3-heading-5",
+  "isVisible": true,
+  "values": {
+   "title": "Honey-Dijon Crusted Salmon",
+   "titleEs": "Salmón con Costra de Miel y Mostaza Dijon",
+   "price": "",
+   "supplement": "",
+   "text": "Finished with a golden, crispy panko crust.",
+   "textEs": "Terminado con una crujiente costra dorada de panko.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-59",
+  "scope": "shabbat-tab-3-heading-6",
+  "isVisible": true,
+  "values": {
+   "title": "Slow-Cooked Beef Cholent",
+   "titleEs": "Cholent de Res a Fuego Lento",
+   "price": "",
+   "supplement": "",
+   "text": "A traditional Shabbat stew, slowly simmered until rich and tender.",
+   "textEs": "Estofado tradicional de Shabat, cocinado lentamente hasta quedar suave y lleno de sabor.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-60",
+  "scope": "shabbat-tab-3-heading-6",
+  "isVisible": true,
+  "values": {
+   "title": "Potato Kugel",
+   "titleEs": "Kugel de Papa",
+   "price": "",
+   "supplement": "",
+   "text": "Classic baked potato kugel with a golden crust and tender center.",
+   "textEs": "Kugel clásico de papa horneado con costra dorada y centro suave.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-61",
+  "scope": "shabbat-tab-3-heading-6",
+  "isVisible": true,
+  "values": {
+   "title": "Grilled Pargiot & Crispy Chicken Schnitzel",
+   "titleEs": "Pargiot a la Parrilla y Schnitzel Crujiente de Pollo",
+   "price": "",
+   "supplement": "",
+   "text": "Juicy, flame-grilled boneless chicken thighs and golden, crispy chicken schnitzel.",
+   "textEs": "Jugosos muslos de pollo deshuesados a la parrilla y schnitzel dorado y crujiente.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-62",
+  "scope": "shabbat-tab-3-heading-6",
+  "isVisible": true,
+  "values": {
+   "title": "Sliced Pastrami",
+   "titleEs": "Pastrami Rebanado",
+   "price": "",
+   "supplement": "",
+   "text": "Delicately sliced, richly seasoned pastrami.",
+   "textEs": "Pastrami delicadamente rebanado y exquisitamente sazonado.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-63",
+  "scope": "shabbat-tab-3-heading-7",
+  "isVisible": true,
+  "values": {
+   "title": "Pavlova Meringue",
+   "titleEs": "Merengue Pavlova",
+   "price": "",
+   "supplement": "",
+   "text": "A delicate, crisp meringue with a soft, cloud-like center.",
+   "textEs": "Merengue delicado y crujiente con centro suave y ligero.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-64",
+  "scope": "shabbat-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Tuna Sandwich",
+   "titleEs": "Sándwich de Atún",
+   "price": "",
+   "supplement": "",
+   "text": "Tuna, lettuce, tomato and cucumber.",
+   "textEs": "Atún, lechuga, tomate y pepino.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-65",
+  "scope": "shabbat-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Sabich Sandwich",
+   "titleEs": "Sándwich Sabich",
+   "price": "",
+   "supplement": "",
+   "text": "Tehina, grilled eggplant, pickles, tomato, shredded lettuce and hard-boiled egg.",
+   "textEs": "Tahina, berenjena a la parrilla, pepinillos, tomate, lechuga rallada y huevo duro.",
+   "tag": "",
+   "tagEs": ""
+  }
+ },
+ {
+  "_id": "shabbat-66",
+  "scope": "shabbat-tab-4-heading-2",
+  "isVisible": true,
+  "values": {
+   "title": "Egg Salad Sandwich",
+   "titleEs": "Sándwich de Ensalada de Huevo",
+   "price": "",
+   "supplement": "",
+   "text": "Egg salad, lettuce and tomato.",
+   "textEs": "Ensalada de huevo, lechuga y tomate.",
+   "tag": "",
+   "tagEs": ""
+  }
+ }
+]

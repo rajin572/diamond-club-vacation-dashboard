@@ -1,0 +1,120 @@
+[
+ {
+  "_id": "st-regis-director",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Shlomo Meisels",
+   "role": "Day Camp Director",
+   "bio": "Overseeing our complete children’s program and ensuring an organized, exciting, and memorable experience from start to finish.",
+   "photos": [
+    "/images/site/photos/st-regis-day-camp-counselor.webp"
+   ],
+   "section": "Our Director"
+  }
+ },
+ {
+  "_id": "st-regis-soussan-sports",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Soussan Sports",
+   "role": "Sports",
+   "bio": "Professional sports programming featuring coaching, tournaments, competitions, team activities, and outdoor fun.",
+   "photos": [],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "st-regis-sara-kiddies",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Led by Sara",
+   "role": "Kiddies Program",
+   "bio": "A warm and nurturing environment for our youngest guests, featuring age-appropriate games, crafts, activities, and supervised play.",
+   "photos": [],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "edition-director",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Shlomo Meisels",
+   "role": "Day Camp Director",
+   "bio": "Overseeing our complete children’s program and ensuring an organized, exciting, and memorable experience from start to finish.",
+   "photos": [
+    "/images/site/photos/st-regis-day-camp-counselor.webp"
+   ],
+   "section": "Our Director"
+  }
+ },
+ {
+  "_id": "edition-soussan-sports",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Soussan Sports",
+   "role": "Sports",
+   "bio": "Professional sports programming featuring coaching, tournaments, competitions, team activities, and outdoor fun.",
+   "photos": [],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "edition-sara-kiddies",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Led by Sara",
+   "role": "Kiddies Program",
+   "bio": "A warm and nurturing environment for our youngest guests, featuring age-appropriate games, crafts, activities, and supervised play.",
+   "photos": [],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-binyomin-schwartz",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Rabbi Binyomin Schwartz",
+   "role": "Program Director",
+   "bio": "With over 25 years of experience in children’s camps, Pesach programming, and children’s entertainment, Rabbi Schwartz focuses on age-appropriate scheduling, organization, child safety, and the social and emotional experience of each child.",
+   "photos": [
+    "/images/site/photos/day-camp-director-binyomin-schwartz.webp"
+   ],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "park-hyatt-binyomin-schwartz",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Rabbi Binyomin Schwartz",
+   "role": "Program Director",
+   "bio": "With over 25 years of experience in children’s camps, Pesach programming, and children’s entertainment, Rabbi Schwartz focuses on age-appropriate scheduling, organization, child safety, and the social and emotional experience of each child.",
+   "photos": [
+    "/images/site/photos/day-camp-director-binyomin-schwartz.webp"
+   ],
+   "section": "Our Team"
+  }
+ },
+ {
+  "_id": "casa-nizuc-director",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Ariana Mizrahi",
+   "role": "Day Camp Director",
+   "bio": "With a passion for working with children and creating meaningful, fun-filled experiences, Ariana Mizrahi brings enthusiasm, creativity, and a warm, caring approach to her role as Day Camp Director at Diamond Blue, developing an engaging program filled with exciting activities, creative projects, interactive games, and memorable experiences.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-day-camp-director-ariana-mizrahi.webp"
+   ],
+   "section": "Our Director"
+  }
+ }
+]

@@ -1,0 +1,636 @@
+[
+ {
+  "_id": "st-regis-sool-beach-club",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "So'ol Beach Club",
+   "subtitle": "Beachfront Casual & Bites",
+   "description": "Enjoy relaxed beachfront dining with refreshing flavors, light bites, and tropical favorites, all served in a beautiful setting overlooking the Caribbean Sea.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-sool-beach-club.webp",
+    "/images/site/photos/reserve-dining-mexican-station.webp",
+    "/images/site/photos/reserve-dining-salsa-guacamole.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-galato",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Galato",
+   "subtitle": "Artisanal Gelato & Sweet Treats",
+   "description": "A delightful destination for refreshing frozen treats, delicious ice cream, and sweet indulgences, perfect for a relaxing afternoon under the Riviera Maya sun.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-galato.webp",
+    "/images/site/photos/reserve-dining-macarons.webp",
+    "/images/site/photos/reserve-dining-pastries-display.webp",
+    "/images/site/photos/reserve-dining-petit-fours.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-kiis",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "KIIS",
+   "subtitle": "Elevated Glatt Kosher Cuisine",
+   "description": "An elegant dining experience featuring beautifully prepared dishes, creative flavors, and a sophisticated atmosphere designed for memorable evenings.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-kiis.webp",
+    "/images/site/photos/reserve-dining-buffet-spread.webp",
+    "/images/site/photos/reserve-dining-matzot-delicacies.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-oceana-fish-and-chips",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Oceana Fish & Chips",
+   "subtitle": "Fresh Coastal Delicacies",
+   "description": "Enjoy fresh seafood favorites, crispy fish and chips, and delicious coastal-inspired dishes in a vibrant, open-air tropical setting.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-oceana-fish-and-chips.webp",
+    "/images/site/photos/reserve-dining-salsa-guacamole.webp",
+    "/images/site/photos/reserve-dining-mexican-station.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-lobby-bar",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Lobby Bar",
+   "subtitle": "All-Day Refreshments & Treats",
+   "description": "A sophisticated gathering place offering handcrafted cocktails, premium beverages, and a relaxed atmosphere to unwind and socialize.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-lobby-bar.webp",
+    "/images/site/photos/reserve-dining-snack-bar.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-pizzo",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "PIZZO",
+   "subtitle": "Artisanal Pizza & Italian Bites",
+   "description": "A casual and inviting dining destination serving freshly prepared pizza, flavorful specialties, and delicious bites in a lively outdoor atmosphere.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-pizzo.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-kitchen",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Kitchen",
+   "subtitle": "Lavish Buffets & Signature Creations",
+   "description": "Start every morning with a lavish breakfast featuring freshly prepared favorites and an extensive selection of gourmet offerings. During Chol Hamoed, return for an exceptional dinner experience showcasing our signature culinary creations.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-kitchen.webp",
+    "/images/site/photos/reserve-dining-matzot-delicacies.webp",
+    "/images/site/photos/reserve-dining-buffet-spread.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-grand-ballroom-yom-tov-dining",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Yom Tov Dining",
+   "subtitle": "Festive holiday meals",
+   "description": "Celebrate Yom Tov in the elegant Grand Ballroom, transformed into a beautiful dining setting for our festive holiday meals. Enjoy exceptional gourmet cuisine, attentive service, and a warm, inviting atmosphere as family and friends gather to celebrate together.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/reserve-grand-ballroom-yom-tov.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-grand-ballroom-shabbat-yom-tov-kiddushim",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Shabbat & Yom Tov Kiddushim",
+   "subtitle": "Kiddushim",
+   "description": "Experience our lavish Shabbat and Yom Tov Kiddushim, featuring an impressive selection of gourmet specialties, traditional favorites, premium wines, and beautifully presented delicacies. A wonderful opportunity to gather, socialize, and celebrate in an elegant and festive atmosphere.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/reserve-grand-ballroom-kiddushim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-sool-beach-club",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "So'ol Beach Club",
+   "subtitle": "Beachfront Casual & Bites",
+   "description": "Enjoy relaxed beachfront dining with refreshing flavors, light bites, and tropical favorites, all served in a beautiful setting overlooking the Caribbean Sea.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-sool-beach-club.webp",
+    "/images/site/photos/reserve-dining-mexican-station.webp",
+    "/images/site/photos/reserve-dining-salsa-guacamole.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-galato",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Galato",
+   "subtitle": "Artisanal Gelato & Sweet Treats",
+   "description": "A delightful destination for refreshing frozen treats, delicious ice cream, and sweet indulgences, perfect for a relaxing afternoon under the Riviera Maya sun.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-galato.webp",
+    "/images/site/photos/reserve-dining-macarons.webp",
+    "/images/site/photos/reserve-dining-pastries-display.webp",
+    "/images/site/photos/reserve-dining-petit-fours.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-kiis",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "KIIS",
+   "subtitle": "Elevated Glatt Kosher Cuisine",
+   "description": "An elegant dining experience featuring beautifully prepared dishes, creative flavors, and a sophisticated atmosphere designed for memorable evenings.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-kiis.webp",
+    "/images/site/photos/reserve-dining-buffet-spread.webp",
+    "/images/site/photos/reserve-dining-matzot-delicacies.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-oceana-fish-and-chips",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Oceana Fish & Chips",
+   "subtitle": "Fresh Coastal Delicacies",
+   "description": "Enjoy fresh seafood favorites, crispy fish and chips, and delicious coastal-inspired dishes in a vibrant, open-air tropical setting.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-oceana-fish-and-chips.webp",
+    "/images/site/photos/reserve-dining-salsa-guacamole.webp",
+    "/images/site/photos/reserve-dining-mexican-station.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-lobby-bar",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Lobby Bar",
+   "subtitle": "All-Day Refreshments & Treats",
+   "description": "A sophisticated gathering place offering handcrafted cocktails, premium beverages, and a relaxed atmosphere to unwind and socialize.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-lobby-bar.webp",
+    "/images/site/photos/reserve-dining-snack-bar.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-pizzo",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "PIZZO",
+   "subtitle": "Artisanal Pizza & Italian Bites",
+   "description": "A casual and inviting dining destination serving freshly prepared pizza, flavorful specialties, and delicious bites in a lively outdoor atmosphere.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-pizzo.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-kitchen",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Kitchen",
+   "subtitle": "Lavish Buffets & Signature Creations",
+   "description": "Start every morning with a lavish breakfast featuring freshly prepared favorites and an extensive selection of gourmet offerings. During Chol Hamoed, return for an exceptional dinner experience showcasing our signature culinary creations.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/dcv-dining-kitchen.webp",
+    "/images/site/photos/reserve-dining-matzot-delicacies.webp",
+    "/images/site/photos/reserve-dining-buffet-spread.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-grand-ballroom-yom-tov-dining",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Yom Tov Dining",
+   "subtitle": "Festive holiday meals",
+   "description": "Celebrate Yom Tov in the elegant Grand Ballroom, transformed into a beautiful dining setting for our festive holiday meals. Enjoy exceptional gourmet cuisine, attentive service, and a warm, inviting atmosphere as family and friends gather to celebrate together.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/reserve-grand-ballroom-yom-tov.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-grand-ballroom-shabbat-yom-tov-kiddushim",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Shabbat & Yom Tov Kiddushim",
+   "subtitle": "Kiddushim",
+   "description": "Experience our lavish Shabbat and Yom Tov Kiddushim, featuring an impressive selection of gourmet specialties, traditional favorites, premium wines, and beautifully presented delicacies. A wonderful opportunity to gather, socialize, and celebrate in an elegant and festive atmosphere.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/reserve-grand-ballroom-kiddushim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-malpeque",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Malpeque",
+   "subtitle": "Daytime Lunch | Oceanfront Dining",
+   "description": "Enjoy a delicious selection of freshly grilled specialties and gourmet lunch favorites in a beautiful oceanfront setting overlooking the Caribbean Sea.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/waldorf-dining-malpeque-sunset-terrace.webp",
+    "/images/site/photos/waldorf-dining-malpeque-terrace.webp",
+    "/images/site/photos/waldorf-dining-malpeque-firepit.webp",
+    "/images/site/photos/guettaway-dining-prime-rib-station.webp",
+    "/images/site/photos/guettaway-dining-smoked-beef-ribs.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-chaya",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Chaya",
+   "subtitle": "Breakfast & Lunch",
+   "description": "Start your day with lavish breakfast buffets, live cooking stations, and freshly prepared favorites, followed by a delightful lunch featuring a variety of gourmet dishes.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/waldorf-dining-chaya-restaurant.webp",
+    "/images/site/photos/waldorf-dining-chaya-breakfast.webp",
+    "/images/site/photos/guettaway-dining-chef-carving.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-jao",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Ja'o",
+   "subtitle": "Specialty Fish Restaurant | Lunch",
+   "description": "Discover an exceptional fish dining experience featuring fresh fish, expertly prepared specialties, and creative flavors in a relaxed yet elegant tropical setting.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/waldorf-dining-jao-dining.webp",
+    "/images/site/photos/waldorf-dining-jao-terrace.webp",
+    "/images/site/photos/guettaway-dining-shawarma-rotisserie.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-peacock-alley",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Peacock Alley",
+   "subtitle": "All-Day Lounge & Bar",
+   "description": "A sophisticated gathering place to relax, socialize, and enjoy premium wines, handcrafted cocktails, light bites, and refreshments throughout the day.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/waldorf-dining-peacock-alley-dessert.webp",
+    "/images/site/photos/waldorf-dining-peacock-alley-lounge.webp",
+    "/images/site/photos/waldorf-dining-peacock-alley-bar.webp",
+    "/images/site/photos/guettaway-dining-dessert-buffet.webp",
+    "/images/site/photos/guettaway-dining-strawberry-tartlets.webp",
+    "/images/site/photos/guettaway-dining-mousse-tarts.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-pool-bar",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Pool Bar",
+   "subtitle": "Poolside Dining & Refreshments",
+   "description": "Enjoy refreshing beverages, freshly prepared light bites, and casual favorites served poolside throughout the day under the Caribbean sun.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/waldorf-dining-pool-bar-pool.webp",
+    "/images/site/photos/guettaway-dining-baked-pizza-pan.webp",
+    "/images/site/photos/guettaway-dining-focaccia-pizza.webp",
+    "/images/site/photos/guettaway-dining-pizza-cutter.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-grand-ballroom-yom-tov-dining",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Yom Tov Dining",
+   "subtitle": "Elegant Holiday Celebrations",
+   "description": "Celebrate the Sedarim and Yom Tov meals in our magnificent Grand Ballroom, featuring exceptional gourmet cuisine, attentive service, and a warm, festive atmosphere for family and friends.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/guettaway-grand-ballroom-yom-tov.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-grand-ballroom-shabbat-yom-tov-kiddushim",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Shabbat & Yom Tov Kiddushim",
+   "subtitle": "Lavish Holiday Kiddushim",
+   "description": "Experience spectacular Shabbat and Yom Tov Kiddushim featuring an abundant selection of gourmet specialties, traditional favorites, premium wines, and beautifully presented delicacies in an elegant, festive setting.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/guettaway-grand-ballroom-kiddushim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-nutre-kitchen",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "NUTRE Kitchen",
+   "subtitle": "Breakfast & Dairy Dining",
+   "description": "Start your morning with an extensive breakfast featuring live cooking stations and freshly prepared favorites. Open for lunch with a complete dairy menu, including a dedicated pizza station, with both beachfront and indoor dining available.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-nutre-kitchen.webp",
+    "/images/site/photos/guettaway-dining-baked-pizza-pan.webp",
+    "/images/site/photos/guettaway-dining-focaccia-pizza.webp",
+    "/images/site/photos/guettaway-dining-pizza-cutter.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-ikal-beach-grill",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "IKAL Beach Grill",
+   "subtitle": "Beachfront BBQ & Casual Dining",
+   "description": "Enjoy an all-day beachfront barbecue featuring freshly grilled favorites and a variety of specialties, served directly on the beach or in the comfort of our indoor dining area.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-beach-grill-ikal.webp",
+    "/images/site/photos/guettaway-dining-chef-carving.webp",
+    "/images/site/photos/guettaway-dining-shawarma-rotisserie.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-bruma-steakhouse",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Bruma Steakhouse",
+   "subtitle": "Signature Steakhouse Dining",
+   "description": "A sophisticated specialty steakhouse offering exceptional cuts, expertly prepared dishes, and an elevated dinner experience during Chol Hamoed.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-bruma-signature-restaurant.webp",
+    "/images/site/photos/guettaway-dining-prime-rib-station.webp",
+    "/images/site/photos/guettaway-dining-smoked-beef-ribs.webp",
+    "/images/site/photos/guettaway-dining-roasted-lamb-rack.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-patisserie-market-and-cafe",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Patisserie Market & Café",
+   "subtitle": "All-Day Coffee & Desserts",
+   "description": "Your all-day destination for freshly brewed specialty coffees, an irresistible selection of premium kosher-for-Passover desserts, pastries, and sweet treats.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-patisserie-market-cafe.webp",
+    "/images/site/photos/guettaway-dining-dessert-buffet.webp",
+    "/images/site/photos/guettaway-dining-strawberry-tartlets.webp",
+    "/images/site/photos/guettaway-dining-mousse-tarts.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-the-living-room",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "The Living Room",
+   "subtitle": "24-Hour Lounge & Relaxation",
+   "description": "Open around the clock, The Living Room offers a welcoming, fully air-conditioned retreat to unwind, enjoy a drink, read a book, or simply relax in a comfortable and peaceful setting.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-living-room.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-brisa",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Brisa",
+   "subtitle": "Poolside & Beachfront Bites",
+   "description": "Enjoy a delicious selection of light bites, refreshing snacks, and casual favorites served poolside or directly on the beach. The perfect spot to relax, soak up the sunshine, and enjoy a quick bite throughout the day.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/park-hyatt-dining-brisa-pool-bar.webp",
+    "/images/site/photos/guettaway-dining-focaccia-pizza.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-grand-ballroom-yom-tov-dining",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Yom Tov Dining",
+   "subtitle": "Festive holiday meals",
+   "description": "**All Yom Tov Night Meals Will Be Held at the World of Astoria Grand Ballroom.**\n\nCelebrate Yom Tov in the elegant Grand Ballroom, transformed into a beautiful dining setting for our festive holiday meals. Enjoy exceptional gourmet cuisine, attentive service, and a warm, inviting atmosphere as family and friends gather to celebrate together.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/guettaway-grand-ballroom-yom-tov.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-grand-ballroom-shabbat-yom-tov-kiddushim",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Shabbat & Yom Tov Kiddushim",
+   "subtitle": "Kiddushim",
+   "description": "Experience our lavish Shabbat and Yom Tov Kiddushim, featuring an impressive selection of gourmet specialties, traditional favorites, premium wines, and beautifully presented delicacies. A wonderful opportunity to gather, socialize, and celebrate in an elegant and festive atmosphere.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/guettaway-grand-ballroom-kiddushim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-mayim",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Mayim",
+   "subtitle": "",
+   "description": "It is about reconnecting with the origin. Have breakfast, lunch, and dinner with the silent jungle. It is not an ordinary buffet, it is an altar of wood and water, an immersive experience where the cuisine is designed to put your soul at peace.",
+   "details": [
+    "Serves: Breakfast, lunch and dinner",
+    "Dress Code: Casual"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-mayim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-ashan",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Âshân",
+   "subtitle": "",
+   "description": "The Temple of Taste. Experience premium steaks with perfect texture and smoky flavors in a natural Eden. Nature and cuisine intertwine here for an unforgettable sensory journey. Enjoy to the last bite!",
+   "details": [
+    "Serves: Lunch and dinner",
+    "Dress Code: Formal"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-ashan.webp",
+    "/images/site/photos/casa-nizuc-ashan-dining-room.webp",
+    "/images/site/photos/casa-nizuc-ashan-sign.webp",
+    "/images/site/photos/casa-nizuc-ashan-table.webp",
+    "/images/site/photos/casa-nizuc-ashan-lamps.webp",
+    "/images/site/photos/casa-nizuc-ashan-sculpture.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-zait",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Zait",
+   "subtitle": "",
+   "description": "Zait is an ode to the essential, a Mediterranean house that has left the earth behind, and now inhabits the sky. Every meal is a journey between the terrestrial and the celestial. A simple, tasteful banquet, served where Mediterranean meets divine.",
+   "details": [
+    "Serves: Lunch and dinner",
+    "Dress Code: Formal"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-zait.webp",
+    "/images/site/photos/casa-nizuc-dining-zait-terrace.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-noam",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Noam",
+   "subtitle": "",
+   "description": "Every coffee is an artisanal ritual. Awaken your senses with aromas of roasted beans. In this sensory depth, you will find a unique sweetness and delicacy among textures and temperatures.",
+   "details": [
+    "Serves: Breakfast, lunch and dinner",
+    "Dress Code: Casual"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-noam.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-ofek",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Ofek",
+   "subtitle": "",
+   "description": "Ofek is a space that inspires the art of soaring above the clouds, serving cocktails meticulously crafted with tropical fruits, fresh botanicals, and light-bodied spirits.",
+   "details": [
+    "Dress Code: Casual"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-ofek.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-mussa",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Mussa",
+   "subtitle": "",
+   "description": "Where time stands still. Discover the peace of your intended destination. Our cocktails tell unique stories, harmonizing with the clouds, the ocean, and the mangroves. The ideal backdrop for beginning your next memorable journey.",
+   "details": [
+    "Dress Code: Casual"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-mussa.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-grand-ballroom-yom-tov-dining",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Ballroom – Yom Tov Dining",
+   "subtitle": "",
+   "description": "Celebrate Yom Tov with elegant holiday dinners in our beautiful Grand Ballroom, featuring exceptional gourmet cuisine, attentive service, and a warm, festive atmosphere for family and friends.",
+   "details": [],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-grand-ballroom.webp"
+   ]
+  }
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "_id": "st-regis-day-camp",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Day Camp",
+   "description": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-babysitting",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "description": "A free, responsible babysitting service will be available during camp hours in our special Toddler’s Camp. Private babysitting is available for a fee.",
+   "photos": [
+    "/images/site/photos/reserve-babysitting.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-day-camp",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Day Camp",
+   "description": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-babysitting",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "description": "A free, responsible babysitting service will be available during camp hours in our special Toddler’s Camp. Private babysitting is available for a fee.",
+   "photos": [
+    "/images/site/photos/reserve-babysitting.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-day-camp",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Day Camp",
+   "description": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-babysitting",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "description": "Babysitting & Early Childcare is available for ages 0–2, for a fee, with gentle care, sensory play, music, and crafts.",
+   "photos": [
+    "/images/site/photos/reserve-babysitting.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-day-camp",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Day Camp",
+   "description": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-babysitting",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "description": "Babysitting & Early Childcare is available for ages 0–2, for a fee, with gentle care, sensory play, music, and crafts.",
+   "photos": [
+    "/images/site/photos/reserve-babysitting.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-day-camp",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Day Camp",
+   "description": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-babysitting",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "description": "A free, responsible babysitting service will be available during camp hours in our special Toddler’s Camp. Private babysitting is available for a fee.",
+   "photos": [
+    "/images/site/photos/reserve-babysitting.webp"
+   ]
+  }
+ }
+]

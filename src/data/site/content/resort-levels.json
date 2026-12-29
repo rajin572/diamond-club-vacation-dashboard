@@ -1,0 +1,112 @@
+[
+ {
+  "_id": "1",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "El Edén Pools & Âshân Steakhouse",
+   "level": "Ground Floor",
+   "description": "Tropical garden enclave, lagoon pools, water slides, swim-up bar, and our signature steakhouse.",
+   "highlights": [
+    "Main Resort Pool & Hot Tub",
+    "Family Pool with Water Games & Water Slides",
+    "Âshân Glatt Kosher Steakhouse",
+    "Barawa Pool Bar & La Boya Poolside Snack",
+    "The Cave Entertainment Zone & Jungle Paths"
+   ]
+  }
+ },
+ {
+  "_id": "2",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Motor Lobby & Grand Colonnade",
+   "level": "2nd Level",
+   "description": "Arrival colonnade, guest reception, concierge, and artisanal coffee house.",
+   "highlights": [
+    "Main Entrance & Grand Colonnade",
+    "Noam Coffee House & Ice Cream Parlor (Chalav Yisroel)",
+    "Concierge Express & Lounge Area",
+    "Tour Desks & Boutique Convenience Shop"
+   ]
+  }
+ },
+ {
+  "_id": "3",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Celebration Center & Yuya Synagogue",
+   "level": "3rd Level",
+   "description": "The primary event hub housing our grand ballrooms, dedicated synagogue, and bridal suites.",
+   "highlights": [
+    "Grand Ballroom (4,951 sq. ft. · Paloma & Cuco)",
+    "Grand Arrival Foyer (2,153 sq. ft.)",
+    "Yuya Synagogue (dedicated on-site prayer sanctuary)",
+    "Canario & Gaviota Bridal / Groom Preparation Suites",
+    "Toh Boardroom & Wedding Showroom",
+    "Fitness Gym & Dribblers Family Club"
+   ]
+  }
+ },
+ {
+  "_id": "4",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Mayim Three-Meal Kitchen",
+   "level": "4th Level",
+   "description": "Dedicated culinary level featuring our expansive international dairy kitchen.",
+   "highlights": [
+    "Mayim Three-Meal Dairy Kitchen (Chalav Yisroel)",
+    "International Breakfast Buffet & Live Show Cooking",
+    "Fresh Fish & Artisan Pasta Specialities (Capacity: 200 banquet)"
+   ]
+  }
+ },
+ {
+  "_id": "5",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Summit Court & Sky Court",
+   "level": "5th Level",
+   "description": "Open-air elevated arena for grand receptions, live concerts, and sports celebrations.",
+   "highlights": [
+    "Sky Court Celebration Arena (6,189 sq. ft. · 450 cocktail / 350 banquet)",
+    "Summit Court Sports Club & Open-Air Viewing Platform"
+   ]
+  }
+ },
+ {
+  "_id": "6",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Sky Lobby, Zait & Mussa",
+   "level": "23rd Level",
+   "description": "High-altitude guest reception with panoramic ocean vistas, Mediterranean dining, and wine cellar.",
+   "highlights": [
+    "23rd Floor Oceanfront Sky Lobby & Reception",
+    "Zait Mediterranean Glatt Kosher Restaurant & Curated Wine Cellar",
+    "Mussa Lobby & Sports Bar with Craft Mixology"
+   ]
+  }
+ },
+ {
+  "_id": "7",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Weddings Ceremony Sanctuary & Ofek Sky Lounge",
+   "level": "24th Level (Rooftop)",
+   "description": "The highest peak of the resort: an adults-only open-air sanctuary overlooking sea and lagoon.",
+   "highlights": [
+    "Weddings Ceremony Sanctuary (3,767 sq. ft. · Sunset Chuppah)",
+    "Ofek Adults-Only Rooftop Sky Pool & Cocktail Lounge",
+    "Unobstructed 360-degree Caribbean & Lagoon Panoramas"
+   ]
+  }
+ }
+]

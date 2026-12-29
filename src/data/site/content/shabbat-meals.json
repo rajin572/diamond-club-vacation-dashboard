@@ -1,0 +1,58 @@
+[
+ {
+  "_id": "1",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Friday Night Dinner",
+   "when": "Friday evening",
+   "text": "A beautifully prepared Shabbat dinner in a warm and welcoming setting.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-shabbat.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "2",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Breakfast",
+   "when": "Shabbat morning",
+   "text": "A selection of cold breakfast offerings to begin your Shabbat morning.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-mayim-buffet.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "3",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat Lunch",
+   "when": "Shabbat morning",
+   "text": "Enjoy a complete Shabbat lunch with family and friends.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-mayim.webp"
+   ],
+   "button": ""
+  }
+ },
+ {
+  "_id": "4",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Seudah Shlishit",
+   "when": "Shabbat afternoon",
+   "text": "An individually prepared Grab & Go box, available for pickup at Noam Coffee Shop and to be enjoyed at your leisure.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-noam.webp"
+   ],
+   "button": "Discover Noam Coffee Shop"
+  }
+ }
+]

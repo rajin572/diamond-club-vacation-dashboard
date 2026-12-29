@@ -1,0 +1,102 @@
+[
+ {
+  "_id": "ashan",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Âshân Steakhouse",
+   "category": "Signature Glatt Kosher Steakhouse",
+   "kosher": "Glatt Kosher (Beit Yosef)",
+   "location": "Ground Floor",
+   "description": "A sophisticated, upscale steakhouse showcasing premium USDA Prime meats, handcrafted appetizers, exceptional global wines, and a refined evening dining atmosphere.",
+   "highlights": [
+    "Premium USDA Prime meats",
+    "Global wines",
+    "Banquet capacity: 80"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-ashan.webp"
+   ]
+  }
+ },
+ {
+  "_id": "zait",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Zait Mediterranean",
+   "category": "Mediterranean Glatt Kosher Panoramic Restaurant",
+   "kosher": "Glatt Kosher (Beit Yosef)",
+   "location": "23rd Floor",
+   "description": "Perched on the 23rd floor, Zait pairs breathtaking, panoramic Caribbean views and hotel zone skyline with authentic Mediterranean cuisine. It is also home to Casa Nizuc's exclusive, curated Wine Cellar.",
+   "highlights": [
+    "Panoramic Caribbean views",
+    "Casa Nizuc's Wine Cellar",
+    "Banquet capacity: 90"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-zait.webp"
+   ]
+  }
+ },
+ {
+  "_id": "mayim",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Mayim Dairy Kitchen",
+   "category": "Contemporary Three Meal Dairy Kitchen",
+   "kosher": "Chalav Yisroel",
+   "location": "4th Level",
+   "description": "The only kosher certified international breakfast buffet at the destination, including homemade breads and pastries, a show cooking station, and a complete variety of daily Caribbean fruit and Mexican specialties. For lunch and dinner: fresh fish, artisan hand-rolled pastas, gourmet salads, handcrafted desserts, and seasonal chef-inspired specialties.",
+   "highlights": [
+    "Breakfast, lunch and dinner",
+    "Show cooking station",
+    "Banquet capacity: 200"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-mayim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "ofek",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Ofek Rooftop Sky Lounge",
+   "category": "Adults-Only Glatt Kosher Rooftop Sky Pool & Lounge",
+   "kosher": "Glatt Kosher",
+   "location": "24th Level",
+   "description": "A sophisticated rooftop sanctuary offering handcrafted mixology cocktails, a premium bites menu, endless ocean views, luxury private lounges, and an elegant, high-energy social atmosphere.",
+   "highlights": [
+    "Rooftop sky pool",
+    "Handcrafted cocktails",
+    "Beside the Weddings Ceremony Sanctuary"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-ofek.webp"
+   ]
+  }
+ },
+ {
+  "_id": "noam",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Noam Coffee House",
+   "category": "Artisan Coffee House & Ice Cream Parlor",
+   "kosher": "Chalav Yisroel",
+   "location": "2nd Level · Motor Lobby",
+   "description": "Your daily stop for fresh pastries, gourmet sandwiches, expert espresso and specialty coffees, fresh juices, and premium grab-and-go and ice cream selections served throughout the day.",
+   "highlights": [
+    "Pastries and sandwiches",
+    "Specialty coffees",
+    "Grab-and-go and ice cream"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-noam.webp"
+   ]
+  }
+ }
+]

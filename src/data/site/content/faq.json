@@ -1,0 +1,155 @@
+[
+ {
+  "_id": "gkde-1",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "What does GKDE stand for?",
+   "answer": "Gourmet Kosher Dining Experience, our signature kosher dining package."
+  }
+ },
+ {
+  "_id": "gkde-2",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "Is GKDE included in my Marriott reservation?",
+   "answer": "No. Hotel accommodations are reserved separately through Marriott. GKDE is reserved directly with Casa Nizuc."
+  }
+ },
+ {
+  "_id": "gkde-3",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "Does GKDE include Shabbat?",
+   "answer": "Yes. The complete Shabbat package is included when your GKDE reservation covers Shabbat."
+  }
+ },
+ {
+  "_id": "gkde-4",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "Do I need a separate Shabbat reservation?",
+   "answer": "No, not when your GKDE reservation covers Shabbat."
+  }
+ },
+ {
+  "_id": "gkde-5",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "Can I book Shabbat without GKDE?",
+   "answer": "Yes, through the standalone Shabbat package. Hotel accommodations and Motzei Shabbat dining are not included in it."
+  }
+ },
+ {
+  "_id": "gkde-6",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "Which dining options are included in GKDE?",
+   "answer": "GKDE includes dining at Mayim, Ashan, and Zait, plus the poolside lunch menu."
+  }
+ },
+ {
+  "_id": "gkde-7",
+  "scope": "gkde",
+  "isVisible": true,
+  "values": {
+   "title": "How far in advance should I book GKDE?",
+   "answer": "Please book at least 48 hours before the start of your dining experience. Reservations made less than 48 hours in advance incur a 15% late-booking fee."
+  }
+ },
+ {
+  "_id": "shabbat-1",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "What is included in the Shabbat Experience?",
+   "answer": "Friday night dinner, Shabbat breakfast, Kiddush, Shabbat lunch and Seudah Shlishit (Grab & Go), together with the Shabbat-ready services of the resort. Hotel accommodations and Motzei Shabbat dining are not included."
+  }
+ },
+ {
+  "_id": "shabbat-2",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Is the full Shabbat Experience included in GKDE?",
+   "answer": "Yes, when your GKDE reservation covers Shabbat."
+  }
+ },
+ {
+  "_id": "shabbat-3",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Can I book Shabbat separately?",
+   "answer": "Yes. The standalone Shabbat package is $250 per adult, $125 per child and $35 per infant. Advance reservations are required."
+  }
+ },
+ {
+  "_id": "shabbat-4",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Is there an Eruv?",
+   "answer": "Yes, Casa Nizuc has a resort eruv."
+  }
+ },
+ {
+  "_id": "shabbat-5",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Where do I collect Seudah Shlishit?",
+   "answer": "At Noam Coffee Shop, as an individually prepared Grab & Go box."
+  }
+ },
+ {
+  "_id": "shabbat-6",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Can I purchase additional food for my room?",
+   "answer": "Additional cold Grab & Go items can be collected from Noam before Shabbat."
+  }
+ },
+ {
+  "_id": "shabbat-7",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Are physical room keys available?",
+   "answer": "Yes, from 2:00 PM on Friday at the front desk. A $200 deposit is required."
+  }
+ },
+ {
+  "_id": "shabbat-8",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Is Motzei Shabbat included in the Shabbat package?",
+   "answer": "No. Motzei Shabbat dining is not included in the standalone Shabbat package."
+  }
+ },
+ {
+  "_id": "shabbat-9",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Which restaurants are open on Motzei Shabbat?",
+   "answer": "Mayim Dairy Restaurant is open every Motzei Shabbat. Additional restaurants will open depending on the season."
+  }
+ },
+ {
+  "_id": "shabbat-10",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Where can I find the weekly Shabbat schedule?",
+   "answer": "Weekly prayer times are available at the front desk and through our hospitality team. Exact service and meal times vary according to the weekly Shabbat schedule."
+  }
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "_id": "st-regis-overview",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "An unforgettable Passover experience for every age.",
+   "text": "We make sure every child, from our youngest guests to our teens, has an incredible Passover filled with fun, friendship, adventure, and meaningful experiences.",
+   "points": [],
+   "photos": [],
+   "section": "Top of the page"
+  }
+ },
+ {
+  "_id": "st-regis-dining",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Children’s Dining",
+   "text": "Delicious, kid-friendly meals are served nightly in our dedicated Children’s Dining Room.\n\nOur convenient camp and dining hours are thoughtfully coordinated with the overall entertainment and activity schedule, giving parents time to relax and enjoy the program while the kids are having an incredible experience of their own.",
+   "points": [],
+   "photos": [],
+   "section": "Left column"
+  }
+ },
+ {
+  "_id": "st-regis-babysitting",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "text": "Babysitting is available during camp hours in our dedicated baby room.\n\nPrivate babysitting is also available for $20 per hour.",
+   "points": [],
+   "photos": [],
+   "section": "Box on the right"
+  }
+ },
+ {
+  "_id": "edition-overview",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "An unforgettable Passover experience for every age.",
+   "text": "We make sure every child, from our youngest guests to our teens, has an incredible Passover filled with fun, friendship, adventure, and meaningful experiences.",
+   "points": [],
+   "photos": [],
+   "section": "Top of the page"
+  }
+ },
+ {
+  "_id": "edition-dining",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Children’s Dining",
+   "text": "Delicious, kid-friendly meals are served nightly in our dedicated Children’s Dining Room.\n\nOur convenient camp and dining hours are thoughtfully coordinated with the overall entertainment and activity schedule, giving parents time to relax and enjoy the program while the kids are having an incredible experience of their own.",
+   "points": [],
+   "photos": [],
+   "section": "Left column"
+  }
+ },
+ {
+  "_id": "edition-babysitting",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "text": "Babysitting is available during camp hours in our dedicated baby room.\n\nPrivate babysitting is also available for $20 per hour.",
+   "points": [],
+   "photos": [],
+   "section": "Box on the right"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-overview",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Kids & Family Programs",
+   "text": "The Guettaway Kids Club: age-appropriate programs for every child, from toddlers to teens, with scheduling that syncs with the adult program.",
+   "points": [],
+   "photos": [],
+   "section": "Top of the page"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Kids Come First",
+   "text": "",
+   "points": [
+    "Dedicated counselors for every age group",
+    "Child-friendly menus and 24/7 kid-approved snacks",
+    "On-site activities and entertainment"
+   ],
+   "photos": [],
+   "section": "Checklist"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-babysitting",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting & Early Childcare",
+   "text": "Available for ages 0–2, with gentle care, sensory play, music, and crafts.\n\nAvailable for a fee.",
+   "points": [],
+   "photos": [],
+   "section": "Box on the right"
+  }
+ },
+ {
+  "_id": "park-hyatt-overview",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Kids & Family Programs",
+   "text": "The Guettaway Kids Club: age-appropriate programs for every child, from toddlers to teens, with scheduling that syncs with the adult program.",
+   "points": [],
+   "photos": [],
+   "section": "Top of the page"
+  }
+ },
+ {
+  "_id": "park-hyatt-program",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Kids Come First",
+   "text": "",
+   "points": [
+    "Dedicated counselors for every age group",
+    "Child-friendly menus and 24/7 kid-approved snacks",
+    "On-site activities and entertainment"
+   ],
+   "photos": [],
+   "section": "Checklist"
+  }
+ },
+ {
+  "_id": "park-hyatt-babysitting",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting & Early Childcare",
+   "text": "Available for ages 0–2, with gentle care, sensory play, music, and crafts.\n\nAvailable for a fee.",
+   "points": [],
+   "photos": [],
+   "section": "Box on the right"
+  }
+ },
+ {
+  "_id": "casa-nizuc-overview",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "An unforgettable Passover experience for every age.",
+   "text": "We make sure every child, from our youngest guests to our teens, has an incredible Passover filled with fun, friendship, adventure, and meaningful experiences.",
+   "points": [],
+   "photos": [],
+   "section": "Top of the page"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dining",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Children’s Dining",
+   "text": "Delicious, kid-friendly meals are served nightly in our dedicated Children’s Dining Room.\n\nOur convenient camp and dining hours are thoughtfully coordinated with the overall entertainment and activity schedule, giving parents time to relax and enjoy the program while the kids are having an incredible experience of their own.",
+   "points": [],
+   "photos": [],
+   "section": "Left column"
+  }
+ },
+ {
+  "_id": "casa-nizuc-babysitting",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Babysitting",
+   "text": "Babysitting is available during camp hours in our dedicated baby room.\n\nPrivate babysitting is also available for $20 per hour.",
+   "points": [],
+   "photos": [],
+   "section": "Box on the right"
+  }
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "_id": "ashan-texts",
+  "scope": "ashan",
+  "isVisible": true,
+  "values": {
+   "title": "Ashan",
+   "wordmark": "ÃSHÃN",
+   "subtitle": "Steak House at Casa Nizuc",
+   "subtitleEs": "Steak House en Casa Nizuc",
+   "kicker": "Soft Opening Menu · Dinner Menu",
+   "kickerEs": "Menú de Soft Opening · Menú de cena",
+   "priceNote": "All prices are in Mexican pesos (MXN) and include 16% VAT.",
+   "priceNoteEs": "Todos los precios están en pesos mexicanos (MXN) e incluyen 16% de IVA.",
+   "footer": "F&B by Diamond Club Vacations"
+  }
+ },
+ {
+  "_id": "zait-texts",
+  "scope": "zait",
+  "isVisible": true,
+  "values": {
+   "title": "Zait",
+   "wordmark": "",
+   "subtitle": "Mediterranean at Casa Nizuc",
+   "subtitleEs": "Mediterráneo en Casa Nizuc",
+   "kicker": "",
+   "kickerEs": "",
+   "priceNote": "",
+   "priceNoteEs": "",
+   "footer": "F&B by Diamond Club Vacations"
+  }
+ },
+ {
+  "_id": "noam-texts",
+  "scope": "noam",
+  "isVisible": true,
+  "values": {
+   "title": "Noam",
+   "wordmark": "",
+   "subtitle": "Cafe Coffee Menu at Casa Nizuc",
+   "subtitleEs": "Menú de café en Casa Nizuc",
+   "kicker": "Coffee & Lounge",
+   "kickerEs": "Cafetería",
+   "priceNote": "Prices in Mexican Pesos (MXN), taxes included.",
+   "priceNoteEs": "Precios expresados en Pesos Mexicanos (MXN), incluyen IVA.",
+   "footer": "F&B by Diamond Club Vacations"
+  }
+ },
+ {
+  "_id": "shabbat-texts",
+  "scope": "shabbat",
+  "isVisible": true,
+  "values": {
+   "title": "Shabbat",
+   "wordmark": "SHABBAT",
+   "subtitle": "A curated culinary package from Friday evening through Havdalah",
+   "subtitleEs": "Un paquete culinario curado desde el viernes por la noche hasta Havdalá",
+   "kicker": "The Shabbat Experience",
+   "kickerEs": "La Experiencia de Shabat",
+   "priceNote": "Shabbat Shalom from Casa Nizuc",
+   "priceNoteEs": "Shabat Shalom de parte de Casa Nizuc",
+   "footer": "Casa Nizuc by Diamond Club Vacations"
+  }
+ }
+]

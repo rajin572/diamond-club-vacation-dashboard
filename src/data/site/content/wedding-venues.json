@@ -1,0 +1,222 @@
+[
+ {
+  "_id": "rooftop-ceremony",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Weddings Ceremony Sanctuary",
+   "level": "24th Level · Rooftop (Adults Only)",
+   "tagline": "The Rooftop Sanctuary for Your Ceremony",
+   "sqft": "3767",
+   "cocktail": "200",
+   "banquet": "150",
+   "theater": "",
+   "description": "The Weddings Ceremony Sanctuary is on the 24th-level rooftop, the same level as Ofek and its sky pool. The rooftop is adults only.",
+   "features": [
+    "24th-level rooftop, adults only",
+    "Beside Ofek and the sky pool",
+    "200 guests for cocktails or 150 seated"
+   ],
+   "idealFor": [
+    "Ceremony",
+    "Cocktail Hour",
+    "Banquet"
+   ],
+   "photos": [
+    "/images/site/photos/wedding-rooftop-sunset-ceremony.webp"
+   ]
+  }
+ },
+ {
+  "_id": "grand-ballroom",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "The Grand Ballroom (Paloma & Cuco)",
+   "level": "3rd Level · Celebration Floor",
+   "tagline": "Banquets and Dancing",
+   "sqft": "4951",
+   "cocktail": "450",
+   "banquet": "300",
+   "theater": "450",
+   "description": "The Grand Ballroom divides into two ballrooms, Paloma and Cuco, of 2,476 sq. ft. each. It sits on the 3rd level beside the Foyer and the Yuya Synagogue.",
+   "features": [
+    "Divides into Paloma and Cuco",
+    "300 seated banquet or 450 cocktail",
+    "Next to the Grand Foyer"
+   ],
+   "idealFor": [
+    "Wedding Banquets",
+    "Dancing",
+    "Receptions"
+   ],
+   "photos": [
+    "/images/site/photos/wedding-ballroom-banquet.webp",
+    "/images/site/photos/casa-nizuc-gallery-39.webp"
+   ]
+  }
+ },
+ {
+  "_id": "grand-foyer",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Grand Arrival Foyer",
+   "level": "3rd Level · Celebration Floor",
+   "tagline": "Welcome Receptions and Cocktails",
+   "sqft": "2153",
+   "cocktail": "180",
+   "banquet": "0",
+   "theater": "",
+   "description": "The 3rd-level Foyer connects the Grand Ballroom, the Yuya Synagogue and the breakout rooms, and holds up to 180 for a cocktail reception.",
+   "features": [
+    "Connects the Ballroom, Synagogue and breakout rooms",
+    "180 guests for a cocktail reception"
+   ],
+   "idealFor": [
+    "Welcome Reception",
+    "Cocktail Reception"
+   ],
+   "photos": [
+    "/images/site/photos/wedding-breakout-lounge-2.webp"
+   ]
+  }
+ },
+ {
+  "_id": "eden-terrace",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "El Edén Garden Terrace",
+   "level": "Ground Level · Eden Pools",
+   "tagline": "Open-Air Garden Terrace",
+   "sqft": "3660",
+   "cocktail": "300",
+   "banquet": "200",
+   "theater": "",
+   "description": "El Edén Terrace is on the ground level, by the Eden pools and next to Âshân Steakhouse.",
+   "features": [
+    "Open-air terrace by the Eden pools",
+    "300 guests for cocktails or 200 seated",
+    "Next to Âshân Steakhouse"
+   ],
+   "idealFor": [
+    "Cocktail Hour",
+    "Dinner",
+    "Reception"
+   ],
+   "photos": [
+    "/images/site/photos/wedding-garden-ceremony.webp"
+   ]
+  }
+ },
+ {
+  "_id": "yuya-synagogue",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Yuya Synagogue",
+   "level": "3rd Level · Synagogue",
+   "tagline": "The On-Site Synagogue",
+   "sqft": "312",
+   "cocktail": "25",
+   "banquet": "0",
+   "theater": "25",
+   "description": "Yuya is the synagogue inside the hotel, on the 3rd level beside the Foyer, with seating for up to 25.",
+   "features": [
+    "On-site synagogue, 3rd level",
+    "Seating for up to 25",
+    "Beside the Grand Foyer"
+   ],
+   "idealFor": [
+    "Minyan",
+    "Prayer",
+    "Family Gatherings"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-38.webp"
+   ]
+  }
+ },
+ {
+  "_id": "sky-court",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Sky Court",
+   "level": "5th Level · Open Air",
+   "tagline": "The Largest Event Venue",
+   "sqft": "6189",
+   "cocktail": "450",
+   "banquet": "350",
+   "theater": "",
+   "description": "Sky Court is the resort's largest event space, 6,189 sq. ft. on the 5th level. It also holds the resort's sports courts.",
+   "features": [
+    "Largest event venue, 6,189 sq. ft.",
+    "450 guests for cocktails or 350 seated"
+   ],
+   "idealFor": [
+    "Large Celebrations",
+    "Banquet",
+    "Reception"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-26.webp"
+   ]
+  }
+ },
+ {
+  "_id": "motor-lobby",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Motor Lobby & Grand Colonnade",
+   "level": "2nd Level · Main Entrance",
+   "tagline": "The Main Entrance",
+   "sqft": "4682",
+   "cocktail": "350",
+   "banquet": "250",
+   "theater": "",
+   "description": "The Motor Lobby is the resort's main entrance on the 2nd level, with the concierge, the tour desks and Noam. It is also used as an event space.",
+   "features": [
+    "Main entrance and Grand Colonnade",
+    "350 guests for cocktails or 250 seated"
+   ],
+   "idealFor": [
+    "Arrival",
+    "Cocktail Reception"
+   ],
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-06.webp"
+   ]
+  }
+ },
+ {
+  "_id": "suites-breakouts",
+  "scope": "",
+  "isVisible": true,
+  "values": {
+   "title": "Breakout Rooms & Boardroom",
+   "level": "3rd Level · Meeting Wing",
+   "tagline": "Canario, Gaviota and the Toh Boardroom",
+   "sqft": "1550",
+   "cocktail": "110",
+   "banquet": "60",
+   "theater": "",
+   "description": "Canario (624 sq. ft.) and Gaviota (614 sq. ft.) are the 3rd-level breakout rooms; Toh (312 sq. ft.) is the boardroom. The Wedding Showroom is on the same level.",
+   "features": [
+    "Canario, 624 sq. ft.",
+    "Gaviota, 614 sq. ft.",
+    "Toh Boardroom, 312 sq. ft."
+   ],
+   "idealFor": [
+    "Breakout Meetings",
+    "Preparation",
+    "Small Gatherings"
+   ],
+   "photos": [
+    "/images/site/photos/wedding-breakout-lounge-1.webp"
+   ]
+  }
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "_id": "st-regis-kids-day-camp",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Kids Day Camp",
+   "description": "Action-packed days filled with treasure hunts, arts & crafts, sports, pool activities, blowups, shows, competitions, themed activities, entertainment, and more."
+  }
+ },
+ {
+  "_id": "st-regis-teen-program",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Teen Program",
+   "description": "Dedicated programming created specifically for teens, including sports, social events, outings, and activities designed for their age group."
+  }
+ },
+ {
+  "_id": "st-regis-chol-hamoed-trips",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Chol Hamoed Trips & Adventures",
+   "description": "The excitement goes beyond the resort with special off-property trips and experiences during Chol Hamoed."
+  }
+ },
+ {
+  "_id": "st-regis-evening-entertainment",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "title": "Evening Entertainment",
+   "description": "Special activities, shows, competitions, and extended Chol Hamoed programming for our older children."
+  }
+ },
+ {
+  "_id": "edition-kids-day-camp",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Kids Day Camp",
+   "description": "Action-packed days filled with treasure hunts, arts & crafts, sports, pool activities, blowups, shows, competitions, themed activities, entertainment, and more."
+  }
+ },
+ {
+  "_id": "edition-teen-program",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Teen Program",
+   "description": "Dedicated programming created specifically for teens, including sports, social events, outings, and activities designed for their age group."
+  }
+ },
+ {
+  "_id": "edition-chol-hamoed-trips",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Chol Hamoed Trips & Adventures",
+   "description": "The excitement goes beyond the resort with special off-property trips and experiences during Chol Hamoed."
+  }
+ },
+ {
+  "_id": "edition-evening-entertainment",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "title": "Evening Entertainment",
+   "description": "Special activities, shows, competitions, and extended Chol Hamoed programming for our older children."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-morning",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Morning",
+   "description": "Drop-off and age-specific programs."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-midday",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Midday",
+   "description": "Sports, pool time, and workshops."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-afternoon",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Afternoon",
+   "description": "Group activities, creative projects, or beach games."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-evening",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "title": "Evening",
+   "description": "Family dinner, then teen lounges, live shows, or bonfires."
+  }
+ },
+ {
+  "_id": "park-hyatt-morning",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Morning",
+   "description": "Drop-off and age-specific programs."
+  }
+ },
+ {
+  "_id": "park-hyatt-midday",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Midday",
+   "description": "Sports, pool time, and workshops."
+  }
+ },
+ {
+  "_id": "park-hyatt-afternoon",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Afternoon",
+   "description": "Group activities, creative projects, or beach games."
+  }
+ },
+ {
+  "_id": "park-hyatt-evening",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "title": "Evening",
+   "description": "Family dinner, then teen lounges, live shows, or bonfires."
+  }
+ },
+ {
+  "_id": "casa-nizuc-kids-day-camp",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Kids Day Camp",
+   "description": "Action-packed days filled with treasure hunts, arts & crafts, sports, pool activities, blowups, shows, competitions, themed activities, entertainment, and more."
+  }
+ },
+ {
+  "_id": "casa-nizuc-teen-program",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Teen Program",
+   "description": "Dedicated programming created specifically for teens, including sports, social events, outings, and activities designed for their age group."
+  }
+ },
+ {
+  "_id": "casa-nizuc-chol-hamoed-trips",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Chol Hamoed Trips & Adventures",
+   "description": "The excitement goes beyond the resort with special off-property trips and experiences during Chol Hamoed."
+  }
+ },
+ {
+  "_id": "casa-nizuc-evening-entertainment",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "title": "Evening Entertainment",
+   "description": "Special activities, shows, competitions, and extended Chol Hamoed programming for our older children."
+  }
+ }
+]

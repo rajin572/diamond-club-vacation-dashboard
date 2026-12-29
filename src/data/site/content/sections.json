@@ -1,0 +1,3441 @@
+[
+ {
+  "_id": "st-regis-overview",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the cards",
+   "place": "",
+   "title": "Hotel"
+  }
+ },
+ {
+  "_id": "st-regis-card-rooms",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Card on the hotel page",
+   "title": "Rooms & Suites",
+   "text": "",
+   "photos": [
+    "/images/site/photos/stregis-rooms-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-head-rooms",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Section further down the hotel page",
+   "title": "Rooms & Suites"
+  }
+ },
+ {
+  "_id": "st-regis-dining-card",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Card on the hotel page",
+   "title": "Dining",
+   "text": "Explore our kosher restaurants, multi-course Passover menus, and private Seders.",
+   "button": "Explore Menus & Dining"
+  }
+ },
+ {
+  "_id": "st-regis-dining-page",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: top of the page",
+   "title": "Dining",
+   "text": "World-class Glatt Kosher fine dining, celebrated guest master chefs."
+  }
+ },
+ {
+  "_id": "st-regis-head-dining",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the restaurants",
+   "title": "The Diamond Club Dining Experience"
+  }
+ },
+ {
+  "_id": "st-regis-dining-gallery",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the photos",
+   "title": "Culinary Photo Gallery"
+  }
+ },
+ {
+  "_id": "st-regis-culinary",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Heading",
+   "title": "Holiday Culinary Experiences"
+  }
+ },
+ {
+  "_id": "st-regis-culinary-seders",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 1",
+   "title": "Exquisite Seders",
+   "kicker": "Yom Tov & Seders",
+   "text": "Private family dining rooms or lavish communal Seders led by renowned rabbis and cantors, with round handmade Shmurah Matzah and reserve kosher wines."
+  }
+ },
+ {
+  "_id": "st-regis-culinary-tearoom",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 2",
+   "title": "Viennese Tearoom",
+   "kicker": "All-Day Sweet & Savory",
+   "text": "Continuous artisanal French pastries, Belgian chocolates, fresh tropical fruit carvings, specialty espresso bar, and gourmet midnight buffets."
+  }
+ },
+ {
+  "_id": "st-regis-culinary-barbecue",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 3",
+   "title": "Beachside Barbecue",
+   "kicker": "Pool & Oceanfront",
+   "text": "Daily outdoor rotisseries, wood-smoked briskets, artisanal kosher burgers, fresh ceviches, and handcrafted tropical mocktails by the ocean."
+  }
+ },
+ {
+  "_id": "st-regis-culinary-young",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 4",
+   "title": "Young Gourmets",
+   "kicker": "Children & Families",
+   "text": "Kid-friendly gourmet buffets, early family dining hours, child-approved holiday staples, and house-churned artisanal kosher ice cream parlor."
+  }
+ },
+ {
+  "_id": "st-regis-card-pools",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Card on the hotel page",
+   "title": "Pools & Beaches",
+   "text": "",
+   "photos": [
+    "/images/site/photos/stregis-3.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-head-pools",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Section further down the hotel page",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "st-regis-card-wellness",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Card on the hotel page",
+   "title": "Wellness & Fitness",
+   "text": "",
+   "photos": [
+    "/images/site/photos/stregis-wellness-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-head-wellness",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Section further down the hotel page",
+   "title": "Wellness & Fitness"
+  }
+ },
+ {
+  "_id": "st-regis-head-spa",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Spa",
+   "place": "Section further down the hotel page",
+   "title": "Spa"
+  }
+ },
+ {
+  "_id": "st-regis-card-gallery",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Card on the hotel page",
+   "title": "Gallery",
+   "text": "",
+   "photos": [
+    "/images/site/photos/stregis-6.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-head-gallery",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Section further down the hotel page",
+   "title": "Gallery"
+  }
+ },
+ {
+  "_id": "edition-overview",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the cards",
+   "place": "",
+   "title": "Discover the hotel"
+  }
+ },
+ {
+  "_id": "edition-card-rooms",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Card on the hotel page",
+   "title": "Rooms & Suites",
+   "text": "Room categories, views, bedding, dimensions, amenities and detailed galleries.",
+   "photos": [
+    "/images/site/photos/edition-rooms-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-head-rooms",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Section further down the hotel page",
+   "title": "Rooms & Suites"
+  }
+ },
+ {
+  "_id": "edition-dining-card",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Card on the hotel page",
+   "title": "Dining",
+   "text": "Explore our kosher restaurants, multi-course Passover menus, and private Seders.",
+   "button": "Explore Menus & Dining"
+  }
+ },
+ {
+  "_id": "edition-dining-page",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: top of the page",
+   "title": "Dining",
+   "text": "World-class Glatt Kosher fine dining, celebrated guest master chefs."
+  }
+ },
+ {
+  "_id": "edition-head-dining",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the restaurants",
+   "title": "The Diamond Club Dining Experience"
+  }
+ },
+ {
+  "_id": "edition-dining-gallery",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the photos",
+   "title": "Culinary Photo Gallery"
+  }
+ },
+ {
+  "_id": "edition-culinary",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Heading",
+   "title": "Holiday Culinary Experiences"
+  }
+ },
+ {
+  "_id": "edition-culinary-seders",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 1",
+   "title": "Exquisite Seders",
+   "kicker": "Yom Tov & Seders",
+   "text": "Private family dining rooms or lavish communal Seders led by renowned rabbis and cantors, with round handmade Shmurah Matzah and reserve kosher wines."
+  }
+ },
+ {
+  "_id": "edition-culinary-tearoom",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 2",
+   "title": "Viennese Tearoom",
+   "kicker": "All-Day Sweet & Savory",
+   "text": "Continuous artisanal French pastries, Belgian chocolates, fresh tropical fruit carvings, specialty espresso bar, and gourmet midnight buffets."
+  }
+ },
+ {
+  "_id": "edition-culinary-barbecue",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 3",
+   "title": "Beachside Barbecue",
+   "kicker": "Pool & Oceanfront",
+   "text": "Daily outdoor rotisseries, wood-smoked briskets, artisanal kosher burgers, fresh ceviches, and handcrafted tropical mocktails by the ocean."
+  }
+ },
+ {
+  "_id": "edition-culinary-young",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 4",
+   "title": "Young Gourmets",
+   "kicker": "Children & Families",
+   "text": "Kid-friendly gourmet buffets, early family dining hours, child-approved holiday staples, and house-churned artisanal kosher ice cream parlor."
+  }
+ },
+ {
+  "_id": "edition-card-pools",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Card on the hotel page",
+   "title": "Pools & Beaches",
+   "text": "Pools, cabanas and beach experiences.",
+   "photos": [
+    "/images/site/photos/edition-pools-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-head-pools",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Section further down the hotel page",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "edition-card-wellness",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Card on the hotel page",
+   "title": "Wellness & Fitness",
+   "text": "Fitness center, classes and training.",
+   "photos": [
+    "/images/site/photos/edition-wellness-2.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-head-wellness",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Section further down the hotel page",
+   "title": "Wellness & Fitness"
+  }
+ },
+ {
+  "_id": "edition-head-spa",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Spa",
+   "place": "Section further down the hotel page",
+   "title": "Spa"
+  }
+ },
+ {
+  "_id": "edition-card-gallery",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Card on the hotel page",
+   "title": "Gallery",
+   "text": "A dedicated gallery using only this hotel’s imagery.",
+   "photos": [
+    "/images/site/photos/edition-resort-gallery-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-head-gallery",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Section further down the hotel page",
+   "title": "Gallery"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-overview",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the cards",
+   "place": "",
+   "title": "Hotel"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-card-rooms",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Card on the hotel page",
+   "title": "Rooms & Suites",
+   "text": "",
+   "photos": [
+    "/images/site/photos/waldorf-1.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-rooms",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Section further down the hotel page",
+   "title": "Rooms & Suites"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-dining-card",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Card on the hotel page",
+   "title": "Dining",
+   "text": "Explore our kosher restaurants, multi-course Passover menus, and private Seders.",
+   "button": "Explore Menus & Dining"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-dining-page",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: top of the page",
+   "title": "Dining",
+   "text": "World-class Glatt Kosher fine dining, celebrated guest master chefs."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-dining",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the restaurants",
+   "title": "Dining"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-dining-gallery",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the photos",
+   "title": "Culinary Photo Gallery"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-culinary",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Heading",
+   "title": "Holiday Culinary Experiences"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-culinary-seders",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 1",
+   "title": "Exquisite Seders",
+   "kicker": "Yom Tov & Seders",
+   "text": "Private family dining rooms or lavish communal Seders led by renowned rabbis and cantors, with round handmade Shmurah Matzah and reserve kosher wines."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-culinary-tearoom",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 2",
+   "title": "Viennese Tearoom",
+   "kicker": "All-Day Sweet & Savory",
+   "text": "Continuous artisanal French pastries, Belgian chocolates, fresh tropical fruit carvings, specialty espresso bar, and gourmet midnight buffets."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-culinary-barbecue",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 3",
+   "title": "Beachside Barbecue",
+   "kicker": "Pool & Oceanfront",
+   "text": "Daily outdoor rotisseries, wood-smoked briskets, artisanal kosher burgers, fresh ceviches, and handcrafted tropical mocktails by the ocean."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-culinary-young",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 4",
+   "title": "Young Gourmets",
+   "kicker": "Children & Families",
+   "text": "Kid-friendly gourmet buffets, early family dining hours, child-approved holiday staples, and house-churned artisanal kosher ice cream parlor."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-card-pools",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Card on the hotel page",
+   "title": "Pools & Beaches",
+   "text": "",
+   "photos": [
+    "/images/site/photos/waldorf-3.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-pools",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Section further down the hotel page",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-card-wellness",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Card on the hotel page",
+   "title": "Wellness & Fitness",
+   "text": "",
+   "photos": [
+    "/images/site/photos/waldorf-wellness-beach-yoga.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-wellness",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Section further down the hotel page",
+   "title": "Wellness & Fitness"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-spa",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Spa",
+   "place": "Section further down the hotel page",
+   "title": "Spa"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-card-gallery",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Card on the hotel page",
+   "title": "Gallery",
+   "text": "",
+   "photos": [
+    "/images/site/photos/waldorf-5.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-head-gallery",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Section further down the hotel page",
+   "title": "Gallery"
+  }
+ },
+ {
+  "_id": "park-hyatt-overview",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the cards",
+   "place": "",
+   "title": "Discover Park Hyatt"
+  }
+ },
+ {
+  "_id": "park-hyatt-card-rooms",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Card on the hotel page",
+   "title": "Rooms & Suites",
+   "text": "Rooms, deluxe suites and premium suites.",
+   "photos": [
+    "/images/site/photos/park-hyatt-room-canph-p0022-bedroom-ocean-view.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-head-rooms",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Section further down the hotel page",
+   "title": "Rooms & Suites"
+  }
+ },
+ {
+  "_id": "park-hyatt-dining-card",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Card on the hotel page",
+   "title": "Dining",
+   "text": "Explore our kosher restaurants, multi-course Passover menus, and private Seders.",
+   "button": "Explore Menus & Dining"
+  }
+ },
+ {
+  "_id": "park-hyatt-dining-page",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: top of the page",
+   "title": "Dining",
+   "text": "World-class Glatt Kosher fine dining, celebrated guest master chefs."
+  }
+ },
+ {
+  "_id": "park-hyatt-head-dining",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the restaurants",
+   "title": "Dining"
+  }
+ },
+ {
+  "_id": "park-hyatt-dining-gallery",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the photos",
+   "title": "Culinary Photo Gallery"
+  }
+ },
+ {
+  "_id": "park-hyatt-culinary",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Heading",
+   "title": "Holiday Culinary Experiences"
+  }
+ },
+ {
+  "_id": "park-hyatt-culinary-seders",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 1",
+   "title": "Exquisite Seders",
+   "kicker": "Yom Tov & Seders",
+   "text": "Private family dining rooms or lavish communal Seders led by renowned rabbis and cantors, with round handmade Shmurah Matzah and reserve kosher wines."
+  }
+ },
+ {
+  "_id": "park-hyatt-culinary-tearoom",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 2",
+   "title": "Viennese Tearoom",
+   "kicker": "All-Day Sweet & Savory",
+   "text": "Continuous artisanal French pastries, Belgian chocolates, fresh tropical fruit carvings, specialty espresso bar, and gourmet midnight buffets."
+  }
+ },
+ {
+  "_id": "park-hyatt-culinary-barbecue",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 3",
+   "title": "Beachside Barbecue",
+   "kicker": "Pool & Oceanfront",
+   "text": "Daily outdoor rotisseries, wood-smoked briskets, artisanal kosher burgers, fresh ceviches, and handcrafted tropical mocktails by the ocean."
+  }
+ },
+ {
+  "_id": "park-hyatt-culinary-young",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 4",
+   "title": "Young Gourmets",
+   "kicker": "Children & Families",
+   "text": "Kid-friendly gourmet buffets, early family dining hours, child-approved holiday staples, and house-churned artisanal kosher ice cream parlor."
+  }
+ },
+ {
+  "_id": "park-hyatt-card-pools",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Card on the hotel page",
+   "title": "Pools & Beaches",
+   "text": "Pools & Cabanas on a 300-meter private beach.",
+   "photos": [
+    "/images/site/photos/park-hyatt-pool-pools-and-cabanas.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-head-pools",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Section further down the hotel page",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "park-hyatt-card-wellness",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Card on the hotel page",
+   "title": "Wellness & Fitness",
+   "text": "Fitness center.",
+   "photos": [
+    "/images/site/photos/park-hyatt-wellness-fitness-center.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-head-wellness",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Section further down the hotel page",
+   "title": "Wellness & Fitness"
+  }
+ },
+ {
+  "_id": "park-hyatt-head-spa",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Spa",
+   "place": "Section further down the hotel page",
+   "title": "Spa"
+  }
+ },
+ {
+  "_id": "park-hyatt-card-gallery",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Card on the hotel page",
+   "title": "Gallery",
+   "text": "Park Hyatt imagery only.",
+   "photos": [
+    "/images/site/photos/park-hyatt-07.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-head-gallery",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Section further down the hotel page",
+   "title": "Resort Gallery"
+  }
+ },
+ {
+  "_id": "casa-nizuc-overview",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the cards",
+   "place": "",
+   "title": "Discover Casa Nizuc"
+  }
+ },
+ {
+  "_id": "casa-nizuc-card-rooms",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Card on the hotel page",
+   "title": "Rooms & Suites",
+   "text": "Classic, Deluxe and Nizuc Suite categories.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-room-king-balcony.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-head-rooms",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "place": "Section further down the hotel page",
+   "title": "Rooms & Suites"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dining-card",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Card on the hotel page",
+   "title": "Dining",
+   "text": "Explore our kosher restaurants, multi-course Passover menus, and private Seders.",
+   "button": "Explore Menus & Dining"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dining-page",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: top of the page",
+   "title": "Dining",
+   "text": "World-class Glatt Kosher fine dining, celebrated guest master chefs."
+  }
+ },
+ {
+  "_id": "casa-nizuc-head-dining",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the restaurants",
+   "title": "Dining"
+  }
+ },
+ {
+  "_id": "casa-nizuc-dining-gallery",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Dining page: over the photos",
+   "title": "Culinary Photo Gallery"
+  }
+ },
+ {
+  "_id": "casa-nizuc-culinary",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Heading",
+   "title": "Holiday Culinary Experiences"
+  }
+ },
+ {
+  "_id": "casa-nizuc-culinary-seders",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 1",
+   "title": "Exquisite Seders",
+   "kicker": "Yom Tov & Seders",
+   "text": "Private family dining rooms or lavish communal Seders led by renowned rabbis and cantors, with round handmade Shmurah Matzah and reserve kosher wines."
+  }
+ },
+ {
+  "_id": "casa-nizuc-culinary-tearoom",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 2",
+   "title": "Viennese Tearoom",
+   "kicker": "All-Day Sweet & Savory",
+   "text": "Continuous artisanal French pastries, Belgian chocolates, fresh tropical fruit carvings, specialty espresso bar, and gourmet midnight buffets."
+  }
+ },
+ {
+  "_id": "casa-nizuc-culinary-barbecue",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 3",
+   "title": "Beachside Barbecue",
+   "kicker": "Pool & Oceanfront",
+   "text": "Daily outdoor rotisseries, wood-smoked briskets, artisanal kosher burgers, fresh ceviches, and handcrafted tropical mocktails by the ocean."
+  }
+ },
+ {
+  "_id": "casa-nizuc-culinary-young",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Holiday Culinary Experiences",
+   "place": "Card 4",
+   "title": "Young Gourmets",
+   "kicker": "Children & Families",
+   "text": "Kid-friendly gourmet buffets, early family dining hours, child-approved holiday staples, and house-churned artisanal kosher ice cream parlor."
+  }
+ },
+ {
+  "_id": "casa-nizuc-card-pools",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Card on the hotel page",
+   "title": "Pools & Beaches",
+   "text": "Resort pool and beach experiences.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-pool.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-head-pools",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Pools & Beach",
+   "place": "Section further down the hotel page",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "casa-nizuc-card-wellness",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Card on the hotel page",
+   "title": "Wellness & Fitness",
+   "text": "Fitness and restorative experiences.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-27.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-head-wellness",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Wellness & Fitness",
+   "place": "Section further down the hotel page",
+   "title": "Wellness & Fitness"
+  }
+ },
+ {
+  "_id": "casa-nizuc-card-gallery",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Card on the hotel page",
+   "title": "Gallery",
+   "text": "A Casa Nizuc-only gallery.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-00.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-head-gallery",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Gallery",
+   "place": "Section further down the hotel page",
+   "title": "Resort Gallery"
+  }
+ },
+ {
+  "_id": "diamond-club-reserve-hotels",
+  "scope": "diamond-club-reserve",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the hotels",
+   "place": "",
+   "title": "Where you’ll stay"
+  }
+ },
+ {
+  "_id": "diamond-club-reserve-partners",
+  "scope": "diamond-club-reserve",
+  "isVisible": true,
+  "values": {
+   "group": "Partner logos",
+   "place": "Above the About text, on the program page and its About page",
+   "photos": [
+    "/images/site/photos/reserve-partner-logos.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-section-program",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the program cards",
+   "place": "",
+   "title": "Program"
+  }
+ },
+ {
+  "_id": "st-regis-program-card-entertainment",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Card on the hotel page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-page-entertainment",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Entertainment page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-card-scholars",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Card on the hotel page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-page-scholars",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Scholars & Cantor page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-section-local-attractions",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Heading on the hotel page",
+   "title": "Local Attractions"
+  }
+ },
+ {
+  "_id": "st-regis-program-card-attractions",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Card on the hotel page",
+   "title": "Local Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attractions.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-page-attractions",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Local Attractions page",
+   "title": "Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-card-kids-program",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Card on the hotel page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-page-kids-program",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Kids Program page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-page-day-camp",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Top of the page",
+   "title": "Day Camp",
+   "text": "",
+   "photos": [
+    "/images/site/photos/day-camp-collage.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-day-camp-activities",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the activities",
+   "title": "Day Camp Program"
+  }
+ },
+ {
+  "_id": "st-regis-program-day-camp-ages",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the age groups",
+   "title": "Camp Age Groups"
+  }
+ },
+ {
+  "_id": "st-regis-program-day-camp-gallery",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the photos",
+   "title": "Day Camp Photo Gallery"
+  }
+ },
+ {
+  "_id": "st-regis-program-day-camp-director",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the director",
+   "title": "Our Director"
+  }
+ },
+ {
+  "_id": "st-regis-program-supervision-card",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Card on the hotel page",
+   "title": "Kosher Supervision",
+   "text": "Glatt Kosher, Cholov Yisroel & Bishul Yisroel under strict rabbinical supervision."
+  }
+ },
+ {
+  "_id": "st-regis-program-supervision",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Pop-up of the card",
+   "title": "Kosher Supervision",
+   "kicker": "PASSOVER 2027 · DIAMOND CLUB RESERVE",
+   "text": "Rabbi Nissim Hilu is a leading authority in kosher certification, with over 26 years of experience in kosher quality systems and food industry logistics. He is the founder and General Manager of One Kosher, providing certification and training across Mexico, Colombia, and Panama. His work spans top-tier restaurants and resorts in major Latin American destinations.\n\nThe entire resort and it will be exclusively Kosher for Pesach, following the highest level of Kashrus. All dining will be strictly Glatt kosher and Bet Yossef meats, Cholov Yisroel, Shmurah Matza.",
+   "photos": [
+    "/images/site/photos/rabbi-nissim-hilu-one-kosher.webp"
+   ]
+  }
+ },
+ {
+  "_id": "st-regis-program-chefs-card",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Card on the hotel page",
+   "title": "Celebrity Chefs",
+   "text": "Acclaimed executive culinary masters crafting bespoke Passover fine dining."
+  }
+ },
+ {
+  "_id": "st-regis-program-chef",
+  "scope": "st-regis",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Pop-up of the card",
+   "title": "Executive Chef Donny Rogoff",
+   "kicker": "CULINARY EXCELLENCE · PASSOVER 2027",
+   "text": "Executive Chef & Director of Food and Beverage | Diamond Club Vacations\n\nRedefining the boundaries of luxury kosher hospitality, Executive Chef Donny Rogoff brings an exceptional blend of culinary vision, innovation, and international hospitality expertise.\n\nAs Executive Chef and Director of Food and Beverage for Diamond Club Vacations, Chef Rogoff specializes in transforming world-renowned luxury hotel properties into fully operational, world-class kosher destinations. Collaborating with some of the most prestigious brands in global hospitality, he seamlessly integrates the complexities of kosher operations with the sophistication and exceptional standards of five-star luxury.\n\nWith a background in fine dining, restaurant ownership, and international hospitality, his expertise extends far beyond the kitchen. From creating distinctive restaurant concepts and elevated culinary experiences to directing international logistics, staffing, and comprehensive food and beverage operations, Chef Rogoff brings ambitious visions to life.\n\nDriven by creativity, precision, and an uncompromising commitment to excellence, he continues to elevate the world of luxury kosher hospitality, where exceptional cuisine, flawless execution, and unforgettable experiences come together.",
+   "photos": [
+    "/images/site/photos/chef-donny-rogoff-card.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-section-program",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the program cards",
+   "place": "",
+   "title": "Program"
+  }
+ },
+ {
+  "_id": "edition-program-card-entertainment",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Card on the hotel page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-page-entertainment",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Entertainment page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-card-scholars",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Card on the hotel page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-page-scholars",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Scholars & Cantor page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-section-local-attractions",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Heading on the hotel page",
+   "title": "Local Attractions"
+  }
+ },
+ {
+  "_id": "edition-program-card-attractions",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Card on the hotel page",
+   "title": "Local Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attractions.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-page-attractions",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Local Attractions page",
+   "title": "Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-card-kids-program",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Card on the hotel page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-page-kids-program",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Kids Program page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-page-day-camp",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Top of the page",
+   "title": "Day Camp",
+   "text": "",
+   "photos": [
+    "/images/site/photos/day-camp-collage.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-day-camp-activities",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the activities",
+   "title": "Day Camp Program"
+  }
+ },
+ {
+  "_id": "edition-program-day-camp-ages",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the age groups",
+   "title": "Camp Age Groups"
+  }
+ },
+ {
+  "_id": "edition-program-day-camp-gallery",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the photos",
+   "title": "Day Camp Photo Gallery"
+  }
+ },
+ {
+  "_id": "edition-program-day-camp-director",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the director",
+   "title": "Our Director"
+  }
+ },
+ {
+  "_id": "edition-program-supervision-card",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Card on the hotel page",
+   "title": "Kosher Supervision",
+   "text": "Glatt Kosher, Cholov Yisroel & Bishul Yisroel under strict rabbinical supervision."
+  }
+ },
+ {
+  "_id": "edition-program-supervision",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Pop-up of the card",
+   "title": "Kosher Supervision",
+   "kicker": "PASSOVER 2027 · DIAMOND CLUB RESERVE",
+   "text": "Rabbi Nissim Hilu is a leading authority in kosher certification, with over 26 years of experience in kosher quality systems and food industry logistics. He is the founder and General Manager of One Kosher, providing certification and training across Mexico, Colombia, and Panama. His work spans top-tier restaurants and resorts in major Latin American destinations.\n\nThe entire resort and it will be exclusively Kosher for Pesach, following the highest level of Kashrus. All dining will be strictly Glatt kosher and Bet Yossef meats, Cholov Yisroel, Shmurah Matza.",
+   "photos": [
+    "/images/site/photos/rabbi-nissim-hilu-one-kosher.webp"
+   ]
+  }
+ },
+ {
+  "_id": "edition-program-chefs-card",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Card on the hotel page",
+   "title": "Celebrity Chefs",
+   "text": "Acclaimed executive culinary masters crafting bespoke Passover fine dining."
+  }
+ },
+ {
+  "_id": "edition-program-chef",
+  "scope": "edition",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Pop-up of the card",
+   "title": "Executive Chef Donny Rogoff",
+   "kicker": "CULINARY EXCELLENCE · PASSOVER 2027",
+   "text": "Executive Chef & Director of Food and Beverage | Diamond Club Vacations\n\nRedefining the boundaries of luxury kosher hospitality, Executive Chef Donny Rogoff brings an exceptional blend of culinary vision, innovation, and international hospitality expertise.\n\nAs Executive Chef and Director of Food and Beverage for Diamond Club Vacations, Chef Rogoff specializes in transforming world-renowned luxury hotel properties into fully operational, world-class kosher destinations. Collaborating with some of the most prestigious brands in global hospitality, he seamlessly integrates the complexities of kosher operations with the sophistication and exceptional standards of five-star luxury.\n\nWith a background in fine dining, restaurant ownership, and international hospitality, his expertise extends far beyond the kitchen. From creating distinctive restaurant concepts and elevated culinary experiences to directing international logistics, staffing, and comprehensive food and beverage operations, Chef Rogoff brings ambitious visions to life.\n\nDriven by creativity, precision, and an uncompromising commitment to excellence, he continues to elevate the world of luxury kosher hospitality, where exceptional cuisine, flawless execution, and unforgettable experiences come together.",
+   "photos": [
+    "/images/site/photos/chef-donny-rogoff-card.webp"
+   ]
+  }
+ },
+ {
+  "_id": "guttaway-hotels",
+  "scope": "guttaway",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the hotels",
+   "place": "",
+   "title": "Where you’ll stay"
+  }
+ },
+ {
+  "_id": "guttaway-partners",
+  "scope": "guttaway",
+  "isVisible": true,
+  "values": {
+   "group": "Partner names",
+   "place": "Above the About text, on the program page and its About page",
+   "points": [
+    "Waldorf Astoria: Riviera Maya",
+    "Park Hyatt: Riviera Maya"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-section-program",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the program cards",
+   "place": "",
+   "title": "Program"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-card-entertainment",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Card on the hotel page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-page-entertainment",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Entertainment page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-card-scholars",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Card on the hotel page",
+   "title": "Scholars",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-page-scholars",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Scholars & Cantor page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-section-local-attractions",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Heading on the hotel page",
+   "title": "Local Attractions"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-card-attractions",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Card on the hotel page",
+   "title": "Local Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attractions.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-page-attractions",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Local Attractions page",
+   "title": "Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-card-kids-program",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Card on the hotel page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-page-kids-program",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Kids Program page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-page-day-camp",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Top of the page",
+   "title": "Day Camp",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-day-camp-activities",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the activities",
+   "title": "Day Camp Program"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-day-camp-ages",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the age groups",
+   "title": "Camp Age Groups"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-day-camp-gallery",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the photos",
+   "title": "Day Camp Photo Gallery"
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-supervision-card",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Card on the hotel page",
+   "title": "Kosher Supervision",
+   "text": "Glatt Kosher, Cholov Yisroel & Bishul Yisroel under strict rabbinical supervision."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-supervision",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Pop-up of the card",
+   "title": "Kashrus",
+   "kicker": "GUETTAWAY, A DIAMOND CLUB PRODUCTION",
+   "text": "Under the Strict Supervision of Rabbi Nesanel Sommer\n\nUnder the strict hashgacha of **Rabbi Nesanel Sommer, with Rabbi Avrum Kahan serving as Head Mashgiach**, the entire hotel is Kosher for Pesach, featuring separate Milchig and Fleishig kitchens, Shmura Matzah only, Cholov Yisroel, and Non-Gebrokts throughout.\n\nOur dedicated, full-time team of mashgichim oversees every kitchen and food service area to ensure uncompromising Kashrus standards, allowing you to enjoy every meal with complete confidence and peace of mind.",
+   "photos": [
+    "/images/site/photos/kosher-gett-supervision.webp"
+   ]
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-chefs-card",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Card on the hotel page",
+   "title": "Celebrity Chefs",
+   "text": "Acclaimed executive culinary masters crafting bespoke Passover fine dining."
+  }
+ },
+ {
+  "_id": "waldorf-astoria-program-chef",
+  "scope": "waldorf-astoria",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Pop-up of the card",
+   "title": "Chef Chaim Levy",
+   "kicker": "CULINARY EXCELLENCE · PASSOVER 2027",
+   "text": "Executive Chef | Culinary Excellence\n\nWith a passion for exceptional cuisine and an appreciation for the art of fine dining, **Chef Chaim Levy** brings creativity, culinary expertise, and a dedication to quality to every dining experience.\n\nKnown for his work in upscale kosher catering and luxury Pesach hospitality, Chef Levy approaches each menu with an emphasis on beautiful presentation, distinctive flavors, and meticulous attention to detail. His culinary philosophy brings together traditional favorites and contemporary inspiration, creating memorable dining experiences that celebrate both heritage and innovation.\n\nFrom elegant Yom Tov dinners and beautifully curated buffets to festive Chol Hamoed dining, Chef Levy understands that extraordinary hospitality begins at the table. His focus on quality, variety, and thoughtful execution reflects the standards expected of a premier luxury Pesach experience.\n\n** Guettaway, A Diamond Club Production, is delighted to welcome Chef Chaim Levy to our culinary lineup for Pesach 2027. ** His passion for exceptional food and dedication to the dining experience will contribute to an unforgettable celebration of flavor, tradition, and world-class hospitality.",
+   "photos": [
+    "/images/site/photos/chef-chaim-levy-card.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-section-program",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the program cards",
+   "place": "",
+   "title": "Program"
+  }
+ },
+ {
+  "_id": "park-hyatt-program-card-entertainment",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Card on the hotel page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-page-entertainment",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Entertainment page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-card-scholars",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Card on the hotel page",
+   "title": "Scholars",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-page-scholars",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Scholars & Cantor page",
+   "title": "Scholars & Cantor",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-section-local-attractions",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Heading on the hotel page",
+   "title": "Local Attractions"
+  }
+ },
+ {
+  "_id": "park-hyatt-program-card-attractions",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Card on the hotel page",
+   "title": "Local Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attractions.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-page-attractions",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Local Attractions page",
+   "title": "Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-card-kids-program",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Card on the hotel page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-page-kids-program",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Kids Program page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-page-day-camp",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Top of the page",
+   "title": "Day Camp",
+   "text": "",
+   "photos": [
+    "/images/site/photos/guettaway-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-day-camp-activities",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the activities",
+   "title": "Day Camp Program"
+  }
+ },
+ {
+  "_id": "park-hyatt-program-day-camp-ages",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the age groups",
+   "title": "Camp Age Groups"
+  }
+ },
+ {
+  "_id": "park-hyatt-program-day-camp-gallery",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the photos",
+   "title": "Day Camp Photo Gallery"
+  }
+ },
+ {
+  "_id": "park-hyatt-program-supervision-card",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Card on the hotel page",
+   "title": "Kosher Supervision",
+   "text": "Glatt Kosher, Cholov Yisroel & Bishul Yisroel under strict rabbinical supervision."
+  }
+ },
+ {
+  "_id": "park-hyatt-program-supervision",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Pop-up of the card",
+   "title": "Kashrus",
+   "kicker": "GUETTAWAY, A DIAMOND CLUB PRODUCTION",
+   "text": "Under the Strict Supervision of Rabbi Nesanel Sommer\n\nUnder the strict hashgacha of **Rabbi Nesanel Sommer, with Rabbi Avrum Kahan serving as Head Mashgiach**, the entire hotel is Kosher for Pesach, featuring separate Milchig and Fleishig kitchens, Shmura Matzah only, Cholov Yisroel, and Non-Gebrokts throughout.\n\nOur dedicated, full-time team of mashgichim oversees every kitchen and food service area to ensure uncompromising Kashrus standards, allowing you to enjoy every meal with complete confidence and peace of mind.",
+   "photos": [
+    "/images/site/photos/kosher-gett-supervision.webp"
+   ]
+  }
+ },
+ {
+  "_id": "park-hyatt-program-chefs-card",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Card on the hotel page",
+   "title": "Celebrity Chefs",
+   "text": "Acclaimed executive culinary masters crafting bespoke Passover fine dining."
+  }
+ },
+ {
+  "_id": "park-hyatt-program-chef",
+  "scope": "park-hyatt",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Pop-up of the card",
+   "title": "Chef Chaim Levy",
+   "kicker": "CULINARY EXCELLENCE · PASSOVER 2027",
+   "text": "Executive Chef | Culinary Excellence\n\nWith a passion for exceptional cuisine and an appreciation for the art of fine dining, **Chef Chaim Levy** brings creativity, culinary expertise, and a dedication to quality to every dining experience.\n\nKnown for his work in upscale kosher catering and luxury Pesach hospitality, Chef Levy approaches each menu with an emphasis on beautiful presentation, distinctive flavors, and meticulous attention to detail. His culinary philosophy brings together traditional favorites and contemporary inspiration, creating memorable dining experiences that celebrate both heritage and innovation.\n\nFrom elegant Yom Tov dinners and beautifully curated buffets to festive Chol Hamoed dining, Chef Levy understands that extraordinary hospitality begins at the table. His focus on quality, variety, and thoughtful execution reflects the standards expected of a premier luxury Pesach experience.\n\n** Guettaway, A Diamond Club Production, is delighted to welcome Chef Chaim Levy to our culinary lineup for Pesach 2027. ** His passion for exceptional food and dedication to the dining experience will contribute to an unforgettable celebration of flavor, tradition, and world-class hospitality.",
+   "photos": [
+    "/images/site/photos/chef-chaim-levy-card.webp"
+   ]
+  }
+ },
+ {
+  "_id": "blue-partners",
+  "scope": "blue",
+  "isVisible": true,
+  "values": {
+   "group": "Partner names",
+   "place": "Above the About text, on the About page of the program",
+   "points": [
+    "Casa Nizuc: A Tribute Portfolio Resort",
+    "Marriott Bonvoy"
+   ]
+  }
+ },
+ {
+  "_id": "blue-terms-soon",
+  "scope": "blue",
+  "isVisible": true,
+  "values": {
+   "group": "Terms page",
+   "place": "",
+   "title": "Terms and Conditions",
+   "text": "The terms and conditions for Casa Nizuc by DCV will be published here soon. For questions about your reservation, please contact us."
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-section-program",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the program cards",
+   "place": "",
+   "title": "Program"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-entertainment",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Card on the hotel page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-page-entertainment",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Entertainment",
+   "place": "Entertainment page",
+   "title": "Entertainment",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-entertainment-concert.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-scholars",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Card on the hotel page",
+   "title": "Scholars",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-page-scholars",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Scholars & Cantor",
+   "place": "Scholars & Cantor page",
+   "title": "Scholars",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-scholars.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-section-local-attractions",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Heading on the hotel page",
+   "title": "Local Attractions"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-attractions",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Card on the hotel page",
+   "title": "Local Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attractions.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-page-attractions",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Local Attractions",
+   "place": "Local Attractions page",
+   "title": "Attractions",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-attraction-xcaret.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-kids-program",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Card on the hotel page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-page-kids-program",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Kids Program",
+   "place": "Kids Program page",
+   "title": "Kids Program",
+   "text": "",
+   "photos": [
+    "/images/site/photos/reserve-kids-program.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-page-day-camp",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Top of the page",
+   "title": "Day Camp",
+   "text": "",
+   "photos": [
+    "/images/site/photos/day-camp-collage.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-day-camp-activities",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the activities",
+   "title": "Day Camp Program"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-day-camp-ages",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the age groups",
+   "title": "Camp Age Groups"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-day-camp-gallery",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the photos",
+   "title": "Day Camp Photo Gallery"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-day-camp-director",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Day Camp",
+   "place": "Heading over the director",
+   "title": "Our Director"
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-supervision-card",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Card on the hotel page",
+   "title": "Kosher Supervision",
+   "text": "Glatt Kosher (Beit Yosef) · Chalav Yisroel, under the strict supervision of the Orthodox Union (OU)."
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-supervision",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Supervision",
+   "place": "Pop-up of the card",
+   "title": "Kosher Supervision",
+   "kicker": "PASSOVER 2027 · CASA NIZUC",
+   "text": "Under the strict supervision of the Orthodox Union (OU)\n\nGlatt Kosher (Beit Yosef) · Chalav Yisroel",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ou-logo.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-chefs-card",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Card on the hotel page",
+   "title": "Celebrity Chefs",
+   "text": "Acclaimed executive culinary masters crafting bespoke Passover fine dining."
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-chef",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Chef",
+   "place": "Pop-up of the card",
+   "title": "Executive Chef Donny Rogoff",
+   "kicker": "CULINARY EXCELLENCE · PASSOVER 2027",
+   "text": "Executive Chef & Director of Food and Beverage | Diamond Club Vacations\n\nRedefining the boundaries of luxury kosher hospitality, Executive Chef Donny Rogoff brings an exceptional blend of culinary vision, innovation, and international hospitality expertise.\n\nAs Executive Chef and Director of Food and Beverage for Diamond Club Vacations, Chef Rogoff specializes in transforming world-renowned luxury hotel properties into fully operational, world-class kosher destinations. Collaborating with some of the most prestigious brands in global hospitality, he seamlessly integrates the complexities of kosher operations with the sophistication and exceptional standards of five-star luxury.\n\nWith a background in fine dining, restaurant ownership, and international hospitality, his expertise extends far beyond the kitchen. From creating distinctive restaurant concepts and elevated culinary experiences to directing international logistics, staffing, and comprehensive food and beverage operations, Chef Rogoff brings ambitious visions to life.\n\nDriven by creativity, precision, and an uncompromising commitment to excellence, he continues to elevate the world of luxury kosher hospitality, where exceptional cuisine, flawless execution, and unforgettable experiences come together.",
+   "photos": [
+    "/images/site/photos/chef-donny-rogoff-card.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-beach-club",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Beach Club",
+   "place": "Card on the hotel page",
+   "title": "Beach Club",
+   "text": "",
+   "photos": [
+    "/images/site/photos/blue-beach-club.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-popup-beach-club",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "Beach Club",
+   "place": "Pop-up of the card",
+   "title": "Exclusive Aldea Nizuc Beach Club",
+   "text": "Just a five-minute walk from the hotel, our exclusive beach club offers a beautiful Caribbean escape reserved for our guests. Soak up the sun, relax by the turquoise waters, and enjoy exciting daytime beach parties, refreshing drinks, and unforgettable moments by the sea.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-beach-club-map.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-card-la-aldea",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "La Aldea",
+   "place": "Card on the hotel page",
+   "title": "La Aldea",
+   "text": "",
+   "photos": [
+    "/images/site/photos/blue-la-aldea.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-nizuc-program-popup-la-aldea",
+  "scope": "casa-nizuc",
+  "isVisible": true,
+  "values": {
+   "group": "La Aldea",
+   "place": "Pop-up of the card",
+   "title": "La Aldea Nizuc – A Vibrant Lifestyle Destination",
+   "text": "Discover La Aldea Nizuc, a vibrant destination where stunning architecture, lush nature, art, dining, shopping, and entertainment come together. Explore beautifully designed spaces, unique boutiques, and lively surroundings, all just steps from Casa Nizuc."
+  }
+ },
+ {
+  "_id": "casa-home-hero",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Tribute Portfolio Resort",
+   "title": "A NEW STANDARD IN KOSHER HOSPITALITY",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-intro",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "Discover Casa Nizuc",
+   "text": "A first-of-its-kind resort experience in the Mexican Caribbean, designed with the kosher traveler in mind. Offering multiple gourmet kosher dining options, dedicated Shabbat facilities and exceptional resort amenities, Casa Nizuc welcomes couples, families and friends year-round, just 10 minutes from Cancún International Airport."
+  }
+ },
+ {
+  "_id": "casa-home-rooms",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Rooms & Suites",
+   "title": "Rooms & Suites",
+   "button": "View rooms & suites",
+   "photos": [
+    "/images/site/photos/casa-nizuc-room-king-balcony.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-rooms-page",
+  "scope": "casa-rooms",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "title": "Rooms & Suites",
+   "text": "The resort features 235 beautifully designed rooms and suites, each with a great view. Connecting rooms and family suites are available for families who’d like extra space to spread out."
+  }
+ },
+ {
+  "_id": "casa-home-dining",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher Dining",
+   "place": "",
+   "title": "Kosher Dining",
+   "button": "Explore dining",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gkde-dining.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-shabbat",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Shabbat",
+   "place": "",
+   "title": "Shabbat",
+   "button": "Explore Shabbat",
+   "photos": [
+    "/images/site/photos/casa-nizuc-shabbat.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-beachclub",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Beach Club",
+   "place": "",
+   "title": "Beach Club",
+   "note": "Coming March 2027",
+   "photos": [
+    "/images/site/photos/casa-nizuc-beach-club-map.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-laaldea",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "La Aldea",
+   "place": "",
+   "title": "La Aldea",
+   "note": "Coming June 2027",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-00.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-events",
+  "scope": "casa-home",
+  "isVisible": true,
+  "values": {
+   "group": "Events",
+   "place": "",
+   "title": "Events",
+   "button": "Explore events",
+   "photos": [
+    "/images/site/photos/casa-nizuc-events-chandeliers.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-news-page",
+  "scope": "casa-other",
+  "isVisible": true,
+  "values": {
+   "group": "News page",
+   "kicker": "CASA NIZUC",
+   "title": "News Feed",
+   "text": "The latest news and announcements from Casa Nizuc.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-contact-page",
+  "scope": "casa-other",
+  "isVisible": true,
+  "values": {
+   "group": "Contact page",
+   "kicker": "CASA NIZUC",
+   "title": "Contact Us",
+   "text": "We look forward to welcoming you to Casa Nizuc.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-home-book-page",
+  "scope": "casa-other",
+  "isVisible": true,
+  "values": {
+   "group": "Booking page",
+   "kicker": "CASA NIZUC",
+   "title": "Booking Platform",
+   "text": "Gourmet Kosher Dining & Shabbat Reservations",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-shabbat-hero",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Every Shabbat · Year-round",
+   "title": "The Shabbat Experience",
+   "text": "Meaningful traditions, exceptional kosher cuisine and the warmth of Shabbat in the Mexican Caribbean.",
+   "note": "Advance reservations are required.",
+   "button": "Book Your Shabbat Experience",
+   "button2": "View Shabbat menu",
+   "sideButton": "Book your Shabbat package",
+   "photos": [
+    "/images/site/photos/casa-nizuc-shabbat.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-shabbat-intro",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "A Full Shabbat Experience at Casa Nizuc",
+   "text": "From Friday evening candle lighting through Seudah Shlishit on Shabbat afternoon, settle in and enjoy Shabbat with your family. Your experience includes a traditional Friday night dinner, a light Shabbat morning breakfast, a full Shabbat lunch, and a grab-and-go Seudah Shlishit box available for pickup at Noam Coffee Shop. With an on-site synagogue, an eruv, and a kids’ menu, Casa Nizuc makes it easy for the whole family to spend Shabbat at the resort.",
+   "points": [
+    "Glatt Kosher • Chalav Yisroel",
+    "Under the strict kosher supervision of the Orthodox Union (OU)"
+   ]
+  }
+ },
+ {
+  "_id": "casa-shabbat-meals",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the meals",
+   "title": "Your Shabbat Dining Experience",
+   "button": "View Shabbat menu"
+  }
+ },
+ {
+  "_id": "casa-shabbat-timeline",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the timeline",
+   "title": "Your Shabbat at Casa Nizuc"
+  }
+ },
+ {
+  "_id": "casa-shabbat-pricing",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Prices",
+   "place": "",
+   "title": "Shabbat Package Pricing",
+   "kicker": "Shabbat package",
+   "points": [
+    "The full Shabbat Experience is included in GKDE when your reservation covers Shabbat.",
+    "Hotel accommodations and Motzei Shabbat dining are not included in the standalone Shabbat package."
+   ],
+   "button": "Reserve Your Shabbat Experience"
+  }
+ },
+ {
+  "_id": "casa-shabbat-motzei",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Motzei Shabbat",
+   "place": "",
+   "title": "Motzei Shabbat",
+   "kicker": "After Havdalah",
+   "text": "Mayim Dairy Restaurant is open every Motzei Shabbat. Additional restaurants will open depending on the season.",
+   "note": "Not included in the standalone Shabbat package.",
+   "button": "Explore Mayim & Reserve a Table",
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-mayim.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-gkde-hero",
+  "scope": "casa-gkde",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Our signature dining package",
+   "title": "Gourmet Kosher Dining Experience",
+   "text": "One package. Exceptional cuisine. A complete kosher dining experience throughout your stay.",
+   "button": "Book Your Dining Package",
+   "sideButton": "Book your GKDE",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gkde-hero.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-gkde-included",
+  "scope": "casa-gkde",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over what is included",
+   "place": "",
+   "title": "What's Included"
+  }
+ },
+ {
+  "_id": "casa-gkde-pricing",
+  "scope": "casa-gkde",
+  "isVisible": true,
+  "values": {
+   "group": "Prices",
+   "place": "",
+   "title": "Daily Package Pricing",
+   "note": "Hotel accommodations are reserved separately through Marriott.",
+   "button": "Reserve Your GKDE Package"
+  }
+ },
+ {
+  "_id": "casa-experiences-hero",
+  "scope": "casa-experiences",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Beyond your stay",
+   "title": "Experiences & Packages",
+   "text": "Discover unforgettable moments in the Mexican Caribbean.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-experiences-hero.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-experiences-intro",
+  "scope": "casa-experiences",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "Experiences & Packages",
+   "text": "Plan your stay around what you enjoy most. Book a full Shabbat experience or explore our Gourmet Kosher Dining Experience. Spend the day at the Beach Club, head to Ofek Rooftop for sushi and tapas, or see what’s on the calendar during your stay"
+  }
+ },
+ {
+  "_id": "casa-resort-hero",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Discover Casa Nizuc",
+   "title": "The Resort",
+   "photos": [
+    "/images/site/photos/casa-nizuc-tower-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-resort-intro",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "Something for Every Generation",
+   "text": "From tranquil rooftop escapes to family adventures, sports and recreation, discover a resort designed around the way you love to vacation."
+  }
+ },
+ {
+  "_id": "casa-resort-pools",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Heading: Pools & Beach",
+   "title": "Pools & Beach"
+  }
+ },
+ {
+  "_id": "casa-resort-sports",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Heading: Sports & Fitness",
+   "kicker": "Active days",
+   "title": "Sports & Fitness"
+  }
+ },
+ {
+  "_id": "casa-resort-family",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Heading: Family & Entertainment",
+   "kicker": "Fun for everyone",
+   "title": "Family & Entertainment"
+  }
+ },
+ {
+  "_id": "casa-resort-soon",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Heading: Coming Soon",
+   "kicker": "Looking ahead",
+   "title": "Coming Soon"
+  }
+ },
+ {
+  "_id": "casa-resort-shul",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "Shul",
+   "place": "",
+   "title": "Our On Site Shul",
+   "text": "A dedicated Shul equipped with sefarim, providing a welcoming space for daily and Shabbat services",
+   "photos": [
+    "/images/site/photos/casa-nizuc-shul.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-resort-la-aldea",
+  "scope": "casa-resort",
+  "isVisible": true,
+  "values": {
+   "group": "La Aldea",
+   "place": "",
+   "title": "La Aldea Village",
+   "kicker": "Coming June 2027",
+   "text": "An award winning lifestyle destination within the Aldea Nizuc complex bringing together dining shopping entertainment and lively gathering spaces",
+   "note": "Winner in three categories at the 2026–2027 Americas Property Awards",
+   "photos": [
+    "/images/site/photos/casa-nizuc-la-aldea.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-calendar-hero",
+  "scope": "casa-calendar",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "CASA NIZUC",
+   "title": "Calendar of Events",
+   "text": "Every holiday. Full programming. All inclusive.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-calendar-holidays",
+  "scope": "casa-calendar",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the holidays",
+   "title": "Explore Holidays & School Break"
+  }
+ },
+ {
+  "_id": "casa-calendar-gallery",
+  "scope": "casa-calendar",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the photos",
+   "title": "Gallery"
+  }
+ },
+ {
+  "_id": "casa-about-hero",
+  "scope": "casa-about",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "kicker": "Welcome to Casa Nizuc",
+   "title": "About Casa Nizuc",
+   "text": "A Tribute Portfolio Resort by Marriott",
+   "photos": [
+    "/images/site/photos/casa-nizuc-tower-day.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-about-intro",
+  "scope": "casa-about",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "A New Standard in Kosher Hospitality",
+   "text": "Casa Nizuc brings together the comfort of an upscale Marriott resort and the warmth of authentic kosher hospitality in the heart of the Mexican Caribbean.\n\nLocated just 10 minutes from Cancún International Airport, with breathtaking views of the lagoon and the Caribbean, Casa Nizuc offers a distinctive year-round destination for couples, families and friends."
+  }
+ },
+ {
+  "_id": "casa-about-vision",
+  "scope": "casa-about",
+  "isVisible": true,
+  "values": {
+   "group": "Our vision",
+   "place": "",
+   "title": "Kosher Hospitality, Without Compromise",
+   "kicker": "Our vision",
+   "text": "Our vision is simple: to create a destination where kosher travelers can enjoy an exceptional resort vacation without compromising their traditions, lifestyle or expectations.\n\nFrom exceptional kosher gastronomy to thoughtfully designed Shabbat facilities, every detail is considered with the kosher traveler in mind.",
+   "note": "Glatt Kosher Beit Yosef · Chalav Yisrael",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gkde-dining.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-about-people",
+  "scope": "casa-about",
+  "isVisible": true,
+  "values": {
+   "group": "The people",
+   "place": "",
+   "title": "Kosher Hospitality by DCV",
+   "kicker": "The people behind the experience",
+   "text": "With years of experience creating exceptional kosher vacations and destination programs, Diamond Club Vacations brings its signature approach to hospitality to Casa Nizuc.\n\nCasa Nizuc represents the next chapter in our journey, bringing the Diamond Club experience to a permanent, year-round destination in Cancún.",
+   "note": "Diamond Club Vacations"
+  }
+ },
+ {
+  "_id": "casa-about-closing",
+  "scope": "casa-about",
+  "isVisible": true,
+  "values": {
+   "group": "End of the page",
+   "place": "",
+   "title": "Your Caribbean Home Away From Home",
+   "button": "Book Your Stay",
+   "button2": "Discover GKDE",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-dining-hero",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "title": "Dining at Casa Nizuc",
+   "kicker": "Discover. Explore. Indulge.",
+   "text": "A World of Flavors. One Extraordinary Destination.",
+   "button": "Book your table",
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-zait.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-dining-intro",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Introduction",
+   "place": "",
+   "title": "Discover Your Next Dining Experience",
+   "text": "At Casa Nizuc, dining is more than a meal; it's an experience to discover.\n\nFrom sophisticated restaurants and breathtaking rooftop settings to relaxed cafés and casual poolside favorites, Casa Nizuc brings together an exciting collection of culinary destinations, each with its own distinctive character, atmosphere, and flavors.\n\nWhether you're planning a memorable evening, enjoying a leisurely breakfast, or looking for a casual bite between activities, there's something to suit every taste and occasion.",
+   "points": [
+    "Glatt Kosher • Chalav Yisroel",
+    "Under the strict kosher supervision of the Orthodox Union (OU)"
+   ]
+  }
+ },
+ {
+  "_id": "casa-dining-directory",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the restaurants",
+   "place": "",
+   "title": "Explore Our Restaurants",
+   "kicker": "Distinctive Flavors. Memorable Experiences."
+  }
+ },
+ {
+  "_id": "casa-dining-closing",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "End of the page",
+   "place": "",
+   "title": "Casa Nizuc A World of Flavors Awaits",
+   "button": "Book your table",
+   "photos": [
+    "/images/site/photos/casa-nizuc-dining-zait-terrace.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-dining-book",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Booking text on the restaurant pages",
+   "place": "",
+   "title": "Book your table",
+   "kicker": "Reservations",
+   "text": "Choose your date, time and number of guests, add any special requests, and our team will confirm your table by email."
+  }
+ },
+ {
+  "_id": "casa-dining-supervision",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Kosher supervision pop-up",
+   "place": "",
+   "title": "Kosher Supervision",
+   "kicker": "CASA NIZUC · KOSHER DINING",
+   "text": "Under the strict supervision of the Orthodox Union (OU)\n\nGlatt Kosher (Beit Yosef) · Chalav Yisroel",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ou-logo.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-ofek-story",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Story",
+   "place": "",
+   "title": "Ofek. Where the night begins.",
+   "text": "Casa Nizuc's adults-only rooftop sky pool and lounge. Live DJs, weekend events, hookah lounges and the best view in Cancún, all kosher.\n\nWhen the sun drops over the lagoon, the party moves upstairs. Ofek is our premium rooftop setting: handcrafted cocktails, a kosher bites menu, private loungers and a sky pool above the Caribbean. Weekends bring live DJs and special events; the hookah lounge stays open late. This is the night out your vacation has been missing."
+  }
+ },
+ {
+  "_id": "casa-ofek-highlight-1",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Rooftop highlights",
+   "place": "Highlight 1",
+   "title": "Live DJs & weekend events",
+   "text": "every weekend and holiday season",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ofek-dj.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-ofek-highlight-2",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Rooftop highlights",
+   "place": "Highlight 2",
+   "title": "Hookah lounge",
+   "text": "premium blends on the rooftop terrace",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ofek-hookah.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-ofek-highlight-3",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Rooftop highlights",
+   "place": "Highlight 3",
+   "title": "Mixology bar",
+   "text": "handcrafted cocktails, curated kosher wines",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ofek-bar.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-ofek-highlight-4",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Rooftop highlights",
+   "place": "Highlight 4",
+   "title": "Private loungers & cabanas",
+   "text": "your own space for the night",
+   "photos": [
+    "/images/site/photos/casa-nizuc-experiences-hero.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-ofek-highlight-5",
+  "scope": "casa-ofek",
+  "isVisible": true,
+  "values": {
+   "group": "Rooftop highlights",
+   "place": "Highlight 5",
+   "title": "Motzei Shabbat at Ofek",
+   "text": "the week's biggest night on the roof",
+   "photos": [
+    "/images/site/photos/casa-nizuc-ofek-motzei-shabbat.webp"
+   ]
+  }
+ },
+ {
+  "_id": "weddings-hero",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "title": "Weddings & Destination Events",
+   "kicker": "CASA NIZUC · TRIBUTE PORTFOLIO RESORT · CANCÚN",
+   "text": "Extraordinary celebrations designed and produced by our expert team.",
+   "photos": [
+    "/images/site/photos/casa-nizuc-gallery-40.webp"
+   ]
+  }
+ },
+ {
+  "_id": "weddings-vision",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Vision",
+   "place": "",
+   "title": "Your Dreamiest I Do",
+   "kicker": "Where Your Forever Begins",
+   "text": "The ultimate coastal canvas to immortalize your love story. Framed by the raw beauty of the ocean on one side and the golden glow of the lagoon on the other, our exquisite, design-driven event spaces elevate your special day into an unforgettable masterpiece.\n\nFrom intimate, free-spirited ceremonies to grand, high-energy celebrations, we blend breathtaking backdrops with curated, boutique sophistication, ensuring your beginning is just as captivating as the journey ahead."
+  }
+ },
+ {
+  "_id": "weddings-badge-1",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Highlight cards",
+   "place": "Card 1",
+   "title": "Glatt Kosher & Chalav Yisroel",
+   "text": "Glatt Kosher (Beit Yosef) meat and Chalav Yisroel dairy, across the resort's kosher dining venues."
+  }
+ },
+ {
+  "_id": "weddings-badge-2",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Highlight cards",
+   "place": "Card 2",
+   "title": "Ocean & Lagoon Panoramas",
+   "text": "The Caribbean Sea on one side and the golden glow of the Nichupté Lagoon on the other."
+  }
+ },
+ {
+  "_id": "weddings-badge-3",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Highlight cards",
+   "place": "Card 3",
+   "title": "On-Site Synagogue",
+   "text": "Yuya Synagogue on the 3rd level, with seating for up to 25."
+  }
+ },
+ {
+  "_id": "weddings-badge-4",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Highlight cards",
+   "place": "Card 4",
+   "title": "Designed & Produced by Our Team",
+   "text": "Extraordinary celebrations designed and produced by our expert team."
+  }
+ },
+ {
+  "_id": "weddings-badge-5",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Highlight cards",
+   "place": "Card 5",
+   "title": "8 Minutes from the Airport",
+   "text": "Blvd. Kukulcán km 23.2, in the Cancún Hotel Zone."
+  }
+ },
+ {
+  "_id": "weddings-venues",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Headings",
+   "place": "Over the venues",
+   "title": "Curated Event Venues",
+   "text": "From the rooftop Weddings Ceremony Sanctuary to the Grand Ballroom and Sky Court, the spaces of Casa Nizuc for every stage of your destination event."
+  }
+ },
+ {
+  "_id": "weddings-capacity",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Headings",
+   "place": "Over the capacity chart",
+   "title": "Capacities & Spatial Layout",
+   "text": "Detailed square footage, seating capacities, and architectural floor plans from the official Casa Nizuc presentation."
+  }
+ },
+ {
+  "_id": "weddings-gallery",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Headings",
+   "place": "Over the photos",
+   "title": "Celebration Gallery",
+   "text": "Glimpses of weddings, celebrations, backdrops, and resort sanctuaries at Casa Nizuc Cancún."
+  }
+ },
+ {
+  "_id": "weddings-culinary",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Heading",
+   "title": "Culinary Artistry & Mixology",
+   "text": "Dedicated premium dining venues featuring certified Glatt Kosher (Beit Yosef) specialties and Chalav Yisroel options with a kosher dining program."
+  }
+ },
+ {
+  "_id": "weddings-culinary-story",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Story",
+   "title": "Gourmet Innovation Meets Strict Kosher Tradition",
+   "kicker": "AN UNCOMPROMISING GASTRONOMIC JOURNEY",
+   "text": "From prime cuts to oceanfront sips, our curated dining concepts cater to every craving, day and night. Elevating our culinary narrative to new heights, we proudly feature dedicated premium venues with specialized Kosher dining.\n\nSeamlessly blending gourmet innovation with strict tradition, our offerings include certified Glatt Kosher (Beit Yosef) specialties and Chalav Yisroel options, ensuring an uncompromising, world-class gastronomic experience for every discerning palate.",
+   "photos": [
+    "/images/site/photos/wedding-culinary-fire.webp"
+   ]
+  }
+ },
+ {
+  "_id": "weddings-culinary-venues",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Dining",
+   "place": "Heading over the dining venues",
+   "title": "Resort Kosher Dining"
+  }
+ },
+ {
+  "_id": "weddings-location",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Location",
+   "place": "Heading",
+   "title": "Location & Arrival",
+   "text": "Nestled at the tranquil southern gateway of the Cancún Hotel Zone, offering seclusion between the Caribbean Sea and Nichupté Lagoon just 8 minutes from the airport."
+  }
+ },
+ {
+  "_id": "weddings-location-story",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Location",
+   "place": "Map and travel times",
+   "title": "Between Ocean & Lagoon",
+   "kicker": "Privileged Geography",
+   "text": "Located at Blvd. Kukulcán km 23.2, Zona Hotelera, 77500. Cancún, Quintana Roo, Mexico, Casa Nizuc enjoys one of the most exclusive settings in the Mexican Caribbean.",
+   "points": [
+    "8 Min: Cancún International Airport (CUN)",
+    "10 Min: El Tinto Golf Course",
+    "12 Min: Cancún Downtown"
+   ],
+   "photos": [
+    "/images/site/photos/page-02.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-hero",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "title": "Luxury Kosher Hospitality Worldwide",
+   "text": "Vacations. Passover. Weddings. Events.",
+   "photos": [
+    "/images/site/photos/home-hero-image.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-passover-collection",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Card: Passover Collection",
+   "place": "",
+   "title": "PASSOVER COLLECTION",
+   "text": "Three exceptional Passover experiences. One standard of excellence.",
+   "photos": [
+    "/images/site/photos/home-passover-collection.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-casa-nizuc",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Card: Casa Nizuc",
+   "place": "",
+   "title": "Casa Nizuc",
+   "text": "Year-round luxury kosher hospitality in the heart of Riviera Maya.",
+   "photos": [
+    "/images/site/photos/home-casa-nizuc.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-weddings-destination-events",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Card: Weddings & Events",
+   "place": "",
+   "title": "Weddings & Destination Events",
+   "text": "Extraordinary celebrations designed and produced by our expert team.",
+   "photos": [
+    "/images/site/photos/home-weddings-destination-events.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-private-events",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Card: Private Events",
+   "place": "",
+   "title": "Private Events",
+   "text": "Let us create your dream destination event",
+   "photos": [
+    "/images/site/photos/home-private-events.webp"
+   ]
+  }
+ },
+ {
+  "_id": "home-welcome",
+  "scope": "home",
+  "isVisible": true,
+  "values": {
+   "group": "Welcome text",
+   "place": "",
+   "title": "Diamond Club Vacations",
+   "kicker": "Welcome To",
+   "text": "A one-of-a-kind Pesach experience in extraordinary destinations, combining luxury accommodations, exceptional dining, family programming and unforgettable experiences.",
+   "points": [
+    "Luxury: Accommodations & Amenities",
+    "Exceptional: Dining & Entertainment",
+    "Family-Oriented: Programs",
+    "Unforgettable: Experiences"
+   ]
+  }
+ },
+ {
+  "_id": "about-hero",
+  "scope": "about",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "title": "Diamond Club Vacations",
+   "kicker": "DIAMOND CLUB VACATIONS",
+   "text": "Luxury, without compromise.",
+   "photos": [
+    "/images/site/photos/home-hero-image.webp"
+   ]
+  }
+ },
+ {
+  "_id": "about-about",
+  "scope": "about",
+  "isVisible": true,
+  "values": {
+   "group": "About text",
+   "place": "",
+   "title": "Luxury, without compromise.",
+   "text": "Now in our 14th year, Diamond Club Vacations creates world-class kosher travel experiences at the finest resorts. Based in New York, we partner with leading luxury hotel brands to deliver five-star hospitality, elevated cuisine and meticulous kashrut, so our guests never have to choose between luxury and observance.\n\n**What We Do**\n\n**The Passover Collection**\n\nFully kosher Passover programs at some of the world's most celebrated resorts, including St. Regis, Edition, Waldorf Astoria, Park Hyatt and Casa Nizuc. Each program combines exceptional dining, inspiring Seders, renowned speakers and entertainment, children's programming and seamless travel, including group flights and transfers.\n\n**Casa Nizuc, Year-Round Kosher Resort**\n\nOur flagship Caribbean destination in Cancún. At Casa Nizuc Resort & Spa, a Tribute Portfolio Hotel by Marriott, Diamond Club operates the entire kosher food and beverage program, open all year. Guests enjoy five dedicated kosher dining venues, from a glatt kosher steakhouse and panoramic Mediterranean dining to a Chalav Yisroel dairy kitchen and an adults-only rooftop lounge.\n\n**Caribbean Destination Weddings**\n\nCelebrate on the Caribbean coast with a fully kosher wedding. With our team running the kitchens and venues at Casa Nizuc, we handle every detail from the chuppah to the final dance, including catering, guest accommodations and travel.\n\n**Caribbean Private Events**\n\nBar and Bat Mitzvahs, family reunions, milestone celebrations and corporate retreats, all fully kosher and fully managed by our in-house team in the Caribbean.\n\n**Hotel Consulting**\n\nWe help luxury hotels enter the kosher market. Drawing on 14 years of operating experience, we advise on kosher F&B operations, kitchen design, supervision, program buyouts and guest experience.\n\n**Our Promise**\n\nEvery detail matters. Every guest is family. Every experience is built to the standard our name represents: **Diamond.**",
+   "points": [
+    "Now in our 14th year",
+    "Based in New York",
+    "Five-star hospitality",
+    "Elevated cuisine & meticulous kashrut"
+   ]
+  }
+ },
+ {
+  "_id": "other-passover",
+  "scope": "passover",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "place": "",
+   "title": "Passover Collection 2027",
+   "text": "World-Class Hospitality, Exceptional Moments",
+   "photos": [
+    "/images/site/photos/passover-collection-hero.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-rooms-hero",
+  "scope": "casa-rooms",
+  "isVisible": true,
+  "values": {
+   "group": "Top of the page",
+   "kicker": "Casa Nizuc Resort & Spa",
+   "title": "Rooms & Suites",
+   "button": "Book your stay",
+   "photos": [
+    "/images/site/photos/casa-nizuc-hero-wide.webp"
+   ]
+  }
+ },
+ {
+  "_id": "casa-shabbat-times",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Shabbos times of the week",
+   "title": "This week at Casa Nizuc"
+  }
+ },
+ {
+  "_id": "casa-shabbat-faq",
+  "scope": "casa-shabbat",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the questions",
+   "kicker": "Good to know",
+   "title": "Frequently Asked Questions"
+  }
+ },
+ {
+  "_id": "casa-gkde-faq",
+  "scope": "casa-gkde",
+  "isVisible": true,
+  "values": {
+   "group": "Heading over the questions",
+   "kicker": "Good to know",
+   "title": "Frequently Asked Questions"
+  }
+ },
+ {
+  "_id": "weddings-floor-layout",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "3rd-floor layout",
+   "place": "",
+   "points": [
+    "Grand Ballroom (4,951 sqft)",
+    "Grand Foyer (2,153 sqft)",
+    "Yuya Synagogue (312 sqft)",
+    "Canario & Gaviota Suites"
+   ],
+   "photos": [
+    "/images/site/photos/weddings-3rd-floor-layout.webp"
+   ]
+  }
+ },
+ {
+  "_id": "weddings-inquiry",
+  "scope": "weddings",
+  "isVisible": true,
+  "values": {
+   "group": "Explore & Inquiry pop-up",
+   "place": "",
+   "title": "Explore & Inquiry",
+   "kicker": "CASA NIZUC · WEDDINGS & EVENTS",
+   "text": "Tell us about your event and our events team will be in touch."
+  }
+ },
+ {
+  "_id": "casa-dining-menu-line",
+  "scope": "casa-dining",
+  "isVisible": true,
+  "values": {
+   "group": "Line in every menu pop-up",
+   "place": "",
+   "text": "Under the strict supervision of the Orthodox Union (OU)",
+   "textEs": "Bajo la estricta supervisión de la Orthodox Union (OU)"
+  }
+ }
+]
